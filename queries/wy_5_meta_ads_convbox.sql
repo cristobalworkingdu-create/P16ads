@@ -1,7 +1,7 @@
 -- 数据集 meta_ads（第 1 部分）：P16 专投 Meta 广告的 Convbox 归因（广告层级，U 型），位于 us-central1
 WITH prod AS (
   SELECT * FROM UNNEST([STRUCT('10363227209903' AS product_id, 'P15' AS spu), ('10364097593519','P15'), ('10363239366831','P15'),
-    ('10330238812335','P16'), ('10363226587311','P17'), ('10363225964719','P17'), ('10363225604271','P17'), ('10360842453167','P18')])
+    ('10330238812335','P16'), ('10363226587311','P17'), ('10363225964719','P17'), ('10363225604271','P17'), ('10360842453167','P18'), ('10361139953839','地垫套装')])
 )
 SELECT ai.campaign_name, ai.adset_name, ai.ads_name AS ad_name, p.spu,
   ROUND(SUM(par.sessions),1) AS sessions, ROUND(SUM(par.atc_sessions),1) AS atc, ROUND(SUM(par.ic_sessions),1) AS checkout,
