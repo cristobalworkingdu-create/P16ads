@@ -149,18 +149,22 @@
   });
 
   dash.calc('overview', {
-    title: '内容类型概览', description: '每类内容本期的发布数、相关渠道在全周期带来的系列会话与加购事件，以及出现该类触点的系列订单数。',
-    inputs: ['events', 'daily_channels', 'touches', 'klaviyo_flows'],
-    fn: (events, daily_channels, touches, klaviyo_flows) => {
+    title: '内容类型概览', description: '每类内容本期的发布数、相关渠道在全周期带来的系列商品会话（按商品累加）与加购事件，以及出现该类触点的系列订单数。EDM 渠道的会话按当天是否发送 Campaign 拆分，非发送日主要为 Flow 带来。',
+    inputs: ['events', 'daily_channels', 'touches', 'klaviyo_flows', 'klaviyo_campaigns'],
+    fn: (events, daily_channels, touches, klaviyo_flows, klaviyo_campaigns) => {
+      const sendDays = new Set(klaviyo_campaigns.map((c) => c.date));
       const touchMap = { 'EDM Campaign': ['EDM Campaign'], '达人': ['达人'], 'PR': ['PR'], 'Reddit': [], '官号社媒': ['社媒自然流量'] };
       const rows = window.rvTypes.map((t) => {
         const rel = daily_channels.filter(REL[t]);
         const ids = new Set(touches.filter((r) => touchMap[t].includes(r.touch_type)).map((r) => r.order_id));
-        return { type: t, released: events.filter((e) => e.type === t).length, channels: REL_LABEL[t], sessions: Math.round(rel.reduce((a, r) => a + N(r.sessions), 0)), atc: +rel.reduce((a, r) => a + N(r.atc_events), 0).toFixed(1), orders_touch: ids.size };
+        const edm = t === 'EDM Campaign';
+        const s_send = edm ? Math.round(rel.filter((r) => sendDays.has(r.date)).reduce((a, r) => a + N(r.sessions), 0)) : null;
+        const s_all = Math.round(rel.reduce((a, r) => a + N(r.sessions), 0));
+        return { type: t, released: events.filter((e) => e.type === t).length, channels: REL_LABEL[t], sessions: s_all, sessions_send: s_send, sessions_nosend: edm ? s_all - s_send : null, atc: +rel.reduce((a, r) => a + N(r.atc_events), 0).toFixed(1), orders_touch: ids.size };
       });
       const fl = daily_channels.filter((r) => r.channel_group === 'Affiliate');
-      rows.push({ type: '联盟（未登记）', released: null, channels: '联盟渠道（bixgrow 等）', sessions: Math.round(fl.reduce((a, r) => a + N(r.sessions), 0)), atc: +fl.reduce((a, r) => a + N(r.atc_events), 0).toFixed(1), orders_touch: new Set(touches.filter((r) => r.touch_type === '联盟').map((r) => r.order_id)).size });
-      rows.push({ type: 'EDM Flow', released: klaviyo_flows.length, channels: '与 Campaign 共用邮件与短信渠道', sessions: null, atc: null, orders_touch: new Set(touches.filter((r) => r.touch_type === 'EDM Flow').map((r) => r.order_id)).size });
+      rows.push({ type: '联盟（未登记）', released: null, sessions_send: null, sessions_nosend: null, channels: '联盟渠道（bixgrow 等）', sessions: Math.round(fl.reduce((a, r) => a + N(r.sessions), 0)), atc: +fl.reduce((a, r) => a + N(r.atc_events), 0).toFixed(1), orders_touch: new Set(touches.filter((r) => r.touch_type === '联盟').map((r) => r.order_id)).size });
+      rows.push({ type: 'EDM Flow', released: klaviyo_flows.length, sessions_send: null, sessions_nosend: null, channels: '与 Campaign 共用邮件与短信渠道', sessions: null, atc: null, orders_touch: new Set(touches.filter((r) => r.touch_type === 'EDM Flow').map((r) => r.order_id)).size });
       return rows;
     },
   });

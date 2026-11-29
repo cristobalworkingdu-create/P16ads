@@ -56,9 +56,9 @@
   });
   const nz = (v, f) => (v === null || v === undefined ? '—' : f(v));
 
-  tableDraw('overview-body', 'overview', 6, (tr, r) => {
+  tableDraw('overview-body', 'overview', 8, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.type);
-    cell(tr, r.type, 'l'); cell(tr, nz(r.released, fInt)); cell(tr, r.channels, 'l wrap'); cell(tr, nz(r.sessions, fInt)); cell(tr, nz(r.atc, f1)); cell(tr, fInt(r.orders_touch));
+    cell(tr, r.type, 'l'); cell(tr, nz(r.released, fInt)); cell(tr, r.channels, 'l wrap'); cell(tr, nz(r.sessions, fInt)); cell(tr, nz(r.sessions_send, fInt)); cell(tr, nz(r.sessions_nosend, fInt)); cell(tr, nz(r.atc, f1)); cell(tr, fInt(r.orders_touch));
   });
 
   tableDraw('edm-groups-body', 'campaign_groups', 5, (tr, r) => {
