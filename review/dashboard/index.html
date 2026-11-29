@@ -73,7 +73,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="overview">
     <h2>本期内容释放与效果概览</h2>
-    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。Convbox 无法区分邮件会话来自 Campaign 还是 Flow，因此 EDM 一行按当天是否发送 Campaign 拆分，发送日的会话中仍含当天的 Flow 流量。“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
+    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。Convbox 无法区分邮件会话来自 Campaign 还是 Flow，因此 Campaign 与 Flow 的贡献以 Klaviyo 后台为准：“Klaviyo 无氧点击人次”只统计落到 P16 落地页、P16 / P18 / 杠铃片 / 地垫商品页的邮件点击，已剔除 Klaviyo 标记的机器人点击，大促页等混合页面的点击不计入。“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
     <div class="rv-kpis">
       <div class="rv-kpi"><span class="rv-kpi-label">系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span><span class="rv-kpi-note">净销售额 <span data-draw="fact" data-k="net_total" data-source="facts" data-field="net_total" data-row="0">—</span></span></div>
       <div class="rv-kpi"><span class="rv-kpi-label">EDM Campaign 发送</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="camp_n" data-source="facts" data-field="camp_n" data-row="0">—</span><span class="rv-kpi-note">其中无氧主题 <span data-draw="fact" data-k="camp_wy" data-source="facts" data-field="camp_wy" data-row="0">—</span> 封</span></div>
@@ -82,7 +82,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     </div>
     <div class="rv-card rv-scroll">
       <table class="rv-table" id="overview-table" data-source="overview" data-row-key="type">
-        <thead><tr><th class="l" data-field="type">内容类型</th><th data-field="released">本期发布</th><th class="l" data-field="channels">相关渠道</th><th data-field="sessions">相关渠道商品会话</th><th data-field="sessions_send">其中 Campaign 发送日</th><th data-field="sessions_nosend">其中非发送日（主要为 Flow）</th><th data-field="atc">相关渠道加购事件</th><th data-field="orders_touch">订单触点</th></tr></thead>
+        <thead><tr><th class="l" data-field="type">内容类型</th><th data-field="released">本期发布</th><th class="l" data-field="channels">相关渠道</th><th data-field="sessions">相关渠道商品会话</th><th data-field="klaviyo_clicks">Klaviyo 无氧点击人次</th><th data-field="atc">相关渠道加购事件</th><th data-field="orders_touch">订单触点</th></tr></thead>
         <tbody data-draw="overview-body"></tbody>
       </table>
     </div>
@@ -123,7 +123,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     </div>
     <div class="rv-card rv-scroll">
       <table class="rv-table" id="edm-table" data-source="campaign_rows" data-row-key="campaign_id">
-        <thead><tr><th class="l" data-field="date">发送日</th><th class="l" data-field="name">Campaign</th><th class="l" data-field="topic">主题</th><th class="l" data-field="channel">渠道</th><th data-field="recipients">收件人</th><th data-field="open_rate">打开率</th><th data-field="click_rate">点击率</th><th data-field="day_sessions">当天系列邮件会话</th><th data-field="next_sessions">次日</th><th data-field="day_atc">当天邮件加购</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th class="l" data-field="in_calendar">日历登记</th></tr></thead>
+        <thead><tr><th class="l" data-field="date">发送日</th><th class="l" data-field="name">Campaign</th><th class="l" data-field="topic">主题</th><th class="l" data-field="channel">渠道</th><th data-field="recipients">收件人</th><th data-field="open_rate">打开率</th><th data-field="click_rate">点击率</th><th data-field="series_clicks">无氧点击</th><th data-field="day_sessions">当天系列邮件会话</th><th data-field="next_sessions">次日</th><th data-field="day_atc">当天邮件加购</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th class="l" data-field="in_calendar">日历登记</th></tr></thead>
         <tbody data-draw="edm-body"></tbody>
       </table>
     </div>
@@ -141,7 +141,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
       </div>
       <div class="rv-card rv-scroll">
         <table class="rv-table" id="flow-table" data-source="klaviyo_flows" data-row-key="flow_id">
-          <thead><tr><th class="l" data-field="name">Flow</th><th class="l" data-field="flow_type">类型</th><th data-field="recipients">发送</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th></tr></thead>
+          <thead><tr><th class="l" data-field="name">Flow</th><th class="l" data-field="flow_type">类型</th><th data-field="recipients">发送</th><th data-field="series_clicks">无氧点击</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th></tr></thead>
           <tbody data-draw="flow-body"></tbody>
         </table>
       </div>

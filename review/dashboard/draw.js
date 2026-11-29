@@ -56,9 +56,9 @@
   });
   const nz = (v, f) => (v === null || v === undefined ? '—' : f(v));
 
-  tableDraw('overview-body', 'overview', 8, (tr, r) => {
+  tableDraw('overview-body', 'overview', 7, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.type);
-    cell(tr, r.type, 'l'); cell(tr, nz(r.released, fInt)); cell(tr, r.channels, 'l wrap'); cell(tr, nz(r.sessions, fInt)); cell(tr, nz(r.sessions_send, fInt)); cell(tr, nz(r.sessions_nosend, fInt)); cell(tr, nz(r.atc, f1)); cell(tr, fInt(r.orders_touch));
+    cell(tr, r.type, 'l'); cell(tr, nz(r.released, fInt)); cell(tr, r.channels, 'l wrap'); cell(tr, nz(r.sessions, fInt)); cell(tr, nz(r.klaviyo_clicks, fInt)); cell(tr, nz(r.atc, f1)); cell(tr, fInt(r.orders_touch));
   });
 
   tableDraw('edm-groups-body', 'campaign_groups', 5, (tr, r) => {
@@ -66,11 +66,11 @@
     cell(tr, r.group, 'l'); cell(tr, fInt(r.days)); cell(tr, nz(r.email_sessions, f1)); cell(tr, nz(r.email_atc, f1)); cell(tr, nz(r.next_sessions, f1));
   });
 
-  tableDraw('edm-body', 'campaign_rows', 13, (tr, r) => {
+  tableDraw('edm-body', 'campaign_rows', 14, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.campaign_id);
     cell(tr, md(r.date), 'l'); cell(tr, r.name, 'l wrap');
     const t = cell(tr, '', 'l'); const s = document.createElement('span'); s.className = 'rv-tag'; s.textContent = r.topic; t.append(s);
-    cell(tr, r.channel, 'l'); cell(tr, fInt(r.recipients)); cell(tr, nz(r.open_rate, pct)); cell(tr, pct(r.click_rate));
+    cell(tr, r.channel, 'l'); cell(tr, fInt(r.recipients)); cell(tr, nz(r.open_rate, pct)); cell(tr, pct(r.click_rate)); cell(tr, fInt(r.series_clicks));
     cell(tr, nz(r.day_sessions, fInt)); cell(tr, nz(r.next_sessions, fInt)); cell(tr, nz(r.day_atc, f1)); cell(tr, fInt(r.orders_all)); cell(tr, usd(r.revenue_all)); cell(tr, r.in_calendar, 'l');
   });
 
@@ -78,9 +78,9 @@
     tr.dataset.key = encodeURIComponent(r.flow_type);
     cell(tr, r.flow_type, 'l'); cell(tr, fInt(r.flows)); cell(tr, fInt(r.recipients)); cell(tr, fInt(r.clicks_unique)); cell(tr, fInt(r.orders_all)); cell(tr, usd(r.revenue_all)); cell(tr, fInt(r.series_orders));
   });
-  tableDraw('flow-body', 'klaviyo_flows', 5, (tr, r) => {
+  tableDraw('flow-body', 'klaviyo_flows', 6, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.flow_id);
-    cell(tr, r.name, 'l wrap'); cell(tr, r.flow_type, 'l'); cell(tr, fInt(N(r.recipients))); cell(tr, fInt(N(r.orders_all))); cell(tr, usd(N(r.revenue_all)));
+    cell(tr, r.name, 'l wrap'); cell(tr, r.flow_type, 'l'); cell(tr, fInt(N(r.recipients))); cell(tr, fInt(N(r.series_clicks))); cell(tr, fInt(N(r.orders_all))); cell(tr, usd(N(r.revenue_all)));
   });
 
   tableDraw('kol-body', 'kol_summary', 10, (tr, r) => {
