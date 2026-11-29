@@ -2,33 +2,40 @@
   const N = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
   const shift = (d, n) => { const t = new Date(d + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   window.rvShift = shift;
-  window.rvTypes = ['EDM', '达人', 'PR', 'Reddit', '官号社媒'];
+  window.rvTypes = ['EDM', '达人', '社媒', 'PR'];
   window.rvColor = (t) => { const i = window.rvTypes.indexOf(t); return dash.colors[i >= 0 ? i : 0]; };
   const REL = {
     'EDM': (r) => r.channel_group === 'Email & SMS',
     '达人': (r) => ['KOL', 'Influncer-YouTube', 'Yotube Shopping', 'Instagram Social', 'YouTube Social', 'TikTok Social'].includes(r.channel),
+    '社媒': (r) => r.channel_group === 'Organic Social' && !['Influncer-YouTube', 'Yotube Shopping', 'Instagram Social', 'YouTube Social', 'TikTok Social'].includes(r.channel),
     'PR': (r) => r.channel === 'PR',
     'Reddit': (r) => r.channel === 'Reddit Social',
-    '官号社媒': (r) => r.channel_group === 'Organic Social',
   };
   window.rvREL = REL;
-  const REL_LABEL = { 'EDM': '邮件与短信', '达人': 'KOL、YouTube、Instagram 等达人来源', 'PR': 'PR 来源', 'Reddit': 'Reddit 来源', '官号社媒': '社媒自然流量' };
-  const ctype = (c) => (c.channel === '达人' ? '达人' : c.channel === 'PR' ? 'PR' : c.channel === '官媒社媒' ? (c.platform === 'Reddit' ? 'Reddit' : '官号社媒') : null);
+  const REL_LABEL = { 'EDM': '邮件与短信', '达人': 'KOL、YouTube、Instagram 等达人来源', '社媒': '社媒自然流量（含 Reddit，不含已计入达人的 Instagram、YouTube）', 'PR': 'PR 来源' };
+  const ctype = (c) => (c.channel === '达人' ? '达人' : c.channel === 'PR' ? 'PR' : c.channel === '官媒社媒' ? '社媒' : null);
   window.rvCtype = ctype;
-  const views = (note) => { const m = /浏览(?:量)?(\d+)/.exec(note || ''); return m ? +m[1] : null; };
-  const plays = (note) => { const m = /播放(\d+)/.exec(note || ''); return m ? +m[1] : null; };
+  const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+  const views = (c) => num(c.views);
+  const er = (c) => { const v = num(c.views), l = num(c.likes); return v && l !== null ? +((l + N(c.comments) + N(c.shares)) / v).toFixed(4) : null; };
   const endOf = (daily_channels) => daily_channels.reduce((a, r) => (r.date > a ? r.date : a), '');
   const inPeriod = (e, end) => !e.date || e.date <= end;
 
   dash.calc('daily', {
-    title: '系列每日指标', description: '按美西日期汇总无氧系列（全部商品）的会话、加购事件、邮件与短信会话、订单与净销售额。会话为各商品会话之和。',
+    title: '系列每日指标', description: '按美西日期汇总无氧系列（全部商品）的会话、加购事件、邮件与短信会话、订单与净销售额。会话为各商品会话之和。转化率 = 订单 ÷ 系列会话，另计近 7 日滚动转化率（7 日订单合计 ÷ 7 日会话合计）。',
     inputs: ['daily_channels', 'orders'],
     fn: (daily_channels, orders) => {
       const m = new Map();
       const get = (d) => { if (!m.has(d)) m.set(d, { date: d, sessions: 0, atc: 0, email: 0, email_atc: 0, orders: 0, net: 0 }); return m.get(d); };
       for (const r of daily_channels) { const o = get(r.date); o.sessions += N(r.sessions); o.atc += N(r.atc_events); if (r.channel_group === 'Email & SMS') { o.email += N(r.sessions); o.email_atc += N(r.atc_events); } }
       for (const r of orders) { const o = get(r.date); o.orders += 1; o.net += N(r.net); }
-      return [...m.values()].sort((a, b) => (a.date < b.date ? -1 : 1)).map((o) => ({ ...o, sessions: Math.round(o.sessions), atc: +o.atc.toFixed(1), email: Math.round(o.email), email_atc: +o.email_atc.toFixed(1), net: +o.net.toFixed(2) }));
+      const rows = [...m.values()].sort((a, b) => (a.date < b.date ? -1 : 1)).map((o) => ({ ...o, sessions: Math.round(o.sessions), atc: +o.atc.toFixed(1), email: Math.round(o.email), email_atc: +o.email_atc.toFixed(1), net: +o.net.toFixed(2) }));
+      rows.forEach((o, i) => {
+        o.cvr = o.sessions ? +(o.orders / o.sessions).toFixed(4) : null;
+        const w = rows.slice(Math.max(0, i - 6), i + 1), s = w.reduce((a, r) => a + r.sessions, 0);
+        o.cvr7 = s ? +(w.reduce((a, r) => a + r.orders, 0) / s).toFixed(4) : null;
+      });
+      return rows;
     },
   });
 
@@ -120,30 +127,71 @@
     },
   });
 
+  dash.calc('kol_posts', {
+    title: '达人内容逐条表现', description: '内容日历中已发布的每条达人内容及其播放与互动：TikTok 取 TikTok 后台数据（截至 11-26），Instagram、YouTube 为 11-30 网页抓取，Facebook 播放取达人合作管理表、互动为网页抓取。图文帖无播放，互动率留空；YouTube 无公开转发数，按赞与评计。互动率 =（赞 + 评 + 转）÷ 播放。',
+    inputs: ['content_calendar'],
+    fn: (content_calendar) => content_calendar.filter((c) => c.channel === '达人' && N(c.published)).map((c) => ({
+      track_id: c.track_id, date: c.date, creator: c.account, platform: c.platform, level: c.level && c.level !== '未评级' ? c.level : '', url: c.url,
+      views: views(c), likes: num(c.likes), comments: num(c.comments), shares: num(c.shares), er: er(c), source: c.metric_source || '暂无数据',
+    })).sort((a, b) => (a.date < b.date ? -1 : 1)),
+  });
+
   dash.calc('kol_summary', {
-    title: '达人账号汇总', description: '内容日历中每位达人的发布条数、平台、级别、TikTok 播放与预算，并合并其内容投成 Meta 广告后的花费、加购与归因订单。',
-    inputs: ['content_calendar', 'kol_ads'],
-    fn: (content_calendar, kol_ads) => {
+    title: '达人账号汇总', description: '每位达人的发布条数、平台、级别、合计播放，并合并其内容投成 Meta 广告后的花费、加购与归因订单。',
+    inputs: ['kol_posts', 'kol_ads'],
+    fn: (kol_posts, kol_ads) => {
       const m = new Map();
-      const get = (a) => { if (!m.has(a)) m.set(a, { creator: a, platforms: new Set(), level: '', posts: 0, plays: null, budget: 0, ad_spend: 0, ad_atc: 0, ad_orders: 0 }); return m.get(a); };
-      for (const c of content_calendar) if (c.channel === '达人' && N(c.published)) {
-        const o = get(c.account); o.platforms.add(c.platform); o.posts += 1; if (c.level && c.level !== '未评级') o.level = c.level; o.budget += N(c.budget);
-        const p = plays(c.note); if (p !== null) o.plays = (o.plays || 0) + p;
+      const get = (a) => { if (!m.has(a)) m.set(a, { creator: a, platforms: new Set(), level: '', posts: 0, views: null, ad_spend: 0, ad_atc: 0, ad_orders: 0 }); return m.get(a); };
+      for (const c of kol_posts) {
+        const o = get(c.creator); o.platforms.add(c.platform); o.posts += 1; if (c.level) o.level = c.level;
+        if (c.views !== null) o.views = (o.views || 0) + c.views;
       }
       for (const a of kol_ads) { const o = get(a.creator); o.ad_spend += N(a.spend); o.ad_atc += N(a.atc); o.ad_orders += N(a.orders_attr); }
-      return [...m.values()].map((o) => ({ ...o, platforms: [...o.platforms].join('、') || '日历未登记', budget: o.budget || null, ad_spend: +o.ad_spend.toFixed(2), ad_cpa: o.ad_atc ? +(o.ad_spend / o.ad_atc).toFixed(1) : null, ad_orders: +o.ad_orders.toFixed(2) })).sort((a, b) => b.ad_spend - a.ad_spend || b.posts - a.posts);
+      return [...m.values()].map((o) => ({ ...o, platforms: [...o.platforms].join('、') || '日历未登记', ad_spend: +o.ad_spend.toFixed(2), ad_cpa: o.ad_atc ? +(o.ad_spend / o.ad_atc).toFixed(1) : null, ad_orders: +o.ad_orders.toFixed(2) })).sort((a, b) => b.ad_spend - a.ad_spend || b.posts - a.posts);
     },
   });
 
   dash.calc('content_rows', {
-    title: 'PR、Reddit 与官号内容明细', description: '内容日历中已发布的 PR、Reddit 与官号内容，附登记的浏览量，以及发布前后 3 天相关渠道的系列日均会话。',
+    title: '社媒与 PR 内容明细', description: '内容日历中已发布的社媒（官号与 Reddit）与 PR 内容，附浏览或播放、互动数据，以及发布前后 3 天相关渠道的系列日均会话。',
     inputs: ['content_calendar', 'event_windows'],
     fn: (content_calendar, event_windows) => {
       const w = new Map(event_windows.map((r) => [r.key, r]));
-      return content_calendar.filter((c) => ['PR', 'Reddit', '官号社媒'].includes(ctype(c)) && N(c.published)).map((c) => {
+      return content_calendar.filter((c) => ['社媒', 'PR'].includes(ctype(c)) && N(c.published)).map((c) => {
         const t = ctype(c), k = w.get(c.date + '|' + t);
-        return { track_id: c.track_id, date: c.date, type: t, name: c.name, account: c.account, url: c.url, views: views(c.note), budget: N(c.budget) || null, post_rel: k ? k.post_rel : null, pre_rel: k ? k.pre_rel : null };
+        return { track_id: c.track_id, date: c.date, type: t === '社媒' ? '社媒 · ' + (c.platform === 'Reddit' ? 'Reddit' : '官号') : t, name: c.name, account: c.account, url: c.url, views: views(c), likes: num(c.likes), comments: num(c.comments), shares: num(c.shares), er: er(c), source: c.metric_source || '暂无数据', post_rel: k ? k.post_rel : null, pre_rel: k ? k.pre_rel : null };
       }).sort((a, b) => (a.date < b.date ? -1 : 1));
+    },
+  });
+
+  dash.calc('social_rows', {
+    title: '社媒内容明细', description: '内容日历中已发布的社媒内容（官号与 Reddit），附浏览或播放与互动（Reddit 取内容日历登记，官号为 11-30 网页抓取），以及发布前后 3 天社媒自然流量的系列日均会话。',
+    inputs: ['content_rows'],
+    fn: (content_rows) => content_rows.filter((r) => r.type.startsWith('社媒')),
+  });
+
+  dash.calc('pr_rows', {
+    title: 'PR 报道明细', description: '内容日历中已发布的 PR 报道，附内容日历登记的浏览量，以及发布前后 3 天 PR 来源的系列日均会话。',
+    inputs: ['content_rows'],
+    fn: (content_rows) => content_rows.filter((r) => r.type === 'PR'),
+  });
+
+  dash.calc('search_weekly', {
+    title: '品牌搜索按周汇总', description: 'Search Console（美国）按周汇总的日均曝光：全部含 merach 的品牌词、无氧系列品牌词（merach 加 p15–p18、smith、bench、bumper、floor 等，不含 vibration）、无氧品类非品牌词（smith machine、weight bench、bumper plate、gym floor 等）；另附 Convbox 自然搜索带到系列商品的日均会话，以及当周各类内容的发布数。周从周一开始，首尾两周不满 7 天，按实际天数取日均。',
+    inputs: ['brand_search', 'daily_channels', 'events'],
+    fn: (brand_search, daily_channels, events) => {
+      const wk = (d) => { const t = new Date(d + 'T00:00:00Z'); const k = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - k); return t.toISOString().slice(0, 10); };
+      const g = new Map();
+      const get = (w) => { if (!g.has(w)) g.set(w, { week: w, sdays: new Set(), odays: new Set(), brand_impr: 0, series_brand_impr: 0, series_brand_clicks: 0, category_impr: 0, organic: 0, n_edm: 0, n_kol: 0, n_social: 0, n_pr: 0 }); return g.get(w); };
+      for (const r of brand_search) { const o = get(wk(r.date)); o.sdays.add(r.date); o.brand_impr += N(r.brand_impr); o.series_brand_impr += N(r.series_brand_impr); o.series_brand_clicks += N(r.series_brand_clicks); o.category_impr += N(r.category_impr); }
+      for (const r of daily_channels) if (r.channel_group === 'Organic Search') { const o = get(wk(r.date)); o.odays.add(r.date); o.organic += N(r.sessions); }
+      for (const e of events) { const o = get(wk(e.date)); if (e.type === 'EDM') o.n_edm += 1; else if (e.type === '达人') o.n_kol += 1; else if (e.type === '社媒') o.n_social += 1; else if (e.type === 'PR') o.n_pr += 1; }
+      const avg = (v, n) => (n ? +(v / n).toFixed(1) : null);
+      return [...g.values()].sort((a, b) => (a.week < b.week ? -1 : 1)).map((o) => {
+        const end = shift(o.week, 6);
+        return { week: o.week, label: o.week.slice(5).replace('-', '/') + '–' + end.slice(5).replace('-', '/'), days: o.sdays.size,
+          brand_impr: avg(o.brand_impr, o.sdays.size), series_brand_impr: avg(o.series_brand_impr, o.sdays.size), series_brand_clicks: o.series_brand_clicks,
+          category_impr: avg(o.category_impr, o.sdays.size), organic: avg(o.organic, o.odays.size), n_edm: o.n_edm, n_kol: o.n_kol, n_social: o.n_social, n_pr: o.n_pr };
+      });
     },
   });
 
@@ -151,7 +199,7 @@
     title: '内容类型概览', description: '每类内容本期的发布数、相关渠道在全周期带来的系列商品会话（按商品累加）与加购事件、出现该类触点的系列订单数；EDM 另列 Klaviyo 后台记录的无氧系列页面点击人次（群发与自动邮件合计，已剔除机器人点击）。',
     inputs: ['events', 'daily_channels', 'touches', 'edm_rows'],
     fn: (events, daily_channels, touches, edm_rows) => {
-      const touchMap = { 'EDM': ['EDM'], '达人': ['达人'], 'PR': ['PR'], 'Reddit': [], '官号社媒': ['社媒自然流量'] };
+      const touchMap = { 'EDM': ['EDM'], '达人': ['达人'], '社媒': ['社媒自然流量'], 'PR': ['PR'] };
       const rows = window.rvTypes.map((t) => {
         const rel = daily_channels.filter(REL[t]);
         const ids = new Set(touches.filter((r) => touchMap[t].includes(r.touch_type)).map((r) => r.order_id));
@@ -164,29 +212,59 @@
   });
 
   dash.calc('facts', {
-    title: '复盘要点数字', description: '概览、结论中引用的数字，均由其余数据集计算得出。',
-    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar'],
-    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar) => {
+    title: '复盘要点数字', description: '各板块摘要、概览与结论中引用的数字，均由其余数据集计算得出。',
+    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar', 'search_weekly', 'kol_posts', 'content_rows'],
+    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar, search_weekly, kol_posts, content_rows) => {
+      const sw = search_weekly.filter((r) => r.days > 0), sb = sw.map((r) => r.series_brand_impr);
+      const ow = search_weekly.filter((r) => r.organic !== null);
       const th = (k) => edm_themes.find((r) => r.theme === k) || {};
       const ts = (t) => (touch_summary.find((r) => r.touch_type === t) || {}).orders_any || 0;
       const chSum = (pick) => Math.round(daily_channels.filter(pick).reduce((a, r) => a + N(r.sessions), 0));
       const aff = new Map(); for (const r of daily_channels) if (r.channel_group === 'Affiliate') aff.set(r.date, (aff.get(r.date) || 0) + N(r.sessions));
       const affPeak = [...aff.entries()].sort((a, b) => b[1] - a[1])[0] || ['', 0];
       const cpas = kol_summary.filter((r) => r.ad_cpa !== null && r.ad_spend >= 100).map((r) => r.ad_cpa);
-      const sumViews = (t) => content_calendar.filter((c) => ctype(c) === t && N(c.published)).reduce((a, c) => a + (views(c.note) || 0), 0);
+      const sumViews = (t) => content_calendar.filter((c) => (t === 'Reddit' ? ctype(c) === '社媒' && c.platform === 'Reddit' : ctype(c) === t) && N(c.published)).reduce((a, c) => a + (views(c) || 0), 0);
       const rec = edm_rows.reduce((a, r) => a + r.recipients, 0), clk = edm_rows.reduce((a, r) => a + r.series_clicks, 0);
       const wy = th('无氧主题'), pm = th('黑五与大促');
+      const kv = kol_posts.filter((r) => r.views !== null), ke = kol_posts.filter((r) => r.er !== null);
+      const kolViews = kv.reduce((a, r) => a + r.views, 0), keViews = ke.reduce((a, r) => a + r.views, 0), keInt = ke.reduce((a, r) => a + N(r.likes) + N(r.comments) + N(r.shares), 0);
+      const top2 = [...kol_summary].filter((r) => r.views).sort((a, b) => b.views - a.views).slice(0, 2);
+      const soc = content_rows.filter((r) => r.type.startsWith('社媒')), off = soc.filter((r) => r.type === '社媒 · 官号'), prs = content_rows.filter((r) => r.type === 'PR');
+      const topPost = [...kv].sort((a, b) => b.views - a.views)[0] || {};
+      const ks = new Map(kol_summary.map((r) => [r.creator, r]));
+      const cheap = kol_summary.filter((r) => r.ad_cpa !== null && r.ad_spend >= 100 && r.posts > 0).sort((a, b) => a.ad_cpa - b.ad_cpa)[0] || {};
+      const cheapMax = Math.max(0, ...kv.filter((r) => r.creator === cheap.creator).map((r) => r.views));
+      const mx = (rows) => (rows.length ? Math.max(...rows.map((r) => r.views)) : null), mn = (rows) => (rows.length ? Math.min(...rows.map((r) => r.views)) : null);
+      const spread = [...new Set(kv.map((r) => r.creator + '|' + r.platform))].map((k) => { const [cr, pf] = k.split('|'); const v = kv.filter((r) => r.creator === cr && r.platform === pf && r.views > 0).map((r) => r.views); return v.length > 1 ? { cr, pf, ratio: Math.max(...v) / Math.min(...v) } : null; }).filter(Boolean).sort((a, b) => b.ratio - a.ratio)[0] || {};
+      const offV = off.filter((r) => r.views !== null).sort((a, b) => b.views - a.views), offImg = off.filter((r) => r.views === null);
+      const rd = soc.filter((r) => r.type === '社媒 · Reddit' && r.views).sort((a, b) => b.views - a.views);
       return [{
         end: daily.length ? daily[daily.length - 1].date : '', orders_total: daily.reduce((a, r) => a + r.orders, 0), net_total: +daily.reduce((a, r) => a + r.net, 0).toFixed(2),
         edm_sends: events.filter((e) => e.type === 'EDM').length, edm_clicks: clk, edm_per_k: rec ? +(clk / rec * 1000).toFixed(2) : null,
         edm_wy_clicks: wy.series_clicks, edm_wy_share: clk ? +(wy.series_clicks / clk).toFixed(3) : null, edm_wy_per_k: wy.per_k, edm_promo_per_k: pm.per_k, edm_promo_recipients: pm.recipients, edm_promo_clicks: pm.series_clicks,
         edm_ratio: wy.per_k && pm.per_k ? Math.round(wy.per_k / pm.per_k) : null,
         edm_orders: edm_orders.length, edm_last: edm_orders.filter((r) => r.edm_last === '是').length,
-        kol_n: events.filter((e) => e.type === '达人').length, pr_n: events.filter((e) => e.type === 'PR').length, reddit_n: events.filter((e) => e.type === 'Reddit').length, social_n: events.filter((e) => e.type === '官号社媒').length,
+        kol_n: events.filter((e) => e.type === '达人').length,
         orders_affiliate: ts('联盟'),
-        kol_sessions: chSum(REL['达人']), pr_sessions: chSum(REL['PR']), reddit_sessions: chSum(REL['Reddit']),
+        kol_sessions: chSum(REL['达人']), pr_sessions: chSum(REL['PR']), reddit_sessions: chSum(REL['Reddit']), social_sessions: chSum(REL['社媒']),
         kol_cpa_best: cpas.length ? Math.min(...cpas) : null, kol_cpa_worst: cpas.length ? Math.max(...cpas) : null,
         aff_peak: Math.round(affPeak[1]), aff_peak_date: affPeak[0], pr_views: sumViews('PR'), reddit_views: sumViews('Reddit'),
+        sb_min: sb.length ? Math.min(...sb) : null, sb_max: sb.length ? Math.max(...sb) : null,
+        brand_first: sw.length ? sw[0].brand_impr : null, brand_last: sw.length ? sw[sw.length - 1].brand_impr : null,
+        org_first: ow.length ? ow[0].organic : null, org_last: ow.length ? ow[ow.length - 1].organic : null,
+        kol_views: kolViews, kol_er: keViews ? +(keInt / keViews).toFixed(4) : null, kol_top2: top2.map((r) => r.creator).join(' 与 '), kol_top2_share: kolViews ? +(top2.reduce((a, r) => a + r.views, 0) / kolViews).toFixed(3) : null,
+        social_n: soc.length, official_n: off.length, official_views: off.reduce((a, r) => a + (r.views || 0), 0),
+        pr_n: prs.length, pr_views_n: prs.filter((r) => r.views).length,
+        touch_ads: ts('付费广告'), touch_social: ts('社媒自然流量'), touch_kol: ts('达人'), touch_pr: ts('PR'),
+        exposure_total: kolViews + off.reduce((a, r) => a + (r.views || 0), 0) + sumViews('Reddit') + sumViews('PR'),
+        kol_per10k: kolViews ? +(chSum(REL['达人']) / kolViews * 10000).toFixed(1) : null,
+        top_post_creator: topPost.creator || '', top_post_views: topPost.views ?? null, top_post_er: topPost.er ?? null, top_post_cpa: (ks.get(topPost.creator) || {}).ad_cpa ?? null,
+        cheap_creator: cheap.creator || '', cheap_cpa: cheap.ad_cpa ?? null, cheap_max_views: cheapMax || null,
+        tiktok_max: mx(kv.filter((r) => r.platform === 'TikTok')), igyt_max: mx(kv.filter((r) => ['Instagram', 'YouTube'].includes(r.platform))), tiktok_n: kol_posts.filter((r) => r.platform === 'TikTok').length,
+        s_min: mn(kv.filter((r) => r.level === 'S')), b_max: mx(kv.filter((r) => r.level === 'B')),
+        spread_creator: spread.cr || '', spread_ratio: spread.ratio ? Math.round(spread.ratio) : null,
+        off_top_name: offV[0] ? offV[0].name : '', off_top_views: offV[0] ? offV[0].views : null, off_top_likes: offV[0] ? offV[0].likes : null, off_next_views: offV[1] ? offV[1].views : null, off_img_likes_max: offImg.length ? Math.max(...offImg.map((r) => N(r.likes))) : null,
+        rd1_views: rd[0] ? rd[0].views : null, rd1_comments: rd[0] ? rd[0].comments : null, rd1_likes: rd[0] ? rd[0].likes : null, rd2_views: rd[1] ? rd[1].views : null, rd2_comments: rd[1] ? rd[1].comments : null,
       }];
     },
   });

@@ -12,10 +12,16 @@
 | 概览 | 各类内容的发布数、相关渠道会话与加购、订单触点 |
 | 时间线 | 系列每日指标叠加内容释放事件，可查看释放前后 3 天对比 |
 | EDM | Klaviyo 后台记录，群发与自动邮件合并，按内容主题看拉动，按成交路径看转化 |
-| 达人、PR 与社媒 | 达人账号汇总（含投放表现）与 PR、Reddit、官号内容明细 |
+| 达人 | 逐条内容的播放与互动，按达人汇总并合并投放表现 |
+| 社媒 | 官号与 Reddit 内容的播放、互动及发布前后相关渠道会话 |
+| PR | 报道浏览量及发布前后 PR 来源会话 |
+| 品牌搜索 | Search Console 品牌词曝光与自然搜索会话 |
 | 成交路径 | 系列订单下单前的触点类型 |
+| 内容分析 | 基于本期数据的内容表现分析与数据局限 |
 | 数据核对 | 内容日历与 Klaviyo、Convbox 之间的不一致 |
 | 结论与建议 | 每次刷新时更新 |
+
+各复盘板块开头附一段要点说明，数字随数据自动计算。
 
 ## 数据来源
 
@@ -25,7 +31,8 @@
 | `data/orders.csv` | Shopify 订单（已排除取消单） |
 | `data/touches.csv` | Convbox 订单触点，Klaviyo 触点统一归为 EDM |
 | `data/edm_emails.csv` | Klaviyo 后台逐封 EDM 记录与无氧系列页面点击（EDM 以此为准） |
-| `data/content_calendar.csv` | 市场团队提供的内容释放日历 |
+| `data/content_calendar.csv` | 市场团队提供的内容释放日历，附播放与互动（TikTok 后台截至 11-26；Instagram、YouTube 与官号为 11-30 网页抓取；Reddit、PR 为日历登记） |
+| `data/brand_search.csv` | Google Search Console（美国）品牌词与品类词每日曝光、点击 |
 | `data/kol_ads.csv` | 使用达人内容的 Meta P16 专投广告表现 |
 
 `index.html` 为可直接打开的独立页面；`dashboard/` 为 Claude 看板中的页面文件。

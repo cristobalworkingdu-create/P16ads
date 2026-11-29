@@ -9,6 +9,7 @@
 .rv-section { display: grid; gap: var(--cds-gap-md); min-width: 0; }
 .rv-h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.rv-summary { margin: 0; max-width: 82ch; line-height: 1.7; padding: 10px 14px; border-left: 3px solid var(--color-border-line); background: var(--color-panel); border-radius: var(--cds-radius); }
 .rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
 .rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
 .rv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
@@ -57,7 +58,12 @@
 .rv-order { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--color-border-line); }
 .rv-order b { font-weight: 600; min-width: 64px; }
 .rv-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
-.rv-chip i { width: 7px; height: 7px; border-radius: 50%; }
+.rv-chip i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.rv-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--cds-gap-lg); min-height: 180px; }
+.rv-panel { min-width: 0; }
+.rv-panel-title { font-size: 12px; color: var(--color-fg-muted); margin-bottom: 4px; }
+.rv-panel svg text { fill: var(--cds-text-secondary); font-size: 10px; }
+.rv-order-legend { position: sticky; top: 0; background: var(--color-panel); padding: 4px 0 8px; border-bottom: 1px solid var(--color-border-line); z-index: 1; }
 .rv-checks { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: 13px; line-height: 1.6; }
 .rv-concl { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; line-height: 1.7; max-width: 82ch; }
 .rv-foot { color: var(--color-fg-muted); font-size: 12px; border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
@@ -74,12 +80,12 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="overview">
     <h2>本期内容释放与效果概览</h2>
-    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。EDM 的贡献以 Klaviyo 后台为准：“Klaviyo 无氧点击人次”为群发与自动邮件合计，只统计落到 P16 落地页、P16 / P18 / 杠铃片 / 地垫商品页的邮件点击，已剔除 Klaviyo 标记的机器人点击，大促页等混合页面的点击不计入。EDM 的“本期发布”为群发封数。“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
+    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。EDM 的贡献以 Klaviyo 后台为准：“Klaviyo 无氧点击人次”为群发与自动邮件合计，只统计落到 P16 落地页、P16 / P18 / 杠铃片 / 地垫商品页的邮件点击，已剔除 Klaviyo 标记的机器人点击，大促页等混合页面的点击不计入。四类内容按同一口径并列：“本期发布”为发布数（EDM 为群发封数），“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
     <div class="rv-kpis">
-      <div class="rv-kpi"><span class="rv-kpi-label">系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span><span class="rv-kpi-note">净销售额 <span data-draw="fact" data-k="net_total" data-source="facts" data-field="net_total" data-row="0">—</span></span></div>
-      <div class="rv-kpi"><span class="rv-kpi-label">EDM 无氧点击人次</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="edm_clicks" data-source="facts" data-field="edm_clicks" data-row="0">—</span><span class="rv-kpi-note">群发 <span data-draw="fact" data-k="edm_sends" data-source="facts" data-field="edm_sends" data-row="0">—</span> 封，含自动邮件</span></div>
-      <div class="rv-kpi"><span class="rv-kpi-label">经过 EDM 的系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span><span class="rv-kpi-note">其中以 EDM 收尾 <span data-draw="fact" data-k="edm_last" data-source="facts" data-field="edm_last" data-row="0">—</span> 单</span></div>
-      <div class="rv-kpi"><span class="rv-kpi-label">达人内容发布</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span><span class="rv-kpi-note">PR <span data-draw="fact" data-k="pr_n" data-source="facts" data-field="pr_n" data-row="0">—</span> 篇 · Reddit <span data-draw="fact" data-k="reddit_n" data-source="facts" data-field="reddit_n" data-row="0">—</span> 帖 · 官号 <span data-draw="fact" data-k="social_n" data-source="facts" data-field="social_n" data-row="0">—</span> 条</span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">EDM 群发（封）</span><span class="rv-kpi-value dash-skeleton" data-draw="kpi" data-t="EDM" data-f="released" data-source="overview" data-field="released" data-where="type=EDM">—</span><span class="rv-kpi-note">相关渠道商品会话 <span data-draw="kpi" data-t="EDM" data-f="sessions" data-source="overview" data-field="sessions" data-where="type=EDM">—</span> · 订单触点 <span data-draw="kpi" data-t="EDM" data-f="orders_touch" data-source="overview" data-field="orders_touch" data-where="type=EDM">—</span> · 无氧点击 <span data-draw="kpi" data-t="EDM" data-f="klaviyo_clicks" data-source="overview" data-field="klaviyo_clicks" data-where="type=EDM">—</span></span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">达人内容（条）</span><span class="rv-kpi-value dash-skeleton" data-draw="kpi" data-t="达人" data-f="released" data-source="overview" data-field="released" data-where="type=%E8%BE%BE%E4%BA%BA">—</span><span class="rv-kpi-note">相关渠道商品会话 <span data-draw="kpi" data-t="达人" data-f="sessions" data-source="overview" data-field="sessions" data-where="type=%E8%BE%BE%E4%BA%BA">—</span> · 订单触点 <span data-draw="kpi" data-t="达人" data-f="orders_touch" data-source="overview" data-field="orders_touch" data-where="type=%E8%BE%BE%E4%BA%BA">—</span></span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">社媒内容（条，官号与 Reddit）</span><span class="rv-kpi-value dash-skeleton" data-draw="kpi" data-t="社媒" data-f="released" data-source="overview" data-field="released" data-where="type=%E7%A4%BE%E5%AA%92">—</span><span class="rv-kpi-note">相关渠道商品会话 <span data-draw="kpi" data-t="社媒" data-f="sessions" data-source="overview" data-field="sessions" data-where="type=%E7%A4%BE%E5%AA%92">—</span> · 订单触点 <span data-draw="kpi" data-t="社媒" data-f="orders_touch" data-source="overview" data-field="orders_touch" data-where="type=%E7%A4%BE%E5%AA%92">—</span></span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">PR 报道（篇）</span><span class="rv-kpi-value dash-skeleton" data-draw="kpi" data-t="PR" data-f="released" data-source="overview" data-field="released" data-where="type=PR">—</span><span class="rv-kpi-note">相关渠道商品会话 <span data-draw="kpi" data-t="PR" data-f="sessions" data-source="overview" data-field="sessions" data-where="type=PR">—</span> · 订单触点 <span data-draw="kpi" data-t="PR" data-f="orders_touch" data-source="overview" data-field="orders_touch" data-where="type=PR">—</span></span></div>
     </div>
     <div class="rv-card rv-scroll">
       <table class="rv-table" id="overview-table" data-source="overview" data-row-key="type">
@@ -91,23 +97,23 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="timeline">
     <h2>内容释放时间线</h2>
-    <p class="rv-sub">折线为系列每日指标，下方各行圆点为当天释放的内容（EDM 只标群发日，自动邮件每天都在发送，不单独标注）。点一个圆点，查看当天该类内容的明细和前后 3 天对比（前 = 释放前 3 天日均，后 = 释放当天起 3 天日均）。同一天往往有多类内容同时释放，对比只能说明时间上的同步，不能单独归因。</p>
+    <p class="rv-sub">折线为系列每日指标，下方各行圆点为当天释放的内容（EDM 只标群发日，自动邮件每天都在发送，不单独标注）。点一个圆点，查看当天该类内容的明细和前后 3 天对比（前 = 释放前 3 天日均，后 = 释放当天起 3 天日均）。转化率 = 订单 ÷ 系列会话（会话按商品累加，因此转化率偏低，适合看趋势而非绝对值）；单日订单少、波动大，粗线为近 7 日滚动值。同一天往往有多类内容同时释放，对比只能说明时间上的同步，不能单独归因。</p>
     <div class="rv-bar">
       <span class="rv-field">指标
         <span class="rv-seg" id="metric-seg">
           <button type="button" class="is-on" data-metric="sessions">系列会话</button>
           <button type="button" data-metric="atc">加购事件</button>
-          <button type="button" data-metric="email">邮件与短信会话</button>
           <button type="button" data-metric="orders">订单</button>
+          <button type="button" data-metric="net">净销售额</button>
+          <button type="button" data-metric="cvr">转化率</button>
         </span>
       </span>
     </div>
     <div class="rv-legend" id="type-legend">
       <span><i data-t="EDM"></i>EDM 群发</span>
       <span><i data-t="达人"></i>达人</span>
+      <span><i data-t="社媒"></i>社媒（官号与 Reddit）</span>
       <span><i data-t="PR"></i>PR</span>
-      <span><i data-t="Reddit"></i>Reddit</span>
-      <span><i data-t="官号社媒"></i>官号社媒</span>
     </div>
     <div class="rv-card"><div class="rv-chart dash-skeleton" id="timeline-chart" data-draw="timeline" data-source="daily events"></div></div>
     <div class="rv-card" id="event-detail"><div class="rv-detail" data-draw="event-detail" data-source="event_windows"></div></div>
@@ -115,6 +121,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="edm">
     <h2>EDM 复盘</h2>
+    <p class="rv-summary">本期 EDM 共带来 <span data-draw="fact" data-k="edm_clicks" data-source="facts" data-field="edm_clicks" data-row="0">—</span> 人次无氧点击，其中 <span data-draw="fact" data-k="edm_wy_share" data-source="facts" data-field="edm_wy_share" data-row="0">—</span> 来自无氧主题邮件；无氧主题邮件每千封带来的无氧点击约为黑五与大促邮件的 <span data-draw="fact" data-k="edm_ratio" data-source="facts" data-field="edm_ratio" data-row="0">—</span> 倍。<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单系列订单在成交前经过 EDM，其中 <span data-draw="fact" data-k="edm_last" data-source="facts" data-field="edm_last" data-row="0">—</span> 单以 EDM 收尾。</p>
     <p class="rv-sub">EDM 以 Klaviyo 后台为准，群发与自动邮件合并分析。“无氧点击”只统计落到无氧系列页面的点击人次，已剔除机器人点击；“每千封无氧点击”用于比较发送量不同的邮件。</p>
     <h3 class="rv-h3">拉动：什么内容把人带到无氧页面</h3>
     <div class="rv-card rv-scroll">
@@ -142,24 +149,64 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
   </section>
 
   <section class="rv-section" id="creators">
-    <h2>达人、PR 与社媒复盘</h2>
-    <p class="rv-sub">达人内容按账号汇总：日历中的发布条数与预算，以及同一账号内容投成 Meta 广告后的表现（P16 专投广告，加购为 Convbox 记录）。达人链接大多没有单独的追踪参数，直接流量只能按渠道整体看。</p>
+    <h2>达人复盘</h2>
+    <p class="rv-summary">本期达人内容 <span data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span> 条，合计播放 <span data-draw="fact" data-k="kol_views" data-source="facts" data-field="kol_views" data-row="0">—</span>，互动率 <span data-draw="fact" data-k="kol_er" data-source="facts" data-field="kol_er" data-row="0">—</span>；播放主要集中在 <span data-draw="fact" data-k="kol_top2" data-source="facts" data-field="kol_top2" data-row="0">—</span> 两位，合计占 <span data-draw="fact" data-k="kol_top2_share" data-source="facts" data-field="kol_top2_share" data-row="0">—</span>。达人渠道全周期直接带来 <span data-draw="fact" data-k="kol_sessions" data-source="facts" data-field="kol_sessions" data-row="0">—</span> 个系列会话；内容投成广告后，单次加购成本在 <span data-draw="fact" data-k="kol_cpa_best" data-source="facts" data-field="kol_cpa_best" data-row="0">—</span> 至 <span data-draw="fact" data-k="kol_cpa_worst" data-source="facts" data-field="kol_cpa_worst" data-row="0">—</span> 之间。</p>
+    <p class="rv-sub">逐条列出达人内容的播放与互动。TikTok 取 TikTok 后台数据（截至 11-26）；Instagram、YouTube 的播放与互动为 11-30 网页抓取（达人合作管理表中的播放量登记较早，偏低，故以网页数据为准）；Facebook 播放取管理表，互动为网页抓取。图文帖无播放量，互动率留空。互动率 =（赞 + 评 + 转）÷ 播放。达人内容已配置专属追踪链接或折扣码，但实际导流很少，此处直接流量按渠道整体统计。</p>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="kol-posts" data-source="kol_posts" data-row-key="track_id">
+        <thead><tr><th class="l" data-field="date">发布日</th><th class="l" data-field="creator">达人</th><th class="l" data-field="platform">平台</th><th class="l" data-field="level">级别</th><th data-field="views">播放</th><th data-field="likes">赞</th><th data-field="comments">评论</th><th data-field="shares">转发</th><th data-field="er">互动率</th><th class="l" data-field="source">数据来源</th></tr></thead>
+        <tbody data-draw="kol-posts-body"></tbody>
+      </table>
+    </div>
+    <h3 class="rv-h3">按达人汇总，含投成广告后的表现</h3>
     <div class="rv-card rv-scroll">
       <table class="rv-table" id="kol-table" data-source="kol_summary" data-row-key="creator">
-        <thead><tr><th class="l" data-field="creator">达人账号</th><th class="l" data-field="platforms">平台</th><th class="l" data-field="level">级别</th><th data-field="posts">发布条数</th><th data-field="plays">播放（TikTok）</th><th data-field="budget">日历预算</th><th data-field="ad_spend">投放花费</th><th data-field="ad_atc">投放加购</th><th data-field="ad_cpa">单次加购</th><th data-field="ad_orders">投放归因订单</th></tr></thead>
+        <thead><tr><th class="l" data-field="creator">达人账号</th><th class="l" data-field="platforms">平台</th><th class="l" data-field="level">级别</th><th data-field="posts">发布条数</th><th data-field="views">合计播放</th><th data-field="ad_spend">投放花费</th><th data-field="ad_atc">投放加购</th><th data-field="ad_cpa">单次加购</th><th data-field="ad_orders">投放归因订单</th></tr></thead>
         <tbody data-draw="kol-body"></tbody>
       </table>
     </div>
+  </section>
+
+  <section class="rv-section" id="social">
+    <h2>社媒复盘</h2>
+    <p class="rv-summary">本期社媒发布 <span data-draw="fact" data-k="social_n" data-source="facts" data-field="social_n" data-row="0">—</span> 条，其中官号 <span data-draw="fact" data-k="official_n" data-source="facts" data-field="official_n" data-row="0">—</span> 条、合计播放 <span data-draw="fact" data-k="official_views" data-source="facts" data-field="official_views" data-row="0">—</span>，Reddit 帖子登记浏览合计 <span data-draw="fact" data-k="reddit_views" data-source="facts" data-field="reddit_views" data-row="0">—</span>。社媒自然流量全周期带来 <span data-draw="fact" data-k="social_sessions" data-source="facts" data-field="social_sessions" data-row="0">—</span> 个系列会话，其中来自 Reddit 的只有 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个。</p>
+    <p class="rv-sub">社媒内容包括 MERACH 官号与 Reddit 帖子。Reddit 的浏览与互动为内容日历登记的数据（r/Merach_Fitness 等未登记的帖子无法抓取，显示为“—”）；官号 Instagram 帖子的播放与互动为 11-30 网页抓取，图文帖无播放量。互动率 =（赞 + 评 + 转）÷ 浏览。“相关渠道”为社媒自然流量（含 Reddit，不含已计入达人的 Instagram、YouTube），比较发布前 3 天与发布当天起 3 天的系列日均会话；同一天有多条内容时共用当天数据。</p>
     <div class="rv-card rv-scroll">
-      <table class="rv-table" id="other-content" data-source="content_rows" data-row-key="track_id">
-        <thead><tr><th class="l" data-field="date">发布日</th><th class="l" data-field="type">类型</th><th class="l" data-field="name">内容</th><th class="l" data-field="account">账号 / 媒体</th><th data-field="views">浏览量</th><th data-field="budget">预算</th><th data-field="post_rel">后 3 天相关渠道日均会话</th><th data-field="pre_rel">前 3 天</th></tr></thead>
-        <tbody data-draw="content-body"></tbody>
+      <table class="rv-table" id="social-content" data-source="social_rows" data-row-key="track_id">
+        <thead><tr><th class="l" data-field="date">发布日</th><th class="l" data-field="type">类型</th><th class="l" data-field="name">内容</th><th class="l" data-field="account">账号</th><th data-field="views">浏览 / 播放</th><th data-field="likes">赞</th><th data-field="comments">评论</th><th data-field="shares">转发</th><th data-field="er">互动率</th><th data-field="post_rel">后 3 天相关渠道日均会话</th><th data-field="pre_rel">前 3 天</th></tr></thead>
+        <tbody data-draw="social-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rv-section" id="pr">
+    <h2>PR 复盘</h2>
+    <p class="rv-summary">本期 PR 报道 <span data-draw="fact" data-k="pr_n" data-source="facts" data-field="pr_n" data-row="0">—</span> 篇，其中 <span data-draw="fact" data-k="pr_views_n" data-source="facts" data-field="pr_views_n" data-row="0">—</span> 篇有登记浏览量，合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>。PR 来源全周期只带来 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个系列会话，报道发布后无氧系列品牌词的搜索没有明显变化。</p>
+    <p class="rv-sub">PR 报道来自内容日历登记，浏览量以日历为准。“相关渠道”为 Convbox 记录的 PR 来源，比较发布前 3 天与发布当天起 3 天的系列日均会话。</p>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="pr-content" data-source="pr_rows" data-row-key="track_id">
+        <thead><tr><th class="l" data-field="date">发布日</th><th class="l" data-field="name">报道</th><th class="l" data-field="account">媒体</th><th data-field="views">浏览量</th><th data-field="post_rel">后 3 天相关渠道日均会话</th><th data-field="pre_rel">前 3 天</th></tr></thead>
+        <tbody data-draw="pr-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rv-section" id="search">
+    <h2>品牌搜索</h2>
+    <p class="rv-summary">无氧系列品牌词的周日均曝光一直在 <span data-draw="fact" data-k="sb_min" data-source="facts" data-field="sb_min" data-row="0">—</span> 至 <span data-draw="fact" data-k="sb_max" data-source="facts" data-field="sb_max" data-row="0">—</span> 之间，没有随内容发布明显变化；全部品牌词曝光的增长主要来自其他产品的搜索。自然搜索带到系列商品的会话从首周日均 <span data-draw="fact" data-k="org_first" data-source="facts" data-field="org_first" data-row="0">—</span> 升到最近一周的 <span data-draw="fact" data-k="org_last" data-source="facts" data-field="org_last" data-row="0">—</span>。</p>
+    <p class="rv-sub">数据来自 Google Search Console（美国，自然搜索结果的曝光与点击），按周取日均；首尾两周不满 7 天，Search Console 约有 2 天延迟。“无氧系列品牌词”为 merach 加 P15–P18、smith、bench、bumper、floor 等词，不含振动板；“无氧品类非品牌词”为 smith machine、weight bench、bumper plate、gym floor 等不含品牌名的搜索。Search Console 不公开低频搜索词，实际量略高于统计值；品牌搜索同时受黑五影响，无法单独归因到某条内容。</p>
+    <div class="rv-card"><div class="rv-panels dash-skeleton" data-draw="search-chart" data-source="search_weekly"></div></div>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="search-table" data-source="search_weekly" data-row-key="week">
+        <thead><tr><th class="l" data-field="label">周</th><th data-field="brand_impr">全部品牌词曝光</th><th data-field="series_brand_impr">无氧品牌词曝光</th><th data-field="series_brand_clicks">无氧品牌词点击（合计）</th><th data-field="category_impr">无氧品类非品牌词曝光</th><th data-field="organic">自然搜索系列商品会话</th><th data-field="n_edm">EDM 群发</th><th data-field="n_kol">达人</th><th data-field="n_social">社媒</th><th data-field="n_pr">PR</th></tr></thead>
+        <tbody data-draw="search-body"></tbody>
       </table>
     </div>
   </section>
 
   <section class="rv-section" id="paths">
     <h2>成交路径中的内容触点</h2>
+    <p class="rv-summary">本期 <span data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span> 单系列订单中，<span data-draw="fact" data-k="touch_ads" data-source="facts" data-field="touch_ads" data-row="0">—</span> 单经过付费广告，<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单经过 EDM，<span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单经过联盟（未登记在内容日历）；经过社媒、达人内容的订单分别只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单和 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单。</p>
     <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。</p>
     <div class="rv-two">
       <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary"></div></div>
@@ -171,19 +218,37 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     </details>
   </section>
 
+  <section class="rv-section" id="analysis">
+    <h2>内容分析</h2>
+    <p class="rv-summary">只看本期数据，内容的作用主要是为广告提供素材和积累声量。各条内容已配置专属追踪链接或折扣码，但实际导流有限，直接带来流量与订单的作用很弱。</p>
+    <ol class="rv-concl">
+      <li><b>内容带来大量曝光，但几乎不产生可追踪的流量。</b>本期达人、官号、Reddit 与 PR 内容合计约 <span data-draw="fact" data-k="exposure_total" data-source="facts" data-field="exposure_total" data-row="0">—</span> 次曝光；达人内容每 1 万次播放只带来约 <span data-draw="fact" data-k="kol_per10k" data-source="facts" data-field="kol_per10k" data-row="0">—</span> 个系列会话，Reddit 全周期带来 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个，PR 带来 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个。<span data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span> 单系列订单中，经过社媒与达人内容的分别只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单和 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单，成交主要依靠付费广告（<span data-draw="fact" data-k="touch_ads" data-source="facts" data-field="touch_ads" data-row="0">—</span> 单）与 EDM（<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单）。各条内容已配置专属追踪链接或折扣码，实际导流仍然有限，说明受众看完内容后很少直接点击进站。</li>
+      <li><b>达人内容的自然热度与广告转化不一致。</b>自然播放最高的一条来自 <span data-draw="fact" data-k="top_post_creator" data-source="facts" data-field="top_post_creator" data-row="0">—</span>（<span data-draw="fact" data-k="top_post_views" data-source="facts" data-field="top_post_views" data-row="0">—</span> 次，互动率 <span data-draw="fact" data-k="top_post_er" data-source="facts" data-field="top_post_er" data-row="0">—</span>），但该账号内容投成广告后单次加购成本为 <span data-draw="fact" data-k="top_post_cpa" data-source="facts" data-field="top_post_cpa" data-row="0">—</span>；<span data-draw="fact" data-k="cheap_creator" data-source="facts" data-field="cheap_creator" data-row="0">—</span> 的单条自然播放最高只有 <span data-draw="fact" data-k="cheap_max_views" data-source="facts" data-field="cheap_max_views" data-row="0">—</span>，投成广告后单次加购成本却仅 <span data-draw="fact" data-k="cheap_cpa" data-source="facts" data-field="cheap_cpa" data-row="0">—</span>。生活方式类内容更适合获取曝光，产品展示、开箱类内容更适合作为广告素材，合作评估宜区分这两种用途，而非只看播放。</li>
+      <li><b>平台与单条内容比达人级别更能决定表现。</b>Instagram 与 YouTube 单条播放最高 <span data-draw="fact" data-k="igyt_max" data-source="facts" data-field="igyt_max" data-row="0">—</span>，TikTok 发布 <span data-draw="fact" data-k="tiktok_n" data-source="facts" data-field="tiktok_n" data-row="0">—</span> 条，单条最高仅 <span data-draw="fact" data-k="tiktok_max" data-source="facts" data-field="tiktok_max" data-row="0">—</span>。S 级达人单条播放最低 <span data-draw="fact" data-k="s_min" data-source="facts" data-field="s_min" data-row="0">—</span>，而 B 级达人单条最高达 <span data-draw="fact" data-k="b_max" data-source="facts" data-field="b_max" data-row="0">—</span>；同一达人 <span data-draw="fact" data-k="spread_creator" data-source="facts" data-field="spread_creator" data-row="0">—</span> 同一平台不同帖子的播放相差约 <span data-draw="fact" data-k="spread_ratio" data-source="facts" data-field="spread_ratio" data-row="0">—</span> 倍。</li>
+      <li><b>官号视频明显好于图文，但头部视频的数字需先核实。</b><span data-draw="fact" data-k="off_top_name" data-source="facts" data-field="off_top_name" data-row="0">—</span> 播放 <span data-draw="fact" data-k="off_top_views" data-source="facts" data-field="off_top_views" data-row="0">—</span>、点赞 <span data-draw="fact" data-k="off_top_likes" data-source="facts" data-field="off_top_likes" data-row="0">—</span>，其余官号视频最高播放 <span data-draw="fact" data-k="off_next_views" data-source="facts" data-field="off_next_views" data-row="0">—</span>，图文帖点赞最多 <span data-draw="fact" data-k="off_img_likes_max" data-source="facts" data-field="off_img_likes_max" data-row="0">—</span>。头部视频与其他内容差距过大，可能有付费加热，核实前不宜作为自然表现的标杆。</li>
+      <li><b>Reddit 提问式讨论帖带来讨论，但不带来流量。</b>表现最好的两条均为 r/GarageGym 的提问帖，浏览分别为 <span data-draw="fact" data-k="rd1_views" data-source="facts" data-field="rd1_views" data-row="0">—</span> 与 <span data-draw="fact" data-k="rd2_views" data-source="facts" data-field="rd2_views" data-row="0">—</span>，评论 <span data-draw="fact" data-k="rd1_comments" data-source="facts" data-field="rd1_comments" data-row="0">—</span> 与 <span data-draw="fact" data-k="rd2_comments" data-source="facts" data-field="rd2_comments" data-row="0">—</span>，但点赞只有 <span data-draw="fact" data-k="rd1_likes" data-source="facts" data-field="rd1_likes" data-row="0">—</span>。这类内容的作用是口碑铺垫，而非导流。</li>
+      <li><b>PR 曝光集中在独家报道，看不到后续效应。</b><span data-draw="fact" data-k="pr_n" data-source="facts" data-field="pr_n" data-row="0">—</span> 篇报道中只有 <span data-draw="fact" data-k="pr_views_n" data-source="facts" data-field="pr_views_n" data-row="0">—</span> 篇有浏览数据，合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>，均为独家报道；发布后 PR 来源会话与无氧品牌词搜索均无明显变化。品牌搜索同期受黑五干扰，不能据此断定 PR 无效。</li>
+      <li><b>EDM 的拉动取决于内容主题而非发送量。</b>无氧主题邮件每千封带来的无氧点击约为大促邮件的 <span data-draw="fact" data-k="edm_ratio" data-source="facts" data-field="edm_ratio" data-row="0">—</span> 倍；大促邮件发送 <span data-draw="fact" data-k="edm_promo_recipients" data-source="facts" data-field="edm_promo_recipients" data-row="0">—</span> 封，只带来 <span data-draw="fact" data-k="edm_promo_clicks" data-source="facts" data-field="edm_promo_clicks" data-row="0">—</span> 次无氧点击。</li>
+    </ol>
+    <p class="rv-sub">数据的局限：内容对品牌认知与搜索的间接作用无法从中分离——自然搜索带到系列商品的会话从首周日均 <span data-draw="fact" data-k="org_first" data-source="facts" data-field="org_first" data-row="0">—</span> 升到最近一周的 <span data-draw="fact" data-k="org_last" data-source="facts" data-field="org_last" data-row="0">—</span>，但与新品上市、黑五重叠；TikTok 数据截至 11-26，其他平台为 11-30 网页抓取，发布较晚的内容数据偏少；各平台对“播放”的定义不同，跨平台比较只看量级。</p>
+  </section>
+
   <section class="rv-section" id="checks">
     <h2>数据核对</h2>
     <p class="rv-sub">内容日历与 Klaviyo 后台、Convbox 记录之间不一致或缺失的地方。EDM 以 Klaviyo 后台为准。</p>
-    <div class="rv-card"><ol class="rv-checks" data-draw="checks" data-source="checks"></ol></div>
+    <details class="rv-more">
+      <summary>查看核对明细</summary>
+      <div class="rv-card"><ol class="rv-checks" data-draw="checks" data-source="checks"></ol></div>
+    </details>
   </section>
 
   <section class="rv-section" id="conclusions">
     <h2>结论与建议</h2>
     <ol class="rv-concl">
       <li><b>EDM 的拉动取决于内容是否以无氧为主题。</b>本期 EDM 共带来 <span data-draw="fact" data-k="edm_clicks" data-source="facts" data-field="edm_clicks" data-row="0">—</span> 人次无氧点击，其中 <span data-draw="fact" data-k="edm_wy_share" data-source="facts" data-field="edm_wy_share" data-row="0">—</span> 来自无氧主题邮件。无氧主题邮件每千封带来 <span data-draw="fact" data-k="edm_wy_per_k" data-source="facts" data-field="edm_wy_per_k" data-row="0">—</span> 次无氧点击，约为黑五与大促邮件（<span data-draw="fact" data-k="edm_promo_per_k" data-source="facts" data-field="edm_promo_per_k" data-row="0">—</span> 次）的 <span data-draw="fact" data-k="edm_ratio" data-source="facts" data-field="edm_ratio" data-row="0">—</span> 倍；黑五与大促邮件发送 <span data-draw="fact" data-k="edm_promo_recipients" data-source="facts" data-field="edm_promo_recipients" data-row="0">—</span> 封，只带来 <span data-draw="fact" data-k="edm_promo_clicks" data-source="facts" data-field="edm_promo_clicks" data-row="0">—</span> 次无氧点击。系列订单中有 <span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单在成交前经过 EDM，其中 <span data-draw="fact" data-k="edm_last" data-source="facts" data-field="edm_last" data-row="0">—</span> 单以 EDM 收尾。建议：大促邮件加入无氧专属模块和直达链接；购后、浏览未购等自动邮件加入无氧推荐；无氧主题邮件之后 2 至 3 天内跟进一封带明确优惠的邮件。</li>
-      <li><b>达人内容的价值主要在于作为广告素材，自然流量很弱。</b>本期达人内容 <span data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span> 条，达人相关渠道全周期只带来 <span data-draw="fact" data-k="kol_sessions" data-source="facts" data-field="kol_sessions" data-row="0">—</span> 个系列会话。同一批内容投成广告后，单次加购成本从 <span data-draw="fact" data-k="kol_cpa_best" data-source="facts" data-field="kol_cpa_best" data-row="0">—</span> 到 <span data-draw="fact" data-k="kol_cpa_worst" data-source="facts" data-field="kol_cpa_worst" data-row="0">—</span> 不等。建议合作时要求授权投放，并为每位达人提供带追踪参数的专属链接或折扣码。</li>
+      <li><b>达人内容的价值主要在于作为广告素材，自然流量很弱。</b>本期达人内容 <span data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span> 条，达人相关渠道全周期只带来 <span data-draw="fact" data-k="kol_sessions" data-source="facts" data-field="kol_sessions" data-row="0">—</span> 个系列会话。同一批内容投成广告后，单次加购成本从 <span data-draw="fact" data-k="kol_cpa_best" data-source="facts" data-field="kol_cpa_best" data-row="0">—</span> 到 <span data-draw="fact" data-k="kol_cpa_worst" data-source="facts" data-field="kol_cpa_worst" data-row="0">—</span> 不等。建议合作时要求授权投放，把达人内容的主要价值放在广告素材上。</li>
       <li><b>联盟渠道在成交中出现得比预期多，但没有登记在日历里。</b>联盟（bixgrow）出现在 <span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单系列订单的路径中，单日最高带来 <span data-draw="fact" data-k="aff_peak" data-source="facts" data-field="aff_peak" data-row="0">—</span> 个会话（<span data-draw="fact" data-k="aff_peak_date" data-source="facts" data-field="aff_peak_date" data-row="0">—</span>）。建议把联盟伙伴的发布也登记进内容日历，便于复盘。</li>
-      <li><b>PR 与 Reddit 曝光大，但几乎没有可追踪的直接流量。</b>PR 报道登记浏览量合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>，PR 渠道全周期只有 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个系列会话；Reddit 帖子登记浏览量合计 <span data-draw="fact" data-k="reddit_views" data-source="facts" data-field="reddit_views" data-row="0">—</span>，Reddit 渠道只有 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个会话。这两类内容更适合用品牌搜索量来评估，建议后续把 Google 品牌词搜索量与自然搜索会话一起纳入复盘。</li>
+      <li><b>社媒有一定自然流量，Reddit 与 PR 曝光大但几乎没有可追踪的直接流量，品牌搜索也未见对应的抬升。</b>社媒自然流量全周期带来 <span data-draw="fact" data-k="social_sessions" data-source="facts" data-field="social_sessions" data-row="0">—</span> 个系列会话，主要来自 Facebook 等官方社媒，其中来自 Reddit 的只有 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个，而 Reddit 帖子登记浏览量合计 <span data-draw="fact" data-k="reddit_views" data-source="facts" data-field="reddit_views" data-row="0">—</span>。PR 报道登记浏览量合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>，PR 渠道全周期只有 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个系列会话。Search Console 中无氧系列品牌词的周日均曝光一直在 <span data-draw="fact" data-k="sb_min" data-source="facts" data-field="sb_min" data-row="0">—</span> 至 <span data-draw="fact" data-k="sb_max" data-source="facts" data-field="sb_max" data-row="0">—</span> 之间，PR 与 Reddit 发布后没有明显变化；全部品牌词曝光从首周日均 <span data-draw="fact" data-k="brand_first" data-source="facts" data-field="brand_first" data-row="0">—</span> 升到最近一周的 <span data-draw="fact" data-k="brand_last" data-source="facts" data-field="brand_last" data-row="0">—</span>，增长主要来自其他产品的搜索，同期正值黑五。自然搜索带到系列商品的会话从首周日均 <span data-draw="fact" data-k="org_first" data-source="facts" data-field="org_first" data-row="0">—</span> 升到最近一周的 <span data-draw="fact" data-k="org_last" data-source="facts" data-field="org_last" data-row="0">—</span>。建议 PR 与 Reddit 内容中固定出现“MERACH P16”与“angled smith machine”等可搜索的名称，并持续跟踪这两个词的搜索量。</li>
     </ol>
   </section>
 

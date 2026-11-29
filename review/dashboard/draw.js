@@ -15,9 +15,11 @@
   const FMT = {
     orders_total: fInt, net_total: usd, edm_sends: fInt, edm_clicks: fInt, edm_per_k: f2, edm_wy_clicks: fInt, edm_wy_share: pct, edm_wy_per_k: f2, edm_promo_per_k: f2,
     edm_promo_recipients: fInt, edm_promo_clicks: fInt, edm_ratio: fInt, edm_orders: fInt, edm_last: fInt,
-    kol_n: fInt, pr_n: fInt, reddit_n: fInt, social_n: fInt, orders_affiliate: fInt,
+    kol_n: fInt, orders_affiliate: fInt, social_sessions: fInt,
     kol_sessions: fInt, pr_sessions: fInt, reddit_sessions: fInt, kol_cpa_best: usd1, kol_cpa_worst: usd1, aff_peak: fInt, aff_peak_date: (d) => md(d),
-    pr_views: fInt, reddit_views: fInt,
+    pr_views: fInt, reddit_views: fInt, sb_min: f1, sb_max: f1, brand_first: fInt, brand_last: fInt, org_first: f1, org_last: f1,
+    kol_views: fInt, kol_er: (v) => d3.format('.1%')(v), kol_top2: String, kol_top2_share: pct, social_n: fInt, official_n: fInt, official_views: fInt, pr_n: fInt, pr_views_n: fInt, touch_ads: fInt, touch_social: fInt, touch_kol: fInt, touch_pr: fInt,
+    exposure_total: fInt, kol_per10k: f1, top_post_creator: String, top_post_views: fInt, top_post_er: (v) => d3.format('.1%')(v), top_post_cpa: usd1, cheap_creator: String, cheap_cpa: usd1, cheap_max_views: fInt, tiktok_max: fInt, igyt_max: fInt, tiktok_n: fInt, s_min: fInt, b_max: fInt, spread_creator: String, spread_ratio: fInt, off_top_name: String, off_top_views: fInt, off_top_likes: fInt, off_next_views: fInt, off_img_likes_max: fInt, rd1_views: fInt, rd1_comments: fInt, rd1_likes: fInt, rd2_views: fInt, rd2_comments: fInt,
   };
   dash.draw('fact', (el) => {
     const r = dash.data('facts');
@@ -38,11 +40,8 @@
     el.replaceChildren();
     const add = (t, k, fmt) => { if (t) el.append(t); if (k) { const b = document.createElement('b'); b.dataset.source = 'facts'; b.dataset.field = k; b.dataset.row = '0'; b.textContent = fmt(f[k]); el.append(b); } };
     add('本期无氧系列成交 ', 'orders_total', fInt);
-    add(' 单。EDM 共把 ', 'edm_clicks', fInt);
-    add(' 人次带到无氧系列页面，其中 ', 'edm_wy_share', pct);
-    add(' 来自无氧主题邮件；无氧主题邮件每千封带来 ', 'edm_wy_per_k', f2);
-    add(' 次无氧点击，黑五与大促邮件只有 ', 'edm_promo_per_k', f2);
-    add(' 次。达人、PR 与 Reddit 内容几乎没有可追踪的直接流量。');
+    add(' 单，净销售额 ', 'net_total', usd);
+    add('。下文按 EDM、达人、社媒、PR 四类内容，以同一口径并列复盘。');
   });
 
   const cell = (tr, text, cls) => { const td = tr.insertCell(); td.textContent = text; if (cls) td.className = cls; return td; };
@@ -56,7 +55,20 @@
     for (const row of r.data) rowFn(tb.insertRow(), row);
   });
   const nz = (v, f) => (v === null || v === undefined ? '—' : f(v));
+  const linkCell = (tr, r) => {
+    const td = cell(tr, '', 'l wrap');
+    if (/^https?:\/\//.test(r.url || '')) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.name; td.append(a); } else td.textContent = r.name;
+  };
   const tag = (td, text) => { const s = document.createElement('span'); s.className = 'rv-tag'; s.textContent = text; td.append(s); };
+
+  dash.draw('kpi', (el) => {
+    const r = dash.data('overview');
+    if (r.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    const row = r.status === 'ok' ? r.data.find((x) => x.type === el.dataset.t) : null;
+    const v = row ? row[el.dataset.f] : null;
+    el.textContent = v === null || v === undefined ? '—' : (el.dataset.f === 'atc' ? f1 : fInt)(v);
+  });
 
   tableDraw('overview-body', 'overview', 7, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.type);
@@ -80,18 +92,64 @@
     cell(tr, md(r.date), 'l'); cell(tr, r.order_name + ' · ' + r.items, 'l wrap'); cell(tr, usd(r.net)); cell(tr, r.emails, 'l wrap'); cell(tr, r.edm_last, 'l');
   });
 
-  tableDraw('kol-body', 'kol_summary', 10, (tr, r) => {
+  const pct1 = d3.format('.1%');
+  dash.draw('kol-sum', (el) => {
+    const r = dash.data('kol_posts');
+    if (r.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (r.status !== 'ok') { el.textContent = '—'; return; }
+    const has = r.data.filter((x) => x.views !== null), tk = r.data.filter((x) => x.er !== null);
+    const tv = d3.sum(has, (x) => x.views), te = d3.sum(tk, (x) => N(x.likes) + N(x.comments) + N(x.shares)), tkv = d3.sum(tk, (x) => x.views);
+    el.textContent = '本期 ' + fInt(r.data.length) + ' 条达人内容中，' + fInt(has.length) + ' 条有播放数据，合计播放 ' + fInt(tv) + '；其中播放与点赞齐全的 ' + fInt(tk.length) + ' 条合计播放 ' + fInt(tkv) + '，互动率 ' + (tkv ? pct1(te / tkv) : '—') + '。';
+  });
+  tableDraw('kol-posts-body', 'kol_posts', 10, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.track_id);
+    cell(tr, md(r.date), 'l'); linkCell(tr, { url: r.url, name: r.creator }); cell(tr, r.platform, 'l'); cell(tr, r.level || '—', 'l');
+    cell(tr, nz(r.views, fInt)); cell(tr, nz(r.likes, fInt)); cell(tr, nz(r.comments, fInt)); cell(tr, nz(r.shares, fInt)); cell(tr, nz(r.er, pct1)); cell(tr, r.source, 'l');
+  });
+  tableDraw('kol-body', 'kol_summary', 9, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.creator);
-    cell(tr, r.creator, 'l'); cell(tr, r.platforms, 'l'); cell(tr, r.level || '—', 'l'); cell(tr, fInt(r.posts)); cell(tr, nz(r.plays, fInt)); cell(tr, nz(r.budget, usd));
+    cell(tr, r.creator, 'l'); cell(tr, r.platforms, 'l'); cell(tr, r.level || '—', 'l'); cell(tr, fInt(r.posts)); cell(tr, nz(r.views, fInt));
     cell(tr, r.ad_spend ? usd(r.ad_spend) : '—'); cell(tr, r.ad_spend ? fInt(r.ad_atc) : '—'); cell(tr, nz(r.ad_cpa, usd1)); cell(tr, r.ad_spend ? f1(r.ad_orders) : '—');
   });
 
-  tableDraw('content-body', 'content_rows', 8, (tr, r) => {
+  tableDraw('social-body', 'social_rows', 11, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.track_id);
-    cell(tr, md(r.date), 'l'); cell(tr, r.type, 'l');
-    const td = cell(tr, '', 'l wrap');
-    if (/^https?:\/\//.test(r.url || '')) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.name; td.append(a); } else td.textContent = r.name;
-    cell(tr, r.account || '—', 'l'); cell(tr, nz(r.views, fInt)); cell(tr, nz(r.budget, usd)); cell(tr, nz(r.post_rel, f1)); cell(tr, nz(r.pre_rel, f1));
+    cell(tr, md(r.date), 'l'); cell(tr, r.type.replace('社媒 · ', ''), 'l'); linkCell(tr, r);
+    cell(tr, r.account || '—', 'l'); cell(tr, nz(r.views, fInt)); cell(tr, nz(r.likes, fInt)); cell(tr, nz(r.comments, fInt)); cell(tr, nz(r.shares, fInt)); cell(tr, nz(r.er, d3.format('.1%'))); cell(tr, nz(r.post_rel, f1)); cell(tr, nz(r.pre_rel, f1));
+  });
+  tableDraw('pr-body', 'pr_rows', 6, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.track_id);
+    cell(tr, md(r.date), 'l'); linkCell(tr, r);
+    cell(tr, r.account || '—', 'l'); cell(tr, nz(r.views, fInt)); cell(tr, nz(r.post_rel, f1)); cell(tr, nz(r.pre_rel, f1));
+  });
+
+  const SPANELS = [['brand_impr', '全部品牌词曝光（日均）'], ['series_brand_impr', '无氧系列品牌词曝光（日均）'], ['category_impr', '无氧品类非品牌词曝光（日均）'], ['organic', '自然搜索系列商品会话（日均）']];
+  dash.draw('search-chart', (el) => {
+    const r = dash.data('search_weekly');
+    if (r.status === 'loading') return;
+    el.classList.remove('dash-skeleton'); el.replaceChildren();
+    if (r.status !== 'ok' || !r.data.length) { const p = document.createElement('p'); p.className = 'rv-muted'; p.textContent = r.status === 'error' ? '品牌搜索数据加载失败。' : '暂无数据。'; el.append(p); return; }
+    const rows = r.data;
+    const boxes = SPANELS.map(([k, title]) => {
+      const box = document.createElement('div'); box.className = 'rv-panel';
+      const h = document.createElement('div'); h.className = 'rv-panel-title'; h.textContent = title; box.append(h);
+      el.append(box); return [k, title, box];
+    });
+    for (const [k, title, box] of boxes) {
+      const W = box.clientWidth || 280, H = 150, m = { t: 16, r: 4, b: 22, l: 4 };
+      const x = d3.scaleBand().domain(rows.map((d) => d.week)).range([m.l, W - m.r]).padding(0.25);
+      const y = d3.scaleLinear().domain([0, d3.max(rows, (d) => d[k] || 0) || 1]).nice().range([H - m.b, m.t]);
+      const svg = d3.select(box).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', title + '按周');
+      svg.append('g').selectAll('rect').data(rows.filter((d) => d[k] !== null)).join('rect').attr('x', (d) => x(d.week)).attr('width', x.bandwidth()).attr('y', (d) => y(d[k])).attr('height', (d) => y(0) - y(d[k])).style('fill', dash.colors[0]);
+      svg.append('g').selectAll('text').data(rows.filter((d) => d[k] !== null)).join('text').attr('x', (d) => x(d.week) + x.bandwidth() / 2).attr('y', (d) => y(d[k]) - 3).attr('text-anchor', 'middle').text((d) => (d[k] >= 100 ? fInt(d[k]) : f1(d[k])));
+      svg.append('g').selectAll('text').data(rows).join('text').attr('x', (d) => x(d.week) + x.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((d) => d.week.slice(5).replace('-', '/'));
+    }
+  });
+  tableDraw('search-body', 'search_weekly', 10, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.week);
+    cell(tr, r.label, 'l'); cell(tr, nz(r.brand_impr, fInt)); cell(tr, nz(r.series_brand_impr, f1)); cell(tr, fInt(r.series_brand_clicks)); cell(tr, nz(r.category_impr, f1)); cell(tr, nz(r.organic, f1));
+    cell(tr, fInt(r.n_edm)); cell(tr, fInt(r.n_kol)); cell(tr, fInt(r.n_social)); cell(tr, fInt(r.n_pr));
   });
 
   const hbars = (field) => (el) => {
@@ -119,12 +177,21 @@
   dash.draw('touch-any', hbars('orders_any'));
   dash.draw('touch-last', hbars('orders_last'));
 
-  const TCOL = { 'EDM': () => dash.colors[0], '付费广告': () => 'var(--cds-chart-muted)', '联盟': () => dash.colors[2], '达人': () => dash.colors[1] };
+  const pal = (i) => dash.colors[i % dash.colors.length];
+  const TORDER = ['EDM', '达人', '社媒自然流量', 'PR', '联盟', '自然搜索', '直接访问', '付费广告', 'AI 助手', '其他'];
+  const TCOL = { 'EDM': () => pal(0), '达人': () => pal(1), '社媒自然流量': () => pal(2), 'PR': () => pal(3), '联盟': () => pal(4), '自然搜索': () => pal(5), '直接访问': () => pal(6), '付费广告': () => 'var(--cds-chart-muted)', 'AI 助手': () => 'var(--color-fg-muted)', '其他': () => 'var(--color-border-line)' };
   dash.draw('order-list', (el) => {
     const o = dash.data('orders'), t = dash.data('touches');
     el.replaceChildren();
     if (o.status !== 'ok' || t.status !== 'ok') { if (o.status !== 'loading' && t.status !== 'loading') el.textContent = '暂无数据。'; return; }
     const by = d3.group(t.data, (r) => r.order_id);
+    const present = new Set(t.data.map((r) => r.touch_type));
+    const lg = document.createElement('div'); lg.className = 'rv-legend rv-order-legend';
+    for (const k of TORDER.filter((k) => present.has(k))) {
+      const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = TCOL[k]();
+      s.append(i, document.createTextNode(k)); lg.append(s);
+    }
+    el.append(lg);
     for (const r of [...o.data].sort((a, b) => (a.date < b.date ? -1 : 1))) {
       const row = document.createElement('div'); row.className = 'rv-order';
       const b = document.createElement('b'); b.textContent = r.order_name; const d = document.createElement('span'); d.className = 'rv-muted'; d.textContent = md(r.date);

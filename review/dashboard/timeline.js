@@ -1,6 +1,6 @@
 (() => {
   const N = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
-  const ctype = (c) => (c.channel === '达人' ? '达人' : c.channel === 'PR' ? 'PR' : c.channel === '官媒社媒' ? (c.platform === 'Reddit' ? 'Reddit' : '官号社媒') : null);
+  const ctype = window.rvCtype;
   dash.calc('checks', {
     title: '数据核对清单', description: '比对内容日历中的 EDM 条目与 Klaviyo 后台实际群发记录，列出状态不一致、未登记的群发、日历缺失项，以及 Convbox 中未登记来源的流量高峰。',
     inputs: ['content_calendar', 'edm_emails', 'daily_channels'],
@@ -31,7 +31,8 @@
 
   const md = (d) => d.slice(5).replace('-', '/');
   const state = window.rvState;
-  const LABEL = { sessions: '系列会话', atc: '加购事件', email: '邮件与短信会话', orders: '订单' };
+  const LABEL = { sessions: '系列会话', atc: '加购事件', orders: '订单', net: '净销售额', cvr: '转化率', cvr7: '近 7 日转化率' };
+  const VFMT = (k) => (k === 'net' ? (v) => d3.format('$,.0f')(v) : k === 'cvr' || k === 'cvr7' ? (v) => d3.format('.2%')(v) : d3.format(',.0f'));
 
   dash.draw('timeline', (el) => {
     const dr = dash.data('daily'), er = dash.data('events');
@@ -42,9 +43,9 @@
     const W = el.clientWidth || 640, laneH = 18, H = 240 + types.length * laneH + 20;
     const m = { t: 10, r: 12, b: 24, l: 10 };
     const plotB = 230;
-    const y = d3.scaleLinear().domain([0, d3.max(data, (d) => d[metric]) || 1]).nice().range([plotB - 24, m.t]);
+    const y = d3.scaleLinear().domain([0, d3.max(data, (d) => (metric === 'cvr' ? Math.max(d.cvr || 0, d.cvr7 || 0) : d[metric])) || 1]).nice().range([plotB - 24, m.t]);
     const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', '无氧系列每日' + LABEL[metric] + '与内容释放时间线');
-    const gy = svg.append('g').call(d3.axisLeft(y).ticks(4).tickSize(0).tickFormat(d3.format(',.0f')));
+    const gy = svg.append('g').call(d3.axisLeft(y).ticks(4).tickSize(0).tickFormat(metric === 'net' ? (v) => (v >= 1000 ? '$' + d3.format(',.0f')(v / 1000) + 'K' : d3.format('$,.0f')(v)) : metric === 'cvr' ? d3.format('.1%') : d3.format(',.0f')));
     const wy = d3.max(gy.selectAll('text').nodes(), (t) => t.getComputedTextLength()) || 0;
     m.l = Math.max(wy + 10, 104);
     gy.attr('transform', `translate(${m.l - 4},0)`); gy.select('.domain').remove();
@@ -54,6 +55,14 @@
     svg.append('g').attr('transform', `translate(0,${plotB - 20})`).call(d3.axisBottom(x).tickValues(data.map((d) => d.date).filter((d, i) => (data.length - 1 - i) % step === 0)).tickSize(0).tickPadding(6).tickFormat(md)).select('.domain').style('stroke', 'var(--cds-chart-axis)');
     if (metric === 'orders') {
       svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d.date) - 3).attr('width', 6).attr('y', (d) => y(d.orders)).attr('height', (d) => y(0) - y(d.orders)).style('fill', dash.colors[0]);
+    } else if (metric === 'cvr') {
+      svg.append('path').attr('d', d3.line().defined((d) => d.cvr !== null).x((d) => x(d.date)).y((d) => y(d.cvr))(data)).attr('fill', 'none').style('stroke', dash.colors[0]).style('opacity', 0.35).attr('stroke-width', 1.2);
+      svg.append('path').attr('d', d3.line().defined((d) => d.cvr7 !== null).x((d) => x(d.date)).y((d) => y(d.cvr7))(data)).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2.5);
+      const lg = svg.append('g').attr('transform', `translate(${m.l + 8},${m.t + 4})`);
+      lg.append('line').attr('x1', 0).attr('x2', 18).attr('y1', 0).attr('y2', 0).style('stroke', dash.colors[0]).attr('stroke-width', 2.5);
+      lg.append('text').attr('x', 24).attr('y', 4).text('近 7 日滚动');
+      lg.append('line').attr('x1', 100).attr('x2', 118).attr('y1', 0).attr('y2', 0).style('stroke', dash.colors[0]).style('opacity', 0.35).attr('stroke-width', 1.2);
+      lg.append('text').attr('x', 124).attr('y', 4).text('每日');
     } else {
       svg.append('path').attr('d', d3.line().x((d) => x(d.date)).y((d) => y(d[metric]))(data)).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2);
     }
@@ -66,7 +75,7 @@
       tip.attr('hidden', null).html('');
       const r = data.find((z) => z.date === d.date) || {};
       tip.append('div').append('b').text(d.date);
-      for (const k of ['sessions', 'atc', 'email', 'orders']) { const row = tip.append('div').attr('class', 'row'); row.append('span').text(LABEL[k]); row.append('span').text(d3.format(',.0f')(r[k] || 0)); }
+      for (const k of ['sessions', 'atc', 'orders', 'net', 'cvr', 'cvr7']) { const row = tip.append('div').attr('class', 'row'); row.append('span').text(LABEL[k]); row.append('span').text(VFMT(k)(r[k] || 0)); }
       const todays = groups.filter((g) => g.date === d.date);
       for (const g of todays) tip.append('div').attr('class', 'ev').text(g.type + ' ' + g.items.length + ' 条' + (extra ? '' : ''));
       const [px, py] = d3.pointer(ev, el); const tw = tip.node().offsetWidth;
