@@ -1,6 +1,6 @@
 (() => {
   const N = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
-  const fInt = d3.format(',.0f'), f1 = d3.format(',.1f'), usd = d3.format('$,.0f'), usd1 = d3.format('$,.1f'), pct = d3.format('.1%');
+  const fInt = d3.format(',.0f'), f1 = d3.format(',.1f'), f2 = d3.format(',.2f'), usd = d3.format('$,.0f'), usd1 = d3.format('$,.1f'), pct = d3.format('.0%');
   const dash0 = (el) => { el.textContent = '—'; };
   const state = window.rvState = window.rvState || { metric: 'sessions', sel: null };
   const md = (d) => d.slice(5).replace('-', '/');
@@ -13,8 +13,9 @@
   document.querySelectorAll('#type-legend i[data-t]').forEach((i) => { i.style.background = window.rvColor(i.dataset.t); });
 
   const FMT = {
-    orders_total: fInt, net_total: usd, camp_n: fInt, camp_wy: fInt, kol_n: fInt, pr_n: fInt, reddit_n: fInt, social_n: fInt,
-    orders_flow: fInt, orders_campaign: fInt, orders_affiliate: fInt, email_wy: f1, email_promo: f1, email_none: f1, atc_wy: f1, atc_promo: f1,
+    orders_total: fInt, net_total: usd, edm_sends: fInt, edm_clicks: fInt, edm_per_k: f2, edm_wy_clicks: fInt, edm_wy_share: pct, edm_wy_per_k: f2, edm_promo_per_k: f2,
+    edm_promo_recipients: fInt, edm_promo_clicks: fInt, edm_ratio: fInt, edm_orders: fInt, edm_last: fInt,
+    kol_n: fInt, pr_n: fInt, reddit_n: fInt, social_n: fInt, orders_affiliate: fInt,
     kol_sessions: fInt, pr_sessions: fInt, reddit_sessions: fInt, kol_cpa_best: usd1, kol_cpa_worst: usd1, aff_peak: fInt, aff_peak_date: (d) => md(d),
     pr_views: fInt, reddit_views: fInt,
   };
@@ -37,11 +38,11 @@
     el.replaceChildren();
     const add = (t, k, fmt) => { if (t) el.append(t); if (k) { const b = document.createElement('b'); b.dataset.source = 'facts'; b.dataset.field = k; b.dataset.row = '0'; b.textContent = fmt(f[k]); el.append(b); } };
     add('本期无氧系列成交 ', 'orders_total', fInt);
-    add(' 单。无氧主题的 EDM Campaign 发送当天，系列邮件会话日均 ', 'email_wy', f1);
-    add(' 个，是平日（', 'email_none', f1);
-    add(' 个）的数倍；成交路径中经过 Flow 的订单（', 'orders_flow', fInt);
-    add(' 单）多于经过 Campaign 的（', 'orders_campaign', fInt);
-    add(' 单）。达人、PR 与 Reddit 内容几乎没有可追踪的直接流量。');
+    add(' 单。EDM 共把 ', 'edm_clicks', fInt);
+    add(' 人次带到无氧系列页面，其中 ', 'edm_wy_share', pct);
+    add(' 来自无氧主题邮件；无氧主题邮件每千封带来 ', 'edm_wy_per_k', f2);
+    add(' 次无氧点击，黑五与大促邮件只有 ', 'edm_promo_per_k', f2);
+    add(' 次。达人、PR 与 Reddit 内容几乎没有可追踪的直接流量。');
   });
 
   const cell = (tr, text, cls) => { const td = tr.insertCell(); td.textContent = text; if (cls) td.className = cls; return td; };
@@ -55,32 +56,28 @@
     for (const row of r.data) rowFn(tb.insertRow(), row);
   });
   const nz = (v, f) => (v === null || v === undefined ? '—' : f(v));
+  const tag = (td, text) => { const s = document.createElement('span'); s.className = 'rv-tag'; s.textContent = text; td.append(s); };
 
   tableDraw('overview-body', 'overview', 7, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.type);
     cell(tr, r.type, 'l'); cell(tr, nz(r.released, fInt)); cell(tr, r.channels, 'l wrap'); cell(tr, nz(r.sessions, fInt)); cell(tr, nz(r.klaviyo_clicks, fInt)); cell(tr, nz(r.atc, f1)); cell(tr, fInt(r.orders_touch));
   });
 
-  tableDraw('edm-groups-body', 'campaign_groups', 5, (tr, r) => {
-    tr.dataset.key = encodeURIComponent(r.group);
-    cell(tr, r.group, 'l'); cell(tr, fInt(r.days)); cell(tr, nz(r.email_sessions, f1)); cell(tr, nz(r.email_atc, f1)); cell(tr, nz(r.next_sessions, f1));
+  tableDraw('edm-themes-body', 'edm_themes', 5, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.theme);
+    cell(tr, r.theme, 'l'); cell(tr, fInt(r.emails)); cell(tr, fInt(r.recipients)); cell(tr, fInt(r.series_clicks)); cell(tr, nz(r.per_k, f2));
   });
 
-  tableDraw('edm-body', 'campaign_rows', 14, (tr, r) => {
-    tr.dataset.key = encodeURIComponent(r.campaign_id);
-    cell(tr, md(r.date), 'l'); cell(tr, r.name, 'l wrap');
-    const t = cell(tr, '', 'l'); const s = document.createElement('span'); s.className = 'rv-tag'; s.textContent = r.topic; t.append(s);
-    cell(tr, r.channel, 'l'); cell(tr, fInt(r.recipients)); cell(tr, nz(r.open_rate, pct)); cell(tr, pct(r.click_rate)); cell(tr, fInt(r.series_clicks));
-    cell(tr, nz(r.day_sessions, fInt)); cell(tr, nz(r.next_sessions, fInt)); cell(tr, nz(r.day_atc, f1)); cell(tr, fInt(r.orders_all)); cell(tr, usd(r.revenue_all)); cell(tr, r.in_calendar, 'l');
+  tableDraw('edm-body', 'edm_rows', 8, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.email_id);
+    cell(tr, r.date ? md(r.date) : '自动', 'l'); cell(tr, r.name, 'l wrap');
+    tag(cell(tr, '', 'l'), r.theme);
+    cell(tr, fInt(r.recipients)); cell(tr, fInt(r.series_clicks)); cell(tr, nz(r.per_k, f2)); cell(tr, nz(r.day_sessions, fInt)); cell(tr, r.in_calendar || '—', 'l');
   });
 
-  tableDraw('flow-types-body', 'flow_types', 7, (tr, r) => {
-    tr.dataset.key = encodeURIComponent(r.flow_type);
-    cell(tr, r.flow_type, 'l'); cell(tr, fInt(r.flows)); cell(tr, fInt(r.recipients)); cell(tr, fInt(r.clicks_unique)); cell(tr, fInt(r.orders_all)); cell(tr, usd(r.revenue_all)); cell(tr, fInt(r.series_orders));
-  });
-  tableDraw('flow-body', 'klaviyo_flows', 6, (tr, r) => {
-    tr.dataset.key = encodeURIComponent(r.flow_id);
-    cell(tr, r.name, 'l wrap'); cell(tr, r.flow_type, 'l'); cell(tr, fInt(N(r.recipients))); cell(tr, fInt(N(r.series_clicks))); cell(tr, fInt(N(r.orders_all))); cell(tr, usd(N(r.revenue_all)));
+  tableDraw('edm-orders-body', 'edm_orders', 5, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.order_id);
+    cell(tr, md(r.date), 'l'); cell(tr, r.order_name + ' · ' + r.items, 'l wrap'); cell(tr, usd(r.net)); cell(tr, r.emails, 'l wrap'); cell(tr, r.edm_last, 'l');
   });
 
   tableDraw('kol-body', 'kol_summary', 10, (tr, r) => {
@@ -111,7 +108,7 @@
       const row = document.createElement('div'); row.className = 'rv-hrow';
       const l = document.createElement('span'); l.textContent = x.touch_type;
       const tr = document.createElement('div'); tr.className = 'rv-htrack';
-      const fl = document.createElement('div'); fl.className = 'rv-hfill'; fl.style.width = (x[field] / max * 100) + '%'; fl.style.background = /EDM/.test(x.touch_type) ? dash.colors[0] : 'var(--cds-chart-muted)';
+      const fl = document.createElement('div'); fl.className = 'rv-hfill'; fl.style.width = (x[field] / max * 100) + '%'; fl.style.background = x.touch_type === 'EDM' ? dash.colors[0] : 'var(--cds-chart-muted)';
       tr.append(fl);
       const v = document.createElement('span'); v.style.textAlign = 'right'; v.dataset.source = 'touch_summary'; v.dataset.field = field; v.dataset.where = 'touch_type=' + encodeURIComponent(x.touch_type);
       v.textContent = fInt(x[field]) + ' 单';
@@ -122,7 +119,7 @@
   dash.draw('touch-any', hbars('orders_any'));
   dash.draw('touch-last', hbars('orders_last'));
 
-  const TCOL = { 'EDM Campaign': () => dash.colors[0], 'EDM Flow': () => dash.colors[1], '付费广告': () => 'var(--cds-chart-muted)', '联盟': () => dash.colors[2], '达人': () => dash.colors[3] };
+  const TCOL = { 'EDM': () => dash.colors[0], '付费广告': () => 'var(--cds-chart-muted)', '联盟': () => dash.colors[2], '达人': () => dash.colors[1] };
   dash.draw('order-list', (el) => {
     const o = dash.data('orders'), t = dash.data('touches');
     el.replaceChildren();

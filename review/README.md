@@ -11,8 +11,7 @@
 |---|---|
 | 概览 | 各类内容的发布数、相关渠道会话与加购、订单触点 |
 | 时间线 | 系列每日指标叠加内容释放事件，可查看释放前后 3 天对比 |
-| EDM Campaign | Klaviyo 后台实际发送记录，按主题分组对比 |
-| EDM Flow | 各 Flow 的承接表现及系列订单触点 |
+| EDM | Klaviyo 后台记录，群发与自动邮件合并，按内容主题看拉动，按成交路径看转化 |
 | 达人、PR 与社媒 | 达人账号汇总（含投放表现）与 PR、Reddit、官号内容明细 |
 | 成交路径 | 系列订单下单前的触点类型 |
 | 数据核对 | 内容日历与 Klaviyo、Convbox 之间的不一致 |
@@ -24,9 +23,8 @@
 |---|---|
 | `data/daily_channels.csv` | Convbox 商品报表（U 型归因），系列每日分渠道流量 |
 | `data/orders.csv` | Shopify 订单（已排除取消单） |
-| `data/touches.csv` | Convbox 订单触点，Klaviyo 触点分为 Campaign 与 Flow |
-| `data/klaviyo_campaigns.csv` | Klaviyo 后台 Campaign 发送记录与无氧系列页面点击（EDM 以此为准） |
-| `data/klaviyo_flows.csv` | Klaviyo 后台 Flow 表现与无氧系列页面点击 |
+| `data/touches.csv` | Convbox 订单触点，Klaviyo 触点统一归为 EDM |
+| `data/edm_emails.csv` | Klaviyo 后台逐封 EDM 记录与无氧系列页面点击（EDM 以此为准） |
 | `data/content_calendar.csv` | 市场团队提供的内容释放日历 |
 | `data/kol_ads.csv` | 使用达人内容的 Meta P16 专投广告表现 |
 

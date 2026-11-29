@@ -7,6 +7,7 @@
 .rv-lede { margin: 0; max-width: 72ch; line-height: 1.7; }
 .rv-meta { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .rv-section { display: grid; gap: var(--cds-gap-md); min-width: 0; }
+.rv-h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
 .rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
@@ -73,12 +74,12 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="overview">
     <h2>本期内容释放与效果概览</h2>
-    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。Convbox 无法区分邮件会话来自 Campaign 还是 Flow，因此 Campaign 与 Flow 的贡献以 Klaviyo 后台为准：“Klaviyo 无氧点击人次”只统计落到 P16 落地页、P16 / P18 / 杠铃片 / 地垫商品页的邮件点击，已剔除 Klaviyo 标记的机器人点击，大促页等混合页面的点击不计入。“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
+    <p class="rv-sub">“相关渠道商品会话”指该类内容理论上会带来流量的渠道在全周期带到系列各商品的会话合计，按商品累加，同一次会话浏览多个商品会重复计算。EDM 的贡献以 Klaviyo 后台为准：“Klaviyo 无氧点击人次”为群发与自动邮件合计，只统计落到 P16 落地页、P16 / P18 / 杠铃片 / 地垫商品页的邮件点击，已剔除 Klaviyo 标记的机器人点击，大促页等混合页面的点击不计入。EDM 的“本期发布”为群发封数。“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
     <div class="rv-kpis">
       <div class="rv-kpi"><span class="rv-kpi-label">系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span><span class="rv-kpi-note">净销售额 <span data-draw="fact" data-k="net_total" data-source="facts" data-field="net_total" data-row="0">—</span></span></div>
-      <div class="rv-kpi"><span class="rv-kpi-label">EDM Campaign 发送</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="camp_n" data-source="facts" data-field="camp_n" data-row="0">—</span><span class="rv-kpi-note">其中无氧主题 <span data-draw="fact" data-k="camp_wy" data-source="facts" data-field="camp_wy" data-row="0">—</span> 封</span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">EDM 无氧点击人次</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="edm_clicks" data-source="facts" data-field="edm_clicks" data-row="0">—</span><span class="rv-kpi-note">群发 <span data-draw="fact" data-k="edm_sends" data-source="facts" data-field="edm_sends" data-row="0">—</span> 封，含自动邮件</span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">经过 EDM 的系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span><span class="rv-kpi-note">其中以 EDM 收尾 <span data-draw="fact" data-k="edm_last" data-source="facts" data-field="edm_last" data-row="0">—</span> 单</span></div>
       <div class="rv-kpi"><span class="rv-kpi-label">达人内容发布</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span><span class="rv-kpi-note">PR <span data-draw="fact" data-k="pr_n" data-source="facts" data-field="pr_n" data-row="0">—</span> 篇 · Reddit <span data-draw="fact" data-k="reddit_n" data-source="facts" data-field="reddit_n" data-row="0">—</span> 帖 · 官号 <span data-draw="fact" data-k="social_n" data-source="facts" data-field="social_n" data-row="0">—</span> 条</span></div>
-      <div class="rv-kpi"><span class="rv-kpi-label">经过 EDM Flow 的订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_flow" data-source="facts" data-field="orders_flow" data-row="0">—</span><span class="rv-kpi-note">经过 EDM Campaign 的订单 <span data-draw="fact" data-k="orders_campaign" data-source="facts" data-field="orders_campaign" data-row="0">—</span></span></div>
     </div>
     <div class="rv-card rv-scroll">
       <table class="rv-table" id="overview-table" data-source="overview" data-row-key="type">
@@ -90,7 +91,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   <section class="rv-section" id="timeline">
     <h2>内容释放时间线</h2>
-    <p class="rv-sub">折线为系列每日指标，下方各行圆点为当天释放的内容。点一个圆点，查看当天该类内容的明细和前后 3 天对比（前 = 释放前 3 天日均，后 = 释放当天起 3 天日均）。同一天往往有多类内容同时释放，对比只能说明时间上的同步，不能单独归因。</p>
+    <p class="rv-sub">折线为系列每日指标，下方各行圆点为当天释放的内容（EDM 只标群发日，自动邮件每天都在发送，不单独标注）。点一个圆点，查看当天该类内容的明细和前后 3 天对比（前 = 释放前 3 天日均，后 = 释放当天起 3 天日均）。同一天往往有多类内容同时释放，对比只能说明时间上的同步，不能单独归因。</p>
     <div class="rv-bar">
       <span class="rv-field">指标
         <span class="rv-seg" id="metric-seg">
@@ -102,49 +103,41 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
       </span>
     </div>
     <div class="rv-legend" id="type-legend">
-      <span><i data-t="EDM Campaign"></i>EDM Campaign</span>
+      <span><i data-t="EDM"></i>EDM 群发</span>
       <span><i data-t="达人"></i>达人</span>
       <span><i data-t="PR"></i>PR</span>
       <span><i data-t="Reddit"></i>Reddit</span>
       <span><i data-t="官号社媒"></i>官号社媒</span>
     </div>
     <div class="rv-card"><div class="rv-chart dash-skeleton" id="timeline-chart" data-draw="timeline" data-source="daily events"></div></div>
-    <div class="rv-card" id="event-detail"><div class="rv-detail" data-draw="event-detail" data-source="event_windows"><p class="rv-muted">点上方任一圆点查看内容明细。</p></div></div>
+    <div class="rv-card" id="event-detail"><div class="rv-detail" data-draw="event-detail" data-source="event_windows"></div></div>
   </section>
 
   <section class="rv-section" id="edm">
-    <h2>EDM Campaign 复盘</h2>
-    <p class="rv-sub">以 Klaviyo 后台的实际发送为准。按 Campaign 主题分组，比较发送当天系列的“邮件与短信”会话和加购事件，与当天未发 Campaign 的日子对比。Klaviyo 的打开、点击、订单与营收是全站口径（不只无氧系列），仅作参考。</p>
+    <h2>EDM 复盘</h2>
+    <p class="rv-sub">EDM 以 Klaviyo 后台为准，群发与自动邮件合并分析。“无氧点击”只统计落到无氧系列页面的点击人次，已剔除机器人点击；“每千封无氧点击”用于比较发送量不同的邮件。</p>
+    <h3 class="rv-h3">拉动：什么内容把人带到无氧页面</h3>
     <div class="rv-card rv-scroll">
-      <table class="rv-table" id="edm-groups" data-source="campaign_groups" data-row-key="group">
-        <thead><tr><th class="l" data-field="group">发送日类型</th><th data-field="days">天数</th><th data-field="email_sessions">日均系列邮件会话</th><th data-field="email_atc">日均系列邮件加购</th><th data-field="next_sessions">次日日均邮件会话</th></tr></thead>
-        <tbody data-draw="edm-groups-body"></tbody>
+      <table class="rv-table" id="edm-themes" data-source="edm_themes" data-row-key="theme">
+        <thead><tr><th class="l" data-field="theme">内容主题</th><th data-field="emails">邮件数</th><th data-field="recipients">发送量</th><th data-field="series_clicks">无氧点击</th><th data-field="per_k">每千封无氧点击</th></tr></thead>
+        <tbody data-draw="edm-themes-body"></tbody>
       </table>
     </div>
+    <details class="rv-more">
+      <summary>查看每一封邮件（按无氧点击排序）</summary>
+      <div class="rv-card rv-scroll">
+        <table class="rv-table" id="edm-table" data-source="edm_rows" data-row-key="email_id">
+          <thead><tr><th class="l" data-field="date">发送日</th><th class="l" data-field="name">邮件</th><th class="l" data-field="theme">内容主题</th><th data-field="recipients">发送量</th><th data-field="series_clicks">无氧点击</th><th data-field="per_k">每千封无氧点击</th><th data-field="day_sessions">当天系列邮件会话</th><th class="l" data-field="in_calendar">日历登记</th></tr></thead>
+          <tbody data-draw="edm-body"></tbody>
+        </table>
+      </div>
+    </details>
+    <h3 class="rv-h3">转化：EDM 出现在哪些订单的成交路径中</h3>
     <div class="rv-card rv-scroll">
-      <table class="rv-table" id="edm-table" data-source="campaign_rows" data-row-key="campaign_id">
-        <thead><tr><th class="l" data-field="date">发送日</th><th class="l" data-field="name">Campaign</th><th class="l" data-field="topic">主题</th><th class="l" data-field="channel">渠道</th><th data-field="recipients">收件人</th><th data-field="open_rate">打开率</th><th data-field="click_rate">点击率</th><th data-field="series_clicks">无氧点击</th><th data-field="day_sessions">当天系列邮件会话</th><th data-field="next_sessions">次日</th><th data-field="day_atc">当天邮件加购</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th class="l" data-field="in_calendar">日历登记</th></tr></thead>
-        <tbody data-draw="edm-body"></tbody>
+      <table class="rv-table" id="edm-orders" data-source="edm_orders" data-row-key="order_id">
+        <thead><tr><th class="l" data-field="date">下单日</th><th class="l" data-field="items">订单</th><th data-field="net">净销售额</th><th class="l" data-field="emails">经过的邮件</th><th class="l" data-field="edm_last">以 EDM 收尾</th></tr></thead>
+        <tbody data-draw="edm-orders-body"></tbody>
       </table>
-    </div>
-  </section>
-
-  <section class="rv-section" id="flows">
-    <h2>EDM Flow 承接</h2>
-    <p class="rv-sub">Flow 由用户行为自动触发，不作为“释放事件”，单独看承接效果。发送、点击、订单与营收为 Klaviyo 全站口径；“系列订单触点”来自 Convbox 成交路径，表示无氧系列订单在下单前经过该类 Flow 的单数。</p>
-    <div class="rv-two">
-      <div class="rv-card rv-scroll">
-        <table class="rv-table" id="flow-types" data-source="flow_types" data-row-key="flow_type">
-          <thead><tr><th class="l" data-field="flow_type">Flow 类型</th><th data-field="flows">Flow 数</th><th data-field="recipients">发送</th><th data-field="clicks_unique">点击人数</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th data-field="series_orders">系列订单触点</th></tr></thead>
-          <tbody data-draw="flow-types-body"></tbody>
-        </table>
-      </div>
-      <div class="rv-card rv-scroll">
-        <table class="rv-table" id="flow-table" data-source="klaviyo_flows" data-row-key="flow_id">
-          <thead><tr><th class="l" data-field="name">Flow</th><th class="l" data-field="flow_type">类型</th><th data-field="recipients">发送</th><th data-field="series_clicks">无氧点击</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th></tr></thead>
-          <tbody data-draw="flow-body"></tbody>
-        </table>
-      </div>
     </div>
   </section>
 
@@ -187,8 +180,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
   <section class="rv-section" id="conclusions">
     <h2>结论与建议</h2>
     <ol class="rv-concl">
-      <li><b>无氧主题的 EDM Campaign 是唯一能稳定拉动进站的内容。</b>发无氧主题 Campaign 的日子，系列邮件与短信会话日均 <span data-draw="fact" data-k="email_wy" data-source="facts" data-field="email_wy" data-row="0">—</span> 个，发黑五通用 Campaign 的日子为 <span data-draw="fact" data-k="email_promo" data-source="facts" data-field="email_promo" data-row="0">—</span> 个，不发 Campaign 的日子为 <span data-draw="fact" data-k="email_none" data-source="facts" data-field="email_none" data-row="0">—</span> 个。但黑五通用 Campaign 日的邮件加购事件日均 <span data-draw="fact" data-k="atc_promo" data-source="facts" data-field="atc_promo" data-row="0">—</span> 次，高于无氧主题日的 <span data-draw="fact" data-k="atc_wy" data-source="facts" data-field="atc_wy" data-row="0">—</span> 次：无氧主题邮件带来浏览，价格和优惠邮件带来加购。建议无氧主题邮件继续做新品教育，并在其后 2 至 3 天内接一封带明确优惠的跟进邮件。</li>
-      <li><b>Flow 在成交中的作用大于 Campaign。</b>系列订单中经过 Flow 的有 <span data-draw="fact" data-k="orders_flow" data-source="facts" data-field="orders_flow" data-row="0">—</span> 单，经过 Campaign 的有 <span data-draw="fact" data-k="orders_campaign" data-source="facts" data-field="orders_campaign" data-row="0">—</span> 单，主要是欢迎流程和弃购、弃单流程。目前 Klaviyo 中以无氧命名的 Flow 只有 P16 Early Bird Welcome 一个，建议补充无氧专属的弃单与浏览未购流程。</li>
+      <li><b>EDM 的拉动取决于内容是否以无氧为主题。</b>本期 EDM 共带来 <span data-draw="fact" data-k="edm_clicks" data-source="facts" data-field="edm_clicks" data-row="0">—</span> 人次无氧点击，其中 <span data-draw="fact" data-k="edm_wy_share" data-source="facts" data-field="edm_wy_share" data-row="0">—</span> 来自无氧主题邮件。无氧主题邮件每千封带来 <span data-draw="fact" data-k="edm_wy_per_k" data-source="facts" data-field="edm_wy_per_k" data-row="0">—</span> 次无氧点击，约为黑五与大促邮件（<span data-draw="fact" data-k="edm_promo_per_k" data-source="facts" data-field="edm_promo_per_k" data-row="0">—</span> 次）的 <span data-draw="fact" data-k="edm_ratio" data-source="facts" data-field="edm_ratio" data-row="0">—</span> 倍；黑五与大促邮件发送 <span data-draw="fact" data-k="edm_promo_recipients" data-source="facts" data-field="edm_promo_recipients" data-row="0">—</span> 封，只带来 <span data-draw="fact" data-k="edm_promo_clicks" data-source="facts" data-field="edm_promo_clicks" data-row="0">—</span> 次无氧点击。系列订单中有 <span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单在成交前经过 EDM，其中 <span data-draw="fact" data-k="edm_last" data-source="facts" data-field="edm_last" data-row="0">—</span> 单以 EDM 收尾。建议：大促邮件加入无氧专属模块和直达链接；购后、浏览未购等自动邮件加入无氧推荐；无氧主题邮件之后 2 至 3 天内跟进一封带明确优惠的邮件。</li>
       <li><b>达人内容的价值主要在于作为广告素材，自然流量很弱。</b>本期达人内容 <span data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span> 条，达人相关渠道全周期只带来 <span data-draw="fact" data-k="kol_sessions" data-source="facts" data-field="kol_sessions" data-row="0">—</span> 个系列会话。同一批内容投成广告后，单次加购成本从 <span data-draw="fact" data-k="kol_cpa_best" data-source="facts" data-field="kol_cpa_best" data-row="0">—</span> 到 <span data-draw="fact" data-k="kol_cpa_worst" data-source="facts" data-field="kol_cpa_worst" data-row="0">—</span> 不等。建议合作时要求授权投放，并为每位达人提供带追踪参数的专属链接或折扣码。</li>
       <li><b>联盟渠道在成交中出现得比预期多，但没有登记在日历里。</b>联盟（bixgrow）出现在 <span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单系列订单的路径中，单日最高带来 <span data-draw="fact" data-k="aff_peak" data-source="facts" data-field="aff_peak" data-row="0">—</span> 个会话（<span data-draw="fact" data-k="aff_peak_date" data-source="facts" data-field="aff_peak_date" data-row="0">—</span>）。建议把联盟伙伴的发布也登记进内容日历，便于复盘。</li>
       <li><b>PR 与 Reddit 曝光大，但几乎没有可追踪的直接流量。</b>PR 报道登记浏览量合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>，PR 渠道全周期只有 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个系列会话；Reddit 帖子登记浏览量合计 <span data-draw="fact" data-k="reddit_views" data-source="facts" data-field="reddit_views" data-row="0">—</span>，Reddit 渠道只有 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个会话。这两类内容更适合用品牌搜索量来评估，建议后续把 Google 品牌词搜索量与自然搜索会话一起纳入复盘。</li>

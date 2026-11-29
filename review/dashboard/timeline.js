@@ -2,20 +2,21 @@
   const N = (v) => (v === null || v === undefined || v === '' ? 0 : +v);
   const ctype = (c) => (c.channel === '达人' ? '达人' : c.channel === 'PR' ? 'PR' : c.channel === '官媒社媒' ? (c.platform === 'Reddit' ? 'Reddit' : '官号社媒') : null);
   dash.calc('checks', {
-    title: '数据核对清单', description: '比对内容日历中的 EDM 条目与 Klaviyo 后台实际发送，列出状态不一致、未登记的 Campaign、日历缺失项，以及 Convbox 中未登记来源的流量高峰。',
-    inputs: ['content_calendar', 'klaviyo_campaigns', 'daily_channels'],
-    fn: (content_calendar, klaviyo_campaigns, daily_channels) => {
+    title: '数据核对清单', description: '比对内容日历中的 EDM 条目与 Klaviyo 后台实际群发记录，列出状态不一致、未登记的群发、日历缺失项，以及 Convbox 中未登记来源的流量高峰。',
+    inputs: ['content_calendar', 'edm_emails', 'daily_channels'],
+    fn: (content_calendar, edm_emails, daily_channels) => {
+      const klaviyo_campaigns = edm_emails.filter((e) => e.date);
       const end = daily_channels.reduce((a, r) => (r.date > a ? r.date : a), '');
       const out = [];
       const kd = new Map(); for (const c of klaviyo_campaigns) { if (!kd.has(c.date)) kd.set(c.date, []); kd.get(c.date).push(c); }
       for (const c of content_calendar.filter((x) => x.channel === 'EDM-SMS' && x.date <= end)) {
         const sent = kd.get(c.date) || [];
-        if (c.status !== '按时' && sent.length) out.push({ topic: c.date.slice(5) + ' EDM 状态不一致', detail: '日历标为“' + c.status + '”（' + c.name + '），但 Klaviyo 后台当天已发出 ' + sent.length + ' 个 Campaign：' + sent.map((s) => s.name + '（收件人 ' + d3.format(',')(N(s.recipients)) + '）').join('；') + '。以后台为准，建议更新日历状态。' });
+        if (c.status !== '按时' && sent.length) out.push({ topic: c.date.slice(5) + ' EDM 状态不一致', detail: '日历标为“' + c.status + '”（' + c.name + '），但 Klaviyo 后台当天已群发 ' + sent.length + ' 封：' + sent.map((s) => s.name + '（收件人 ' + d3.format(',')(N(s.recipients)) + '）').join('；') + '。以后台为准，建议更新日历状态。' });
         if (!sent.length) out.push({ topic: c.date.slice(5) + ' EDM 未发送', detail: '日历登记了“' + c.name + '”，但 Klaviyo 后台当天没有发送记录。' });
       }
       const calDates = new Set(content_calendar.filter((x) => x.channel === 'EDM-SMS').map((x) => x.date));
       const miss = klaviyo_campaigns.filter((c) => c.date <= end && !calDates.has(c.date));
-      if (miss.length) out.push({ topic: '已发出但未登记在日历的 Campaign', detail: '共 ' + miss.length + ' 个：' + miss.map((c) => c.date.slice(5) + ' ' + c.name).join('；') + '。' });
+      if (miss.length) out.push({ topic: '已群发但未登记在日历的 EDM', detail: '共 ' + miss.length + ' 个：' + miss.map((c) => c.date.slice(5) + ' ' + c.name).join('；') + '。' });
       const nodate = content_calendar.filter((c) => c.channel !== 'EDM-SMS' && /缺预计发布日期|源表缺日期/.test(c.note || ''));
       if (nodate.length) out.push({ topic: '日历缺少日期', detail: nodate.map((c) => c.name).join('、') + ' 在源表中缺少预计或实际发布日期，已按日历日期处理。' });
       const late = content_calendar.filter((c) => c.channel !== 'EDM-SMS' && c.status === '逾期未发' && !N(c.published));
