@@ -1,0 +1,202 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.rv { display: grid; gap: var(--cds-gap-xl); font-variant-numeric: tabular-nums; }
+.rv-head { display: grid; gap: var(--cds-gap-md); }
+.rv-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.rv-lede { margin: 0; max-width: 72ch; line-height: 1.7; }
+.rv-meta { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.rv-section { display: grid; gap: var(--cds-gap-md); min-width: 0; }
+.rv-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
+.rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.rv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
+.rv-kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: 4px; min-width: 0; }
+.rv-kpi-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.rv-kpi-value { font-family: var(--font-anthropic-serif); font-size: 26px; line-height: 1.2; }
+.rv-kpi-note { font-size: 12px; color: var(--color-fg-muted); }
+.rv-scroll { overflow-x: auto; }
+.rv-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.rv-table th { text-align: right; font-weight: 500; color: var(--color-fg-muted); font-size: 12px; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.rv-table td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.rv-table th.l, .rv-table td.l { text-align: left; }
+.rv-table td.wrap { white-space: normal; min-width: 220px; max-width: 420px; }
+.rv-muted { color: var(--color-fg-muted); }
+.rv-tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+.rv-up { color: var(--color-ok); }
+.rv-down { color: var(--color-bad); }
+.rv-bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; }
+.rv-seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--color-border-line); border-radius: 8px; overflow: hidden; }
+.rv-seg button { font: inherit; font-size: 12px; border: 0; background: var(--color-panel); color: var(--color-fg-muted); padding: 5px 10px; cursor: pointer; }
+.rv-seg button.is-on { background: var(--color-fg); color: var(--color-bg); }
+.rv-seg button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.rv-field { display: inline-flex; align-items: center; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.rv-chart { position: relative; min-height: 340px; }
+.rv-chart svg text { fill: var(--cds-text-secondary); font-size: 11px; }
+.rv-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 1.5; z-index: 5; min-width: 180px; max-width: 320px; }
+.rv-tip .row { display: flex; justify-content: space-between; gap: 12px; }
+.rv-tip .ev { color: var(--cds-text-secondary); white-space: normal; }
+.rv-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: 12px; color: var(--color-fg-muted); }
+.rv-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.rv-legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.rv-detail { display: grid; gap: var(--cds-gap-sm); font-size: 13px; }
+.rv-detail h3 { margin: 0; font-size: 14px; font-weight: 600; }
+.rv-ev { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--color-border-line); }
+.rv-ev:last-child { border-bottom: 0; }
+.rv-ev a { color: inherit; }
+.rv-win { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-sm); }
+.rv-win div { background: color-mix(in srgb, var(--color-fg) 4%, transparent); border-radius: 6px; padding: 6px 8px; }
+.rv-win b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 18px; display: block; }
+.rv-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--cds-gap-lg); }
+.rv-hbars { display: grid; gap: 8px; font-size: 13px; }
+.rv-hrow { display: grid; grid-template-columns: 110px 1fr 70px; gap: 8px; align-items: center; }
+.rv-htrack { height: 12px; background: color-mix(in srgb, var(--color-fg) 6%, transparent); border-radius: 3px; overflow: hidden; }
+.rv-hfill { height: 100%; border-radius: 3px; }
+.rv-orders { display: grid; gap: 6px; font-size: 12px; }
+.rv-order { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--color-border-line); }
+.rv-order b { font-weight: 600; min-width: 64px; }
+.rv-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
+.rv-chip i { width: 7px; height: 7px; border-radius: 50%; }
+.rv-checks { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: 13px; line-height: 1.6; }
+.rv-concl { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; line-height: 1.7; max-width: 82ch; }
+.rv-foot { color: var(--color-fg-muted); font-size: 12px; border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
+details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-fg-muted); }
+@media print { .rv-seg { display: none; } }
+</style>
+
+<div class="rv">
+  <header class="rv-head" id="top">
+    <h1 class="rv-title">无氧系列营销复盘</h1>
+    <p class="rv-lede dash-skeleton" data-draw="lede" data-source="facts">—</p>
+    <p class="rv-meta">口径：无氧系列整体（P15、P16、P17、P18、地垫套装合计），不分单品；日期为美西时间。EDM 以 Klaviyo 后台实际发送记录为准；达人、PR、Reddit、官号内容来自内容释放日历。数据截至 <span data-draw="asof" data-source="facts" data-field="end" data-row="0">—</span>。</p>
+  </header>
+
+  <section class="rv-section" id="overview">
+    <h2>本期内容释放与效果概览</h2>
+    <p class="rv-sub">“相关渠道会话”指该类内容理论上会带来流量的渠道在全周期的系列会话合计；“订单触点”指 Convbox 记录的成交路径中出现过该类触点的系列订单数（一单可有多个触点）。</p>
+    <div class="rv-kpis">
+      <div class="rv-kpi"><span class="rv-kpi-label">系列订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span><span class="rv-kpi-note">净销售额 <span data-draw="fact" data-k="net_total" data-source="facts" data-field="net_total" data-row="0">—</span></span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">EDM Campaign 发送</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="camp_n" data-source="facts" data-field="camp_n" data-row="0">—</span><span class="rv-kpi-note">其中无氧主题 <span data-draw="fact" data-k="camp_wy" data-source="facts" data-field="camp_wy" data-row="0">—</span> 封</span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">达人内容发布</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span><span class="rv-kpi-note">PR <span data-draw="fact" data-k="pr_n" data-source="facts" data-field="pr_n" data-row="0">—</span> 篇 · Reddit <span data-draw="fact" data-k="reddit_n" data-source="facts" data-field="reddit_n" data-row="0">—</span> 帖 · 官号 <span data-draw="fact" data-k="social_n" data-source="facts" data-field="social_n" data-row="0">—</span> 条</span></div>
+      <div class="rv-kpi"><span class="rv-kpi-label">经过 EDM Flow 的订单</span><span class="rv-kpi-value dash-skeleton" data-draw="fact" data-k="orders_flow" data-source="facts" data-field="orders_flow" data-row="0">—</span><span class="rv-kpi-note">经过 EDM Campaign 的订单 <span data-draw="fact" data-k="orders_campaign" data-source="facts" data-field="orders_campaign" data-row="0">—</span></span></div>
+    </div>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="overview-table" data-source="overview" data-row-key="type">
+        <thead><tr><th class="l" data-field="type">内容类型</th><th data-field="released">本期发布</th><th class="l" data-field="channels">相关渠道</th><th data-field="sessions">相关渠道会话</th><th data-field="atc">相关渠道加购事件</th><th data-field="orders_touch">订单触点</th></tr></thead>
+        <tbody data-draw="overview-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rv-section" id="timeline">
+    <h2>内容释放时间线</h2>
+    <p class="rv-sub">折线为系列每日指标，下方各行圆点为当天释放的内容。点一个圆点，查看当天该类内容的明细和前后 3 天对比（前 = 释放前 3 天日均，后 = 释放当天起 3 天日均）。同一天往往有多类内容同时释放，对比只能说明时间上的同步，不能单独归因。</p>
+    <div class="rv-bar">
+      <span class="rv-field">指标
+        <span class="rv-seg" id="metric-seg">
+          <button type="button" class="is-on" data-metric="sessions">系列会话</button>
+          <button type="button" data-metric="atc">加购事件</button>
+          <button type="button" data-metric="email">邮件与短信会话</button>
+          <button type="button" data-metric="orders">订单</button>
+        </span>
+      </span>
+    </div>
+    <div class="rv-legend" id="type-legend">
+      <span><i data-t="EDM Campaign"></i>EDM Campaign</span>
+      <span><i data-t="达人"></i>达人</span>
+      <span><i data-t="PR"></i>PR</span>
+      <span><i data-t="Reddit"></i>Reddit</span>
+      <span><i data-t="官号社媒"></i>官号社媒</span>
+    </div>
+    <div class="rv-card"><div class="rv-chart dash-skeleton" id="timeline-chart" data-draw="timeline" data-source="daily events"></div></div>
+    <div class="rv-card" id="event-detail"><div class="rv-detail" data-draw="event-detail" data-source="event_windows"><p class="rv-muted">点上方任一圆点查看内容明细。</p></div></div>
+  </section>
+
+  <section class="rv-section" id="edm">
+    <h2>EDM Campaign 复盘</h2>
+    <p class="rv-sub">以 Klaviyo 后台的实际发送为准。按 Campaign 主题分组，比较发送当天系列的“邮件与短信”会话和加购事件，与当天未发 Campaign 的日子对比。Klaviyo 的打开、点击、订单与营收是全站口径（不只无氧系列），仅作参考。</p>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="edm-groups" data-source="campaign_groups" data-row-key="group">
+        <thead><tr><th class="l" data-field="group">发送日类型</th><th data-field="days">天数</th><th data-field="email_sessions">日均系列邮件会话</th><th data-field="email_atc">日均系列邮件加购</th><th data-field="next_sessions">次日日均邮件会话</th></tr></thead>
+        <tbody data-draw="edm-groups-body"></tbody>
+      </table>
+    </div>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="edm-table" data-source="campaign_rows" data-row-key="campaign_id">
+        <thead><tr><th class="l" data-field="date">发送日</th><th class="l" data-field="name">Campaign</th><th class="l" data-field="topic">主题</th><th class="l" data-field="channel">渠道</th><th data-field="recipients">收件人</th><th data-field="open_rate">打开率</th><th data-field="click_rate">点击率</th><th data-field="day_sessions">当天系列邮件会话</th><th data-field="next_sessions">次日</th><th data-field="day_atc">当天邮件加购</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th class="l" data-field="in_calendar">日历登记</th></tr></thead>
+        <tbody data-draw="edm-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rv-section" id="flows">
+    <h2>EDM Flow 承接</h2>
+    <p class="rv-sub">Flow 由用户行为自动触发，不作为“释放事件”，单独看承接效果。发送、点击、订单与营收为 Klaviyo 全站口径；“系列订单触点”来自 Convbox 成交路径，表示无氧系列订单在下单前经过该类 Flow 的单数。</p>
+    <div class="rv-two">
+      <div class="rv-card rv-scroll">
+        <table class="rv-table" id="flow-types" data-source="flow_types" data-row-key="flow_type">
+          <thead><tr><th class="l" data-field="flow_type">Flow 类型</th><th data-field="flows">Flow 数</th><th data-field="recipients">发送</th><th data-field="clicks_unique">点击人数</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th><th data-field="series_orders">系列订单触点</th></tr></thead>
+          <tbody data-draw="flow-types-body"></tbody>
+        </table>
+      </div>
+      <div class="rv-card rv-scroll">
+        <table class="rv-table" id="flow-table" data-source="klaviyo_flows" data-row-key="flow_id">
+          <thead><tr><th class="l" data-field="name">Flow</th><th class="l" data-field="flow_type">类型</th><th data-field="recipients">发送</th><th data-field="orders_all">全站订单</th><th data-field="revenue_all">全站营收</th></tr></thead>
+          <tbody data-draw="flow-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="rv-section" id="creators">
+    <h2>达人、PR 与社媒复盘</h2>
+    <p class="rv-sub">达人内容按账号汇总：日历中的发布条数与预算，以及同一账号内容投成 Meta 广告后的表现（P16 专投广告，加购为 Convbox 记录）。达人链接大多没有单独的追踪参数，直接流量只能按渠道整体看。</p>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="kol-table" data-source="kol_summary" data-row-key="creator">
+        <thead><tr><th class="l" data-field="creator">达人账号</th><th class="l" data-field="platforms">平台</th><th class="l" data-field="level">级别</th><th data-field="posts">发布条数</th><th data-field="plays">播放（TikTok）</th><th data-field="budget">日历预算</th><th data-field="ad_spend">投放花费</th><th data-field="ad_atc">投放加购</th><th data-field="ad_cpa">单次加购</th><th data-field="ad_orders">投放归因订单</th></tr></thead>
+        <tbody data-draw="kol-body"></tbody>
+      </table>
+    </div>
+    <div class="rv-card rv-scroll">
+      <table class="rv-table" id="other-content" data-source="content_rows" data-row-key="track_id">
+        <thead><tr><th class="l" data-field="date">发布日</th><th class="l" data-field="type">类型</th><th class="l" data-field="name">内容</th><th class="l" data-field="account">账号 / 媒体</th><th data-field="views">浏览量</th><th data-field="budget">预算</th><th data-field="post_rel">后 3 天相关渠道日均会话</th><th data-field="pre_rel">前 3 天</th></tr></thead>
+        <tbody data-draw="content-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="rv-section" id="paths">
+    <h2>成交路径中的内容触点</h2>
+    <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。</p>
+    <div class="rv-two">
+      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary"></div></div>
+      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-last" data-source="touch_summary"></div></div>
+    </div>
+    <details class="rv-more">
+      <summary>查看每一单的触点路径</summary>
+      <div class="rv-card"><div class="rv-orders" data-draw="order-list" data-source="orders touches"></div></div>
+    </details>
+  </section>
+
+  <section class="rv-section" id="checks">
+    <h2>数据核对</h2>
+    <p class="rv-sub">内容日历与 Klaviyo 后台、Convbox 记录之间不一致或缺失的地方。EDM 以 Klaviyo 后台为准。</p>
+    <div class="rv-card"><ol class="rv-checks" data-draw="checks" data-source="checks"></ol></div>
+  </section>
+
+  <section class="rv-section" id="conclusions">
+    <h2>结论与建议</h2>
+    <ol class="rv-concl">
+      <li><b>无氧主题的 EDM Campaign 是唯一能稳定拉动进站的内容。</b>发无氧主题 Campaign 的日子，系列邮件与短信会话日均 <span data-draw="fact" data-k="email_wy" data-source="facts" data-field="email_wy" data-row="0">—</span> 个，发黑五通用 Campaign 的日子为 <span data-draw="fact" data-k="email_promo" data-source="facts" data-field="email_promo" data-row="0">—</span> 个，不发 Campaign 的日子为 <span data-draw="fact" data-k="email_none" data-source="facts" data-field="email_none" data-row="0">—</span> 个。但黑五通用 Campaign 日的邮件加购事件日均 <span data-draw="fact" data-k="atc_promo" data-source="facts" data-field="atc_promo" data-row="0">—</span> 次，高于无氧主题日的 <span data-draw="fact" data-k="atc_wy" data-source="facts" data-field="atc_wy" data-row="0">—</span> 次：无氧主题邮件带来浏览，价格和优惠邮件带来加购。建议无氧主题邮件继续做新品教育，并在其后 2 至 3 天内接一封带明确优惠的跟进邮件。</li>
+      <li><b>Flow 在成交中的作用大于 Campaign。</b>系列订单中经过 Flow 的有 <span data-draw="fact" data-k="orders_flow" data-source="facts" data-field="orders_flow" data-row="0">—</span> 单，经过 Campaign 的有 <span data-draw="fact" data-k="orders_campaign" data-source="facts" data-field="orders_campaign" data-row="0">—</span> 单，主要是欢迎流程和弃购、弃单流程。目前 Klaviyo 中以无氧命名的 Flow 只有 P16 Early Bird Welcome 一个，建议补充无氧专属的弃单与浏览未购流程。</li>
+      <li><b>达人内容的价值主要在于作为广告素材，自然流量很弱。</b>本期达人内容 <span data-draw="fact" data-k="kol_n" data-source="facts" data-field="kol_n" data-row="0">—</span> 条，达人相关渠道全周期只带来 <span data-draw="fact" data-k="kol_sessions" data-source="facts" data-field="kol_sessions" data-row="0">—</span> 个系列会话。同一批内容投成广告后，单次加购成本从 <span data-draw="fact" data-k="kol_cpa_best" data-source="facts" data-field="kol_cpa_best" data-row="0">—</span> 到 <span data-draw="fact" data-k="kol_cpa_worst" data-source="facts" data-field="kol_cpa_worst" data-row="0">—</span> 不等。建议合作时要求授权投放，并为每位达人提供带追踪参数的专属链接或折扣码。</li>
+      <li><b>联盟渠道在成交中出现得比预期多，但没有登记在日历里。</b>联盟（bixgrow）出现在 <span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单系列订单的路径中，单日最高带来 <span data-draw="fact" data-k="aff_peak" data-source="facts" data-field="aff_peak" data-row="0">—</span> 个会话（<span data-draw="fact" data-k="aff_peak_date" data-source="facts" data-field="aff_peak_date" data-row="0">—</span>）。建议把联盟伙伴的发布也登记进内容日历，便于复盘。</li>
+      <li><b>PR 与 Reddit 曝光大，但几乎没有可追踪的直接流量。</b>PR 报道登记浏览量合计 <span data-draw="fact" data-k="pr_views" data-source="facts" data-field="pr_views" data-row="0">—</span>，PR 渠道全周期只有 <span data-draw="fact" data-k="pr_sessions" data-source="facts" data-field="pr_sessions" data-row="0">—</span> 个系列会话；Reddit 帖子登记浏览量合计 <span data-draw="fact" data-k="reddit_views" data-source="facts" data-field="reddit_views" data-row="0">—</span>，Reddit 渠道只有 <span data-draw="fact" data-k="reddit_sessions" data-source="facts" data-field="reddit_sessions" data-row="0">—</span> 个会话。这两类内容更适合用品牌搜索量来评估，建议后续把 Google 品牌词搜索量与自然搜索会话一起纳入复盘。</li>
+    </ol>
+  </section>
+
+  <footer class="rv-foot">© Cristobal Du Peiming (杜沛明) — All Rights Reserved / 知识产权所有</footer>
+</div>
+<script src="calc.js"></script>
+<script src="draw.js"></script>
+<script src="timeline.js"></script>

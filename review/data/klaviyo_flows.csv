@@ -1,0 +1,19 @@
+flow_id,name,status,trigger,recipients,delivered,opens_unique,clicks_unique,orders_all,revenue_all,flow_type
+V5L7jn,LR | Subscribed to Master List | Welcome Flow 黑五,live,Added to List,38435,38027,16206,2551,2096,585324.79,欢迎
+XpqASA,Verz | Subscribed to Master List | Welcome Flow,draft,Added to List,32044,31470,11583,762,422,118680.4,欢迎
+RS88Gn,LR | Checkout Started | Abandoned Checkout Flow黑五,live,Metric,16596,16422,5820,671,436,116689.38,弃单
+UWhmb4,LR | Added to Cart | Abandoned Cart Flow黑五,live,Metric,18833,18672,6212,482,223,60208.02,弃购
+UGF83k,LR | SMS Welcome | 8% Off,live,Added to List,12693,12640,0,981,240,58825.17,欢迎
+SP9fyP,Verz | Checkout Started | Abandoned Checkout Flow,draft,Metric,8297,8229,3332,299,215,56507.95,弃单
+VTcL2D,Convbox | Checkout Started | Abandoned Checkout Flow (clone),live,Metric,9615,9523,3706,356,124,38496.11,弃单
+YkymiJ,Browse Abandonment,live,Metric,26910,26663,8641,724,63,20446.93,浏览未购
+U56MNL,2026 BFCM 定金Coupon,live,Metric,335,333,271,109,62,19484.75,定金
+SQ2fbs,Verz | Shopify US - 大件浏览未下单,live,Added to List,3783,3764,1537,250,41,15421.95,浏览未购
+WXCkyc,Convbox | Added to Cart | Abandoned Cart Flow,live,Metric,8044,7944,2511,190,50,13884.65,弃购
+VAMd33,LR | Added to Cart | Abandoned Cart Flow,draft,Metric,4192,4161,1585,130,55,13771.96,弃购
+WRi9FZ,Active on site,draft,Metric,2951,2929,1002,97,16,4021.44,浏览未购
+TrJQSc,LR | Post-Purchase Followup,live,Metric,111634,110809,47180,1840,14,2608.5,购后
+VPL9d7,Verz | Sunset Flow,live,Added to List,82730,82180,3977,119,4,590.26,其他
+XPCjx4,P16 | Early Bird Welcome,live,Added to List,360,355,184,52,1,221.84,欢迎
+T6KktM,Verz | Win Back 5% | Orders Over $150 / Large Equipment – 30-Day,draft,Metric,45,45,23,1,0,0.0,其他
+TwF7Bj,Verz | Win Back - Orders Over $359 – 75-Day,draft,Metric,25,25,12,0,0,0.0,其他

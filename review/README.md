@@ -1,0 +1,35 @@
+# 无氧系列营销复盘
+
+复盘无氧系列（P15、P16、P17、P18、地垫套装合计，不分单品）在各类内容释放后的营销表现。
+
+- 数据范围：2026-10-20 至 2026-11-28（美西时间）
+- 刷新方式：按需刷新，由 Claude 重新导出数据并更新页面
+
+## 内容
+
+| 部分 | 说明 |
+|---|---|
+| 概览 | 各类内容的发布数、相关渠道会话与加购、订单触点 |
+| 时间线 | 系列每日指标叠加内容释放事件，可查看释放前后 3 天对比 |
+| EDM Campaign | Klaviyo 后台实际发送记录，按主题分组对比 |
+| EDM Flow | 各 Flow 的承接表现及系列订单触点 |
+| 达人、PR 与社媒 | 达人账号汇总（含投放表现）与 PR、Reddit、官号内容明细 |
+| 成交路径 | 系列订单下单前的触点类型 |
+| 数据核对 | 内容日历与 Klaviyo、Convbox 之间的不一致 |
+| 结论与建议 | 每次刷新时更新 |
+
+## 数据来源
+
+| 文件 | 来源 |
+|---|---|
+| `data/daily_channels.csv` | Convbox 商品报表（U 型归因），系列每日分渠道流量 |
+| `data/orders.csv` | Shopify 订单（已排除取消单） |
+| `data/touches.csv` | Convbox 订单触点，Klaviyo 触点分为 Campaign 与 Flow |
+| `data/klaviyo_campaigns.csv` | Klaviyo 后台 Campaign 发送记录（EDM 以此为准） |
+| `data/klaviyo_flows.csv` | Klaviyo 后台 Flow 表现 |
+| `data/content_calendar.csv` | 市场团队提供的内容释放日历 |
+| `data/kol_ads.csv` | 使用达人内容的 Meta P16 专投广告表现 |
+
+`index.html` 为可直接打开的独立页面；`dashboard/` 为 Claude 看板中的页面文件。
+
+© Cristobal Du Peiming (杜沛明) — All Rights Reserved / 知识产权所有

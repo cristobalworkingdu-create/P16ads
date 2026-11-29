@@ -1,0 +1,757 @@
+date,channel_group,channel,product_views,sessions,atc_events,ic_events,sold_attr,sales_attr
+2026-10-21,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-21,Direct,Direct,44.0,20.0,1.0,1.0,0.0,0.0
+2026-10-21,Organic Search,Google Search,5.85,2.0,0.0,0.0,0.0,0.0
+2026-10-21,Paid Ads,Facebook Ads,23.5,18.0,0.0,0.0,0.0,0.0
+2026-10-21,Paid Ads,Google Ads,3.65,4.0,1.0,1.0,0.0,0.0
+2026-10-22,Affiliate,bixgrow_affiliate,3.0,1.0,0.0,0.0,0.0,0.0
+2026-10-22,Direct,Direct,9.0,8.0,2.0,2.0,0.0,0.0
+2026-10-22,Organic Social,Facebook Social,0.05,1.0,0.133,0.491,0.0,0.0
+2026-10-22,Paid Ads,Facebook Ads,40.95,39.0,1.867,1.509,0.0,0.0
+2026-10-22,Paid Ads,Google Ads,1.0,1.0,1.0,1.0,0.0,0.0
+2026-10-23,Direct,Direct,11.0,11.0,3.0,3.0,0.0,0.0
+2026-10-23,Organic Search,Google Search,0.8,1.0,0.4,0.4,0.0,0.0
+2026-10-23,Paid Ads,Facebook Ads,57.0,48.0,2.0,0.0,0.0,0.0
+2026-10-23,Paid Ads,Google Ads,4.2,2.0,0.6,0.6,0.0,0.0
+2026-10-24,Direct,Direct,5.0,5.0,1.0,1.0,0.0,0.0
+2026-10-24,Organic Search,Google Search,11.0,3.0,1.0,1.0,0.0,0.0
+2026-10-24,Organic Social,Facebook Social,2.5,2.0,0.0,0.5,0.0,0.0
+2026-10-24,Paid Ads,Facebook Ads,30.5,28.0,1.0,1.5,0.0,0.0
+2026-10-24,Paid Ads,Google Ads,2.0,1.0,0.0,0.0,0.0,0.0
+2026-10-25,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-25,Direct,Direct,7.0,7.0,2.0,2.0,0.0,0.0
+2026-10-25,Organic Search,Google Search,5.0,2.0,0.0,0.0,0.0,0.0
+2026-10-25,Paid Ads,Facebook Ads,27.0,22.0,3.0,3.0,0.0,0.0
+2026-10-26,Affiliate,bixgrow_affiliate,0.0,0.0,1.0,0.0,0.0,0.0
+2026-10-26,Direct,Direct,8.0,7.0,0.0,0.0,0.0,0.0
+2026-10-26,Organic Social,Facebook Social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-10-26,Other Sources,Linktree,5.0,1.0,0.0,0.0,0.0,0.0
+2026-10-26,Paid Ads,Facebook Ads,28.5,20.0,1.0,0.0,0.0,0.0
+2026-10-27,Affiliate,Impact,0.0,0.0,0.417,0.025,0.0,0.0
+2026-10-27,Direct,Direct,2.0,2.0,0.0,0.0,0.0,0.0
+2026-10-27,Email & SMS,Klaviyo,3.0,2.0,0.5,0.0,0.0,0.0
+2026-10-27,Organic Search,Bing Search,0.5,1.0,0.0,0.0,0.0,0.0
+2026-10-27,Organic Search,Google Search,12.3,7.0,0.955,0.95,0.0,0.0
+2026-10-27,Organic Social,Facebook Social,5.0,2.0,1.05,0.925,0.0,0.0
+2026-10-27,Other Sources,KOL,1.2,1.0,0.0,0.0,0.0,0.0
+2026-10-27,Paid Ads,Bing Ads,0.5,1.0,0.0,0.0,0.0,0.0
+2026-10-27,Paid Ads,Facebook Ads,24.0,20.0,2.568,2.184,0.0,0.0
+2026-10-27,Paid Ads,Google Ads,4.5,2.0,0.514,0.915,0.0,0.0
+2026-10-28,Affiliate,Impact,0.5,1.0,0.0,0.0,0.0,0.0
+2026-10-28,Direct,Direct,8.0,7.0,0.0,0.0,0.0,0.0
+2026-10-28,Organic Search,DuckDuckGo,2.0,1.0,0.0,0.0,0.0,0.0
+2026-10-28,Organic Search,Google Search,7.9,7.0,1.4,0.4,0.0,0.0
+2026-10-28,Other Sources,track123,0.0,0.0,0.0,1.0,0.0,0.0
+2026-10-28,Paid Ads,Bing Ads,2.0,1.0,0.0,0.0,0.0,0.0
+2026-10-28,Paid Ads,Facebook Ads,12.5,13.0,0.5,0.5,0.0,0.0
+2026-10-28,Paid Ads,Google Ads,7.1,5.0,1.1,0.1,0.0,0.0
+2026-10-29,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Direct,Direct,13.0,7.0,0.0,0.0,0.0,0.0
+2026-10-29,Email & SMS,Klaviyo,0.9,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Organic Search,Google Search,1.5,2.0,0.0,0.0,0.0,0.0
+2026-10-29,Organic Search,Yahoo Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Organic Social,Facebook Social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Other Sources,cristobalworkingdu-create.github.io,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Other Sources,eir1tseugu5.feishu.cn,0.0,0.0,1.0,0.0,0.0,0.0
+2026-10-29,Other Sources,linkinreach.feishu.cn,0.1,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Other Sources,safe.menlosecurity.com,3.0,1.0,0.0,0.0,0.0,0.0
+2026-10-29,Paid Ads,Facebook Ads,21.5,11.0,0.0,1.0,0.0,0.0
+2026-10-29,Paid Ads,Google Ads,1.5,2.0,0.0,0.0,0.0,0.0
+2026-10-30,Affiliate,Impact,6.5,3.0,0.644,0.45,0.0,0.0
+2026-10-30,Direct,Direct,55.0,31.0,0.0,0.0,0.0,0.0
+2026-10-30,Email & SMS,Klaviyo,9.9,3.0,1.96,0.0,0.0,0.0
+2026-10-30,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-30,Organic Search,Google Search,11.0,7.0,0.433,0.0,0.0,0.0
+2026-10-30,Organic Social,Facebook Social,11.5,8.0,1.0,0.0,0.0,0.0
+2026-10-30,Organic Social,Other Social,0.0,0.0,0.1,0.0,0.0,0.0
+2026-10-30,Other Sources,cristobalworkingdu-create.github.io,1.0,1.0,0.0,0.0,0.0,0.0
+2026-10-30,Other Sources,klarna,2.0,1.0,0.0,0.4,0.0,0.0
+2026-10-30,Paid Ads,Bing Ads,7.7,5.0,0.4,0.0,0.0,0.0
+2026-10-30,Paid Ads,Facebook Ads,131.9,66.0,18.196,7.15,0.0,0.0
+2026-10-30,Paid Ads,Google Ads,10.5,6.0,2.267,1.0,0.0,0.0
+2026-10-31,AI Assistant,chatgpt.com,2.0,1.0,0.0,0.0,0.0,0.0
+2026-10-31,Affiliate,Impact,0.0,0.0,0.901,0.496,0.0,0.0
+2026-10-31,Direct,Direct,45.0,25.0,0.0,0.0,0.0,0.0
+2026-10-31,Email & SMS,Klaviyo,16.0,4.0,1.819,0.486,0.0,0.0
+2026-10-31,Organic Search,Google Search,14.0,7.0,0.343,1.046,0.0,0.0
+2026-10-31,Organic Social,Facebook Social,5.0,3.0,1.0,1.0,0.0,0.0
+2026-10-31,Other Sources,track123,3.0,2.0,0.0,0.0,0.0,0.0
+2026-10-31,Paid Ads,Bing Ads,0.0,0.0,0.014,0.014,0.0,0.0
+2026-10-31,Paid Ads,Facebook Ads,154.0,89.0,15.401,11.445,0.0,0.0
+2026-10-31,Paid Ads,Google Ads,19.0,6.0,0.524,1.513,0.0,0.0
+2026-10-31,Review & Loyalty,Judgeme,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-01,AI Assistant,chatgpt.com,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-01,Affiliate,Impact,10.1,8.0,2.485,0.82,0.009,25.22
+2026-11-01,Affiliate,bixgrow_affiliate,9.0,7.0,0.412,0.0,0.0,0.0
+2026-11-01,Direct,Direct,618.0,198.0,10.0,4.0,0.0,0.0
+2026-11-01,Email & SMS,Klaviyo,20.5,13.0,3.472,0.838,0.474,1374.34
+2026-11-01,Organic Search,Bing Search,0.0,0.0,0.412,0.0,0.0,0.0
+2026-11-01,Organic Search,Brave Search,0.0,0.0,2.0,1.0,0.0,0.0
+2026-11-01,Organic Search,Google Search,54.88,25.0,3.382,2.339,0.035,100.87
+2026-11-01,Organic Social,Facebook Social,18.82,15.0,3.435,0.4,0.0,0.0
+2026-11-01,Organic Social,Other Social,10.0,6.0,0.0,0.0,0.0,0.0
+2026-11-01,Organic Social,Reddit Social,10.0,1.0,0.0,0.0,0.0,0.0
+2026-11-01,Organic Social,YouTube Social,3.0,2.0,0.56,0.029,0.0,0.0
+2026-11-01,Other Sources,DC261002-01,0.0,0.0,0.024,0.0,0.0,0.0
+2026-11-01,Other Sources,HP250602-02,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-01,Other Sources,KOL,6.5,1.0,0.047,0.5,0.0,0.0
+2026-11-01,Other Sources,Linktree,1.0,2.0,0.0,0.0,0.0,0.0
+2026-11-01,Other Sources,app.freegifts.io,1.0,1.0,0.012,0.0,0.0,0.0
+2026-11-01,Other Sources,cristobalworkingdu-create.github.io,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-01,Other Sources,eir1tseugu5.feishu.cn,7.0,1.0,0.0,0.0,0.0,0.0
+2026-11-01,Other Sources,flex_shop,7.0,3.0,1.0,0.0,0.0,0.0
+2026-11-01,Other Sources,gmail,0.0,0.0,0.017,0.0,0.0,0.0
+2026-11-01,Other Sources,merachfit.de,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-01,Other Sources,merachfit.eu,0.0,0.0,0.412,0.0,0.0,0.0
+2026-11-01,Other Sources,social,0.0,0.0,0.025,0.0,0.0,0.0
+2026-11-01,Other Sources,track123,0.0,0.0,0.046,0.0,0.0,0.0
+2026-11-01,Paid Ads,Bing Ads,7.0,4.0,0.0,0.0,0.0,0.0
+2026-11-01,Paid Ads,Facebook Ads,523.7,327.0,33.002,16.63,0.452,1311.3
+2026-11-01,Paid Ads,Google Ads,79.5,35.0,9.84,4.444,0.03,88.26
+2026-11-01,Review & Loyalty,Judgeme,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-02,AI Assistant,chatgpt.com,9.0,5.0,4.0,2.7,0.0,0.0
+2026-11-02,Affiliate,Impact,2.4,4.0,0.015,0.0,0.0,0.0
+2026-11-02,Affiliate,bixgrow_affiliate,6.0,5.0,7.147,1.232,0.0,0.0
+2026-11-02,Direct,Direct,338.0,179.0,17.0,7.0,0.0,0.0
+2026-11-02,Email & SMS,Klaviyo,45.9,16.0,4.999,4.849,1.8,1885.79
+2026-11-02,Organic Search,Bing Search,0.0,0.0,0.147,0.032,0.0,0.0
+2026-11-02,Organic Search,Google Search,50.1,27.0,4.432,0.251,0.0,0.0
+2026-11-02,Organic Social,Facebook Social,11.0,5.0,1.434,1.958,0.0,0.0
+2026-11-02,Organic Social,Instagram Social,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-02,Organic Social,Other Social,5.9,4.0,4.82,1.2,0.0,0.0
+2026-11-02,Organic Social,YouTube Social,0.0,0.0,0.56,0.0,0.0,0.0
+2026-11-02,Other Sources,DC261002-01,0.0,0.0,0.292,0.063,0.0,0.0
+2026-11-02,Other Sources,HP250602-02,0.0,0.0,0.147,0.032,0.0,0.0
+2026-11-02,Other Sources,KOL,0.0,0.0,0.73,0.158,0.0,0.0
+2026-11-02,Other Sources,app.freegifts.io,1.0,1.0,0.147,0.032,0.0,0.0
+2026-11-02,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-02,Other Sources,facebook-FeaturedOfferings,0.07,1.0,0.0,0.0,0.0,0.0
+2026-11-02,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-02,Other Sources,linkinreach.feishu.cn,8.0,4.0,0.0,0.0,0.0,0.0
+2026-11-02,Other Sources,merach.feishu.cn,3.1,2.0,0.0,0.0,0.0,0.0
+2026-11-02,Other Sources,merachfit.de,0.0,0.0,0.147,0.032,0.0,0.0
+2026-11-02,Other Sources,merachfit.eu,0.0,0.0,0.292,0.063,0.0,0.0
+2026-11-02,Other Sources,tenociglobal.feishu.cn,0.0,0.0,0.0,0.076,0.0,0.0
+2026-11-02,Other Sources,track123,0.0,0.0,0.8,0.0,0.0,0.0
+2026-11-02,Paid Ads,Bing Ads,4.5,3.0,0.4,0.0,0.0,0.0
+2026-11-02,Paid Ads,Facebook Ads,349.13,213.0,25.389,15.238,1.2,1257.2
+2026-11-02,Paid Ads,Google Ads,225.9,161.0,16.103,7.087,2.0,0.0
+2026-11-03,AI Assistant,chatgpt.com,2.0,2.0,1.0,0.057,0.0,0.0
+2026-11-03,Affiliate,Impact,6.4,5.0,0.92,0.077,0.0,0.0
+2026-11-03,Affiliate,bixgrow_affiliate,15.0,6.0,0.829,0.81,0.0,0.0
+2026-11-03,Direct,Direct,225.0,151.0,6.0,5.0,0.0,0.0
+2026-11-03,Email & SMS,Klaviyo,134.5,95.0,6.641,4.686,0.0,0.0
+2026-11-03,Organic Search,Bing Search,1.0,1.0,0.428,0.01,0.0,0.0
+2026-11-03,Organic Search,Google Search,31.0,22.0,2.539,0.522,0.0,0.0
+2026-11-03,Organic Social,Facebook Social,20.5,17.0,2.572,2.533,1.067,21.32
+2026-11-03,Organic Social,Instagram Social,0.04,1.0,0.0,0.0,0.0,0.0
+2026-11-03,Organic Social,Other Social,0.0,0.0,0.019,0.01,0.0,0.0
+2026-11-03,Other Sources,DC261002-01,0.0,0.0,0.038,0.02,0.0,0.0
+2026-11-03,Other Sources,HP250602-02,0.0,0.0,0.019,0.01,0.0,0.0
+2026-11-03,Other Sources,KOL,0.0,0.0,0.095,0.05,0.0,0.0
+2026-11-03,Other Sources,OC260410,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-03,Other Sources,app.freegifts.io,0.0,0.0,0.019,0.01,0.0,0.0
+2026-11-03,Other Sources,eir1tseugu5.feishu.cn,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-03,Other Sources,gmail,24.0,13.0,0.8,1.2,0.0,0.0
+2026-11-03,Other Sources,linkinreach.feishu.cn,4.0,3.0,0.0,0.0,0.0,0.0
+2026-11-03,Other Sources,merachfit.de,0.0,0.0,0.019,0.01,0.0,0.0
+2026-11-03,Other Sources,merachfit.eu,0.0,0.0,0.038,0.534,0.0,0.0
+2026-11-03,Other Sources,track123,1.0,1.0,0.835,0.82,0.8,15.99
+2026-11-03,Paid Ads,Bing Ads,11.5,7.0,2.067,2.587,2.067,2901.32
+2026-11-03,Paid Ads,Facebook Ads,360.46,268.0,15.93,9.621,0.0,0.0
+2026-11-03,Paid Ads,Google Ads,272.6,194.0,8.789,6.432,0.067,1.33
+2026-11-03,Paid Ads,Other Ads,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-04,Affiliate,Impact,1.0,1.0,1.015,1.0,0.0,0.0
+2026-11-04,Affiliate,bixgrow_affiliate,27.0,13.0,2.5,2.895,0.066,0.0
+2026-11-04,Direct,Direct,198.0,128.0,1.0,1.0,0.0,0.0
+2026-11-04,Email & SMS,Email,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Email & SMS,Klaviyo,67.01,43.0,2.915,3.818,0.07,0.0
+2026-11-04,Organic Search,Bing Search,1.0,1.0,0.013,0.032,0.0,0.0
+2026-11-04,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Organic Search,Google Search,27.9,15.0,3.034,1.529,0.6,197.99
+2026-11-04,Organic Social,Facebook Social,48.0,32.0,0.4,0.4,0.013,0.0
+2026-11-04,Organic Social,Instagram Social,3.5,1.0,0.4,0.0,0.0,0.0
+2026-11-04,Organic Social,Other Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,BP250101,0.0,0.0,0.0,0.015,0.0,0.0
+2026-11-04,Other Sources,CC241006,0.0,0.0,0.0,0.015,0.0,0.0
+2026-11-04,Other Sources,GG241202,0.0,0.0,0.0,0.03,0.0,0.0
+2026-11-04,Other Sources,KOL,0.0,0.0,0.0,0.467,0.0,0.0
+2026-11-04,Other Sources,Linktree,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,cristobalworkingdu-create.github.io,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-04,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,flex_shop,0.96,2.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,gmail,5.4,6.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,merach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,shared.outlook.inky.com,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,tenociglobal.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Other Sources,www.merachfit.ca,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-04,Paid Ads,Bing Ads,4.0,3.0,0.0,0.0,0.0,0.0
+2026-11-04,Paid Ads,Facebook Ads,327.5,221.0,17.759,14.4,3.819,0.0
+2026-11-04,Paid Ads,Google Ads,235.73,180.0,6.963,5.4,0.433,132.0
+2026-11-05,AI Assistant,chatgpt.com,1.5,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Affiliate,Impact,4.45,4.0,1.419,0.037,0.0,0.0
+2026-11-05,Affiliate,bixgrow_affiliate,7.54,4.0,0.049,0.05,0.055,0.0
+2026-11-05,Direct,Direct,202.0,140.0,4.0,3.0,0.0,0.0
+2026-11-05,Email & SMS,Email,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Email & SMS,Klaviyo,63.02,60.0,0.0,0.0,0.055,0.0
+2026-11-05,Organic Search,Bing Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Organic Search,Google Search,28.58,20.0,0.472,0.02,0.0,0.0
+2026-11-05,Organic Social,Facebook Social,10.4,8.0,0.467,0.0,0.0,0.0
+2026-11-05,Organic Social,Instagram Social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Organic Social,Other Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Organic Social,YouTube Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,KOL,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,Linktree,7.5,3.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,PR,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,cristobalworkingdu-create.github.io,6.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,flex_shop,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,linkinreach.feishu.cn,4.53,5.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,merach.feishu.cn,7.0,2.0,0.0,0.0,0.0,0.0
+2026-11-05,Other Sources,t.yesware.com,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-05,Paid Ads,Bing Ads,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-05,Paid Ads,Facebook Ads,246.6,185.0,13.269,9.988,2.861,0.0
+2026-11-05,Paid Ads,Google Ads,336.88,248.0,8.326,7.906,0.028,0.0
+2026-11-06,Affiliate,Impact,17.4,9.0,4.838,2.722,0.201,215.33
+2026-11-06,Affiliate,bixgrow_affiliate,9.0,6.0,1.549,0.467,0.0,0.0
+2026-11-06,Direct,Direct,210.0,140.0,0.0,1.0,0.0,0.0
+2026-11-06,Email & SMS,Email,5.0,3.0,0.0,0.0,0.0,0.0
+2026-11-06,Email & SMS,Klaviyo,73.0,54.0,1.15,3.236,0.0,0.0
+2026-11-06,Organic Search,Bing Search,5.0,3.0,0.0,0.6,0.0,0.0
+2026-11-06,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-06,Organic Search,Google Search,37.0,23.0,0.016,2.0,0.0,0.0
+2026-11-06,Organic Search,Yahoo Search,0.83,2.0,0.1,0.0,0.201,215.33
+2026-11-06,Organic Social,Facebook Social,4.7,5.0,0.003,0.0,0.0,0.0
+2026-11-06,Organic Social,Instagram Social,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-06,Organic Social,Other Social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-06,Other Sources,PR,1.5,1.0,0.0,0.0,0.0,0.0
+2026-11-06,Other Sources,flex_shop,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-06,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-06,Paid Ads,Bing Ads,13.77,6.0,0.472,1.2,1.401,1507.33
+2026-11-06,Paid Ads,Facebook Ads,395.8,256.0,29.489,18.962,1.2,1292.0
+2026-11-06,Paid Ads,Google Ads,345.5,242.0,17.985,7.812,0.0,0.0
+2026-11-07,AI Assistant,chatgpt.com,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-07,Affiliate,Impact,5.54,7.0,2.754,1.38,0.0,0.0
+2026-11-07,Affiliate,bixgrow_affiliate,2.04,3.0,0.133,0.1,0.0,0.0
+2026-11-07,Direct,Direct,208.0,168.0,6.0,6.0,0.0,0.0
+2026-11-07,Email & SMS,Email,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-07,Email & SMS,Klaviyo,172.68,121.0,6.4,5.0,0.0,0.0
+2026-11-07,Organic Search,Bing Search,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-07,Organic Search,Google Search,9.6,8.0,0.095,0.06,0.0,0.0
+2026-11-07,Organic Social,Facebook Social,7.05,6.0,1.413,0.0,0.0,0.0
+2026-11-07,Organic Social,Instagram Social,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-07,Organic Social,Other Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-07,Other Sources,Linktree,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-07,Other Sources,OC260410,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-07,Other Sources,gmail,6.0,4.0,0.0,0.0,0.0,0.0
+2026-11-07,Other Sources,merachfit.de,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-07,Paid Ads,Bing Ads,5.0,2.0,1.0,0.0,0.0,0.0
+2026-11-07,Paid Ads,Facebook Ads,437.95,308.0,22.966,17.04,0.0,0.0
+2026-11-07,Paid Ads,Google Ads,434.14,306.0,18.232,10.42,0.0,0.0
+2026-11-08,AI Assistant,chatgpt.com,6.0,2.0,1.0,1.0,0.0,0.0
+2026-11-08,Affiliate,Impact,4.0,4.0,1.038,1.062,0.0,0.0
+2026-11-08,Affiliate,bixgrow_affiliate,12.8,7.0,3.0,0.476,0.0,0.0
+2026-11-08,Direct,Direct,244.0,166.0,6.0,8.0,0.0,0.0
+2026-11-08,Email & SMS,Email,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Email & SMS,Klaviyo,103.5,72.0,1.105,2.943,0.0,0.0
+2026-11-08,Organic Search,Bing Search,1.0,1.0,0.0,0.01,0.0,0.0
+2026-11-08,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Organic Search,Google Search,22.5,17.0,0.967,0.51,0.0,0.0
+2026-11-08,Organic Search,Yahoo Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Organic Social,Facebook Social,9.0,9.0,1.979,4.75,0.0,0.0
+2026-11-08,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Organic Social,Other Social,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,Linktree,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,PR,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,merach.feishu.cn,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-08,Other Sources,social,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-08,Paid Ads,Bing Ads,10.0,3.0,1.0,0.0,0.0,0.0
+2026-11-08,Paid Ads,Facebook Ads,498.5,363.0,27.347,18.413,4.0,2569.98
+2026-11-08,Paid Ads,Google Ads,393.7,256.0,16.559,7.838,0.0,0.0
+2026-11-09,AI Assistant,chatgpt.com,2.5,3.0,0.908,0.527,0.266,386.67
+2026-11-09,Affiliate,Impact,23.0,9.0,2.563,0.013,0.0,0.0
+2026-11-09,Affiliate,bixgrow_affiliate,4.0,3.0,0.024,0.6,0.0,0.0
+2026-11-09,Direct,Direct,243.0,160.0,8.0,7.0,0.0,0.0
+2026-11-09,Email & SMS,Klaviyo,44.0,37.0,5.24,3.015,1.734,2513.32
+2026-11-09,Organic Search,Bing Search,0.0,0.0,0.048,0.044,0.0,0.0
+2026-11-09,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-09,Organic Search,Google Search,42.0,22.0,0.129,0.515,0.0,0.0
+2026-11-09,Organic Social,Facebook Social,17.0,11.0,0.486,1.705,0.0,0.0
+2026-11-09,Organic Social,Instagram Social,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-09,Organic Social,Other Social,0.0,0.0,0.008,0.007,0.0,0.0
+2026-11-09,Other Sources,KOL,0.0,0.0,0.008,0.007,0.0,0.0
+2026-11-09,Other Sources,OC260410,0.0,0.0,0.0,0.033,0.0,0.0
+2026-11-09,Other Sources,PR,2.0,1.0,0.4,0.007,0.0,0.0
+2026-11-09,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-09,Other Sources,app.freegifts.io,0.0,0.0,0.4,0.4,0.0,0.0
+2026-11-09,Other Sources,cristobalworkingdu-create.github.io,1.0,1.0,0.008,0.007,0.0,0.0
+2026-11-09,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-09,Other Sources,gmail,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-09,Other Sources,linkinreach.feishu.cn,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-09,Other Sources,merach.feishu.cn,6.0,1.0,0.04,0.037,0.0,0.0
+2026-11-09,Other Sources,merachfit.de,0.0,0.0,0.008,0.407,0.0,0.0
+2026-11-09,Other Sources,merachfit.eu,0.0,0.0,1.016,0.015,0.0,0.0
+2026-11-09,Other Sources,shopify_email,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-09,Paid Ads,Bing Ads,8.0,7.0,1.0,0.0,0.0,0.0
+2026-11-09,Paid Ads,Facebook Ads,249.0,165.0,17.47,15.159,5.0,6259.96
+2026-11-09,Paid Ads,Google Ads,112.5,84.0,9.243,7.5,3.0,3229.98
+2026-11-10,Affiliate,Impact,13.03,10.0,2.016,1.293,0.0,0.0
+2026-11-10,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-10,Direct,Direct,170.0,115.0,3.0,3.0,0.0,0.0
+2026-11-10,Email & SMS,Email,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-10,Email & SMS,Klaviyo,18.57,17.0,1.467,0.057,0.0,0.0
+2026-11-10,Organic Search,Bing Search,0.0,0.0,0.56,0.0,0.0,0.0
+2026-11-10,Organic Search,Google Search,43.58,17.0,4.858,1.452,0.0,0.0
+2026-11-10,Organic Social,Facebook Social,6.0,4.0,1.2,0.455,0.0,0.0
+2026-11-10,Organic Social,Instagram Social,6.0,6.0,0.0,0.0,0.0,0.0
+2026-11-10,Organic Social,Other Social,0.0,0.0,0.0,0.018,0.0,0.0
+2026-11-10,Organic Social,Yotube Shopping,0.0,0.0,0.0,0.036,0.0,0.0
+2026-11-10,Other Sources,Linktree,6.8,5.0,0.0,0.0,0.0,0.0
+2026-11-10,Other Sources,app.impact.com,1.0,1.0,1.0,2.0,0.0,0.0
+2026-11-10,Other Sources,cristobalworkingdu-create.github.io,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-10,Other Sources,kagi.com,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-10,Other Sources,linkinreach.feishu.cn,4.0,4.0,0.0,0.0,0.0,0.0
+2026-11-10,Other Sources,merach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-10,Other Sources,social,0.0,0.0,0.0,0.036,0.0,0.0
+2026-11-10,Other Sources,tenociglobal.feishu.cn,6.0,4.0,0.0,0.0,0.0,0.0
+2026-11-10,Paid Ads,Bing Ads,3.9,4.0,0.04,0.0,0.0,0.0
+2026-11-10,Paid Ads,Facebook Ads,170.07,125.0,15.42,9.737,0.0,0.0
+2026-11-10,Paid Ads,Google Ads,81.04,47.0,6.439,4.915,0.0,0.0
+2026-11-11,AI Assistant,chatgpt.com,1.0,1.0,0.4,0.0,0.0,0.0
+2026-11-11,Affiliate,Impact,0.5,1.0,1.118,1.35,0.0,0.0
+2026-11-11,Affiliate,bixgrow_affiliate,6.0,4.0,0.493,0.0,0.0,0.0
+2026-11-11,Direct,Direct,168.0,115.0,9.0,10.0,0.0,0.0
+2026-11-11,Email & SMS,Email,1.5,2.0,0.0,0.0,0.0,0.0
+2026-11-11,Email & SMS,Klaviyo,32.0,32.0,2.034,1.12,0.0,0.0
+2026-11-11,Organic Search,DuckDuckGo,4.0,2.0,0.5,0.0,0.0,0.0
+2026-11-11,Organic Search,Google Search,30.0,16.0,0.441,0.0,0.0,0.0
+2026-11-11,Organic Social,Facebook Social,7.5,9.0,0.4,0.0,0.0,0.0
+2026-11-11,Organic Social,Instagram Social,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-11,Organic Social,Other Social,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-11,Other Sources,Linktree,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-11,Other Sources,gmail,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-11,Other Sources,merach.feishu.cn,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-11,Other Sources,platadmin.wickfire.com,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-11,Other Sources,shopify_email,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-11,Paid Ads,Bing Ads,2.5,3.0,0.429,0.0,0.0,0.0
+2026-11-11,Paid Ads,Facebook Ads,142.5,107.0,13.168,8.53,0.0,0.0
+2026-11-11,Paid Ads,Google Ads,48.5,33.0,7.016,0.0,0.0,0.0
+2026-11-12,Affiliate,Impact,4.27,5.0,0.057,2.533,0.0,0.0
+2026-11-12,Affiliate,bixgrow_affiliate,3.6,4.0,0.0,0.063,0.0,0.0
+2026-11-12,Direct,Direct,137.0,103.0,7.0,4.0,0.0,0.0
+2026-11-12,Email & SMS,Email,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-12,Email & SMS,Klaviyo,20.0,16.0,0.208,0.167,0.0,0.0
+2026-11-12,Organic Search,Bing Search,3.0,3.0,1.0,0.0,0.0,0.0
+2026-11-12,Organic Search,Google Search,27.5,17.0,1.752,1.883,0.0,0.0
+2026-11-12,Organic Social,Facebook Social,8.5,8.0,1.0,1.0,0.0,0.0
+2026-11-12,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-12,Organic Social,Other Social,3.5,4.0,0.0,0.0,0.0,0.0
+2026-11-12,Other Sources,Linktree,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-12,Other Sources,ntp.msn.com,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-12,Other Sources,www.merachfit.ca,0.0,0.0,0.0,0.004,0.0,0.0
+2026-11-12,Paid Ads,Bing Ads,4.0,4.0,0.0,0.0,0.0,0.0
+2026-11-12,Paid Ads,Facebook Ads,160.0,110.0,10.551,5.16,1.15,1667.49
+2026-11-12,Paid Ads,Google Ads,51.63,39.0,5.431,9.19,0.85,1232.5
+2026-11-13,AI Assistant,chatgpt.com,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-13,Affiliate,Impact,7.0,4.0,1.0,1.0,0.0,0.0
+2026-11-13,Affiliate,bixgrow_affiliate,7.4,6.0,0.025,0.0,0.0,0.0
+2026-11-13,Direct,Direct,136.0,84.0,2.0,1.0,0.0,0.0
+2026-11-13,Email & SMS,Klaviyo,9.57,8.0,1.514,1.05,0.15,161.5
+2026-11-13,Organic Search,Bing Search,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-13,Organic Search,DuckDuckGo,3.0,2.0,0.467,0.467,0.0,0.0
+2026-11-13,Organic Search,Google Search,40.8,17.0,1.0,0.1,0.0,0.0
+2026-11-13,Organic Social,Facebook Social,10.8,8.0,1.429,0.533,0.0,0.0
+2026-11-13,Organic Social,Instagram Social,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-13,Other Sources,KOL,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-13,Other Sources,Linktree,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-13,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-13,Other Sources,flex_shop,0.4,1.0,0.0,0.0,0.0,0.0
+2026-11-13,Other Sources,linkinreach.feishu.cn,2.43,1.0,0.0,0.0,0.0,0.0
+2026-11-13,Paid Ads,Bing Ads,8.0,3.0,1.0,0.0,0.0,0.0
+2026-11-13,Paid Ads,Facebook Ads,110.6,83.0,17.828,13.8,0.0,0.0
+2026-11-13,Paid Ads,Google Ads,51.0,36.0,5.737,4.05,2.85,3068.48
+2026-11-13,Review & Loyalty,Loox,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,AI Assistant,chatgpt.com,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Affiliate,Impact,28.7,10.0,1.658,0.585,0.0,0.0
+2026-11-14,Affiliate,bixgrow_affiliate,17.4,18.0,1.515,0.515,0.0,0.0
+2026-11-14,Direct,Direct,85.0,61.0,7.0,4.0,2.0,149.98
+2026-11-14,Email & SMS,Klaviyo,7.9,6.0,1.392,3.067,1.92,172.78
+2026-11-14,Organic Search,Bing Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Organic Search,Google Search,54.92,33.0,3.424,1.923,11.52,1036.68
+2026-11-14,Organic Search,Yahoo Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Organic Social,Facebook Social,7.8,7.0,0.0,0.0,0.0,0.0
+2026-11-14,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Organic Social,Other Social,0.9,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Organic Social,Yotube Shopping,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Other Sources,kagi.com,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-14,Paid Ads,Bing Ads,8.0,5.0,2.0,0.0,0.0,0.0
+2026-11-14,Paid Ads,Facebook Ads,106.4,69.0,14.802,13.02,1.0,2899.99
+2026-11-14,Paid Ads,Google Ads,61.98,37.0,6.21,1.89,10.56,950.29
+2026-11-15,AI Assistant,chatgpt.com,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-15,Affiliate,Impact,2.5,3.0,1.22,1.65,1.25,991.66
+2026-11-15,Affiliate,bixgrow_affiliate,13.4,12.0,0.6,0.5,0.0,0.0
+2026-11-15,Direct,Direct,201.0,139.0,5.0,1.0,0.0,0.0
+2026-11-15,Email & SMS,Klaviyo,16.0,10.0,0.563,0.35,0.35,277.66
+2026-11-15,Organic Search,DuckDuckGo,4.0,2.0,0.109,0.0,0.0,0.0
+2026-11-15,Organic Search,Google Search,16.6,13.0,2.18,0.0,0.0,0.0
+2026-11-15,Organic Social,Facebook Social,4.0,2.0,0.027,0.0,0.0,0.0
+2026-11-15,Organic Social,Instagram Social,7.0,2.0,0.0,0.0,0.0,0.0
+2026-11-15,Organic Social,Other Social,6.0,2.0,0.0,0.0,0.0,0.0
+2026-11-15,Organic Social,Yotube Shopping,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,KOL,5.0,5.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,Linktree,3.1,3.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,eir1tseugu5.feishu.cn,6.0,3.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,flex_shop,3.0,2.0,0.4,0.1,0.0,0.0
+2026-11-15,Other Sources,gmail,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,linkinreach.feishu.cn,11.0,7.0,0.0,0.0,0.0,0.0
+2026-11-15,Other Sources,ntp.msn.com,11.0,4.0,0.0,1.0,0.0,0.0
+2026-11-15,Paid Ads,Bing Ads,5.5,4.0,0.0,0.0,0.0,0.0
+2026-11-15,Paid Ads,Facebook Ads,107.9,74.0,9.126,4.1,0.0,0.0
+2026-11-15,Paid Ads,Google Ads,72.0,42.0,7.776,8.3,1.4,1110.66
+2026-11-16,AI Assistant,Gemini,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-16,AI Assistant,chatgpt.com,1.0,1.0,0.038,0.032,0.0,0.0
+2026-11-16,Affiliate,Impact,18.8,8.0,8.082,3.605,0.0,0.0
+2026-11-16,Affiliate,bixgrow_affiliate,8.0,6.0,1.955,1.508,0.0,0.0
+2026-11-16,Direct,Direct,216.0,131.0,14.0,11.0,0.0,0.0
+2026-11-16,Email & SMS,Email,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-16,Email & SMS,Klaviyo,158.0,125.0,5.171,3.186,0.0,0.0
+2026-11-16,Organic Search,Bing Search,0.0,0.0,0.409,0.0,0.0,0.0
+2026-11-16,Organic Search,DuckDuckGo,1.0,1.0,1.0,0.0,0.0,0.0
+2026-11-16,Organic Search,Google Search,25.2,22.0,6.029,1.0,1.0,79.99
+2026-11-16,Organic Search,Yandex,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-16,Organic Social,Facebook Social,1.5,2.0,2.375,2.484,0.0,0.0
+2026-11-16,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-16,Other Sources,KOL,3.0,2.0,0.44,0.0,0.0,0.0
+2026-11-16,Other Sources,Linktree,3.5,3.0,0.5,1.0,0.0,0.0
+2026-11-16,Other Sources,OC260410,0.0,0.0,0.0,0.4,0.0,0.0
+2026-11-16,Other Sources,PR,6.0,4.0,0.014,0.0,0.0,0.0
+2026-11-16,Other Sources,cristobalworkingdu-create.github.io,0.0,0.0,0.003,0.0,0.0,0.0
+2026-11-16,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-16,Other Sources,g0u4ecbq2egszpyo-50716115119.shopifypreview.com,0.0,0.0,0.006,0.0,0.0,0.0
+2026-11-16,Other Sources,gmail,9.0,9.0,1.0,1.0,0.0,0.0
+2026-11-16,Other Sources,merach.feishu.cn,0.0,0.0,0.444,0.0,0.0,0.0
+2026-11-16,Other Sources,merachfit.de,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-16,Other Sources,merachfit.eu,0.0,0.0,0.003,0.0,0.0,0.0
+2026-11-16,Other Sources,track123,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-16,Other Sources,www.klaviyo.com,0.0,0.0,0.0,0.067,0.0,0.0
+2026-11-16,Other Sources,www.merachfit.ca,0.0,0.0,0.0,0.003,0.0,0.0
+2026-11-16,Paid Ads,Bing Ads,2.0,1.0,1.0,0.0,0.0,0.0
+2026-11-16,Paid Ads,Facebook Ads,103.0,73.0,28.033,3.705,0.0,0.0
+2026-11-16,Paid Ads,Google Ads,68.0,34.0,6.477,1.011,0.0,0.0
+2026-11-17,AI Assistant,chatgpt.com,0.0,0.0,0.6,0.6,0.0,0.0
+2026-11-17,Affiliate,Impact,8.0,6.0,2.708,1.2,0.0,0.0
+2026-11-17,Affiliate,bixgrow_affiliate,10.9,11.0,1.871,1.267,0.0,0.0
+2026-11-17,Direct,Direct,180.0,131.0,13.0,4.0,0.0,0.0
+2026-11-17,Email & SMS,Email,0.0,0.0,0.036,0.013,0.0,0.0
+2026-11-17,Email & SMS,Klaviyo,81.0,68.0,4.562,4.757,0.0,0.0
+2026-11-17,Organic Search,Bing Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-17,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-17,Organic Search,Google Search,28.1,20.0,5.18,0.0,0.0,0.0
+2026-11-17,Organic Social,Facebook Social,0.0,0.0,0.342,0.15,0.0,0.0
+2026-11-17,Organic Social,Instagram Social,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-17,Organic Social,Other Social,4.0,3.0,0.0,0.0,0.0,0.0
+2026-11-17,Organic Social,YouTube Social,0.0,0.0,0.008,0.0,0.0,0.0
+2026-11-17,Other Sources,AMZN_US_ShopDirect,0.0,0.0,0.05,0.0,0.0,0.0
+2026-11-17,Other Sources,GG241202,0.8,1.0,0.0,0.0,0.0,0.0
+2026-11-17,Other Sources,KOL,0.8,1.0,0.4,1.6,0.0,0.0
+2026-11-17,Other Sources,gmail,10.0,10.0,0.4,0.4,0.0,0.0
+2026-11-17,Other Sources,www.garagegymreviews.com,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-17,Paid Ads,Bing Ads,3.0,2.0,0.021,0.0,0.0,0.0
+2026-11-17,Paid Ads,Facebook Ads,107.5,79.0,25.513,6.069,0.0,0.0
+2026-11-17,Paid Ads,Google Ads,77.9,45.0,15.909,5.944,0.0,0.0
+2026-11-17,Paid Ads,Other Ads,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-18,AI Assistant,Gemini,0.0,0.0,0.0,0.015,0.0,0.0
+2026-11-18,AI Assistant,chatgpt.com,1.0,1.0,1.03,0.007,0.0,0.0
+2026-11-18,Affiliate,Impact,31.5,16.0,8.407,4.042,0.0,0.0
+2026-11-18,Affiliate,bixgrow_affiliate,11.0,9.0,5.518,1.5,0.0,0.0
+2026-11-18,Direct,Direct,195.0,120.0,41.0,26.0,0.0,0.0
+2026-11-18,Email & SMS,Email,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-18,Email & SMS,Klaviyo,19.5,14.0,8.413,1.6,0.0,0.0
+2026-11-18,Organic Search,DuckDuckGo,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-18,Organic Search,Google Search,16.6,12.0,3.921,0.837,0.0,0.0
+2026-11-18,Organic Social,Facebook Social,9.0,5.0,1.4,1.0,0.0,0.0
+2026-11-18,Organic Social,Other Social,2.4,3.0,0.0,0.0,0.0,0.0
+2026-11-18,Other Sources,AMZN_US_ShopDirect,0.0,0.0,0.486,0.0,0.0,0.0
+2026-11-18,Other Sources,Linktree,0.0,0.0,0.2,0.0,0.0,0.0
+2026-11-18,Other Sources,PR,0.0,0.0,0.0,0.022,0.0,0.0
+2026-11-18,Other Sources,Shop APP,0.0,0.0,0.417,0.0,0.0,0.0
+2026-11-18,Other Sources,checkmate,0.0,0.0,0.029,0.0,0.0,0.0
+2026-11-18,Other Sources,flex_shop,0.0,0.0,0.157,0.0,0.0,0.0
+2026-11-18,Other Sources,g0u4ecbq2egszpyo-50716115119.shopifypreview.com,0.0,0.0,0.0,0.007,0.0,0.0
+2026-11-18,Other Sources,gmail,1.0,1.0,0.4,0.0,0.0,0.0
+2026-11-18,Other Sources,merach.feishu.cn,3.0,3.0,0.0,0.474,0.0,0.0
+2026-11-18,Other Sources,merachfit.de,0.0,0.0,0.0,0.015,0.0,0.0
+2026-11-18,Other Sources,merachfit.eu,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-18,Paid Ads,Bing Ads,8.0,4.0,0.406,0.0,0.0,0.0
+2026-11-18,Paid Ads,Facebook Ads,100.8,63.0,22.486,2.6,0.0,0.0
+2026-11-18,Paid Ads,Google Ads,36.4,26.0,11.703,0.88,0.0,0.0
+2026-11-18,Paid Ads,Other Ads,0.8,1.0,0.029,0.0,0.0,0.0
+2026-11-19,AI Assistant,Gemini,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-19,AI Assistant,chatgpt.com,0.0,0.0,0.409,0.0,0.0,0.0
+2026-11-19,Affiliate,Impact,17.0,12.0,6.437,5.6,0.0,0.0
+2026-11-19,Affiliate,bixgrow_affiliate,3.4,4.0,3.804,0.1,0.0,0.0
+2026-11-19,Direct,Direct,183.0,122.0,15.0,10.0,1.0,59.99
+2026-11-19,Email & SMS,Klaviyo,11.0,11.0,7.004,3.0,0.0,0.0
+2026-11-19,Organic Search,Bing Search,0.0,0.0,0.417,0.0,0.0,0.0
+2026-11-19,Organic Search,DuckDuckGo,0.0,0.0,0.089,0.0,0.0,0.0
+2026-11-19,Organic Search,Google Search,22.43,17.0,9.098,1.933,0.047,3.76
+2026-11-19,Organic Search,Yahoo Search,0.0,0.0,0.025,0.0,0.0,0.0
+2026-11-19,Organic Social,Facebook Social,9.5,8.0,2.293,0.8,0.0,0.0
+2026-11-19,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.024,1.88
+2026-11-19,Organic Social,Other Social,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-19,Organic Social,Reddit Social,0.0,0.0,0.04,0.0,0.0,0.0
+2026-11-19,Other Sources,KOL,12.0,5.0,0.05,0.1,0.0,0.0
+2026-11-19,Other Sources,PR,3.0,1.0,0.014,0.0,0.0,0.0
+2026-11-19,Other Sources,Shop APP,5.0,3.0,0.0,0.0,0.0,0.0
+2026-11-19,Other Sources,ces,0.0,0.0,0.0,1.5,0.0,0.0
+2026-11-19,Other Sources,cristobalworkingdu-create.github.io,0.0,0.0,0.003,0.0,0.0,0.0
+2026-11-19,Other Sources,eir1tseugu5.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-19,Other Sources,flex_shop,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-19,Other Sources,g0u4ecbq2egszpyo-50716115119.shopifypreview.com,0.0,0.0,0.006,0.0,0.0,0.0
+2026-11-19,Other Sources,merach.feishu.cn,0.0,0.0,0.844,0.0,0.0,0.0
+2026-11-19,Other Sources,merachfit.de,0.0,0.0,0.012,0.0,0.0,0.0
+2026-11-19,Other Sources,merachfit.eu,0.0,0.0,0.043,0.0,0.0,0.0
+2026-11-19,Other Sources,ntp.msn.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-19,Other Sources,ntp.msn.com,0.0,0.0,0.0,1.0,0.0,0.0
+2026-11-19,Other Sources,preciso,1.97,1.0,0.0,0.0,0.0,0.0
+2026-11-19,Other Sources,rankite.com,0.0,0.0,0.0,1.0,0.0,0.0
+2026-11-19,Other Sources,www.kayipro.com,0.0,0.0,0.0,0.4,0.0,0.0
+2026-11-19,Paid Ads,Bing Ads,4.0,3.0,1.041,0.0,0.0,0.0
+2026-11-19,Paid Ads,Facebook Ads,148.95,109.0,22.76,3.0,0.906,72.46
+2026-11-19,Paid Ads,Google Ads,389.72,286.0,27.599,8.067,0.024,1.88
+2026-11-19,Paid Ads,Other Ads,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-19,Paid Ads,Preciso,0.03,1.0,0.0,0.0,0.0,0.0
+2026-11-19,Review & Loyalty,Loox,0.0,0.0,0.0,0.5,0.0,0.0
+2026-11-20,AI Assistant,chatgpt.com,1.0,1.0,0.067,0.114,0.0,0.0
+2026-11-20,Affiliate,Impact,6.0,5.0,2.922,5.02,0.0,0.0
+2026-11-20,Affiliate,bixgrow_affiliate,3.0,3.0,2.912,0.463,0.0,0.0
+2026-11-20,Direct,Direct,101.0,81.0,7.0,2.0,0.0,0.0
+2026-11-20,Email & SMS,Klaviyo,1.96,3.0,5.885,0.819,0.027,7.92
+2026-11-20,Organic Search,Bing Search,5.0,1.0,0.0,0.0,0.0,0.0
+2026-11-20,Organic Search,DuckDuckGo,2.0,2.0,1.4,0.0,0.0,0.0
+2026-11-20,Organic Search,Google Search,39.5,28.0,3.081,2.0,0.4,118.8
+2026-11-20,Organic Social,Facebook Social,11.5,12.0,0.107,0.0,0.0,0.0
+2026-11-20,Organic Social,Other Social,1.5,2.0,0.0,0.0,0.0,0.0
+2026-11-20,Organic Social,Reddit Social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-20,Organic Social,Yotube Shopping,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-20,Other Sources,KOL,12.0,8.0,0.92,0.0,0.0,0.0
+2026-11-20,Other Sources,PR,13.0,7.0,0.0,0.0,0.0,0.0
+2026-11-20,Other Sources,Shop APP,0.8,1.0,0.0,0.0,0.0,0.0
+2026-11-20,Other Sources,flex_shop,1.0,1.0,0.057,0.0,0.0,0.0
+2026-11-20,Other Sources,gmail,0.0,0.0,0.058,0.0,0.0,0.0
+2026-11-20,Other Sources,linkinreach.feishu.cn,0.44,1.0,0.0,0.0,0.0,0.0
+2026-11-20,Other Sources,merach.feishu.cn,1.0,1.0,0.013,0.0,0.0,0.0
+2026-11-20,Other Sources,social,0.5,1.0,0.013,0.0,0.0,0.0
+2026-11-20,Other Sources,verifypass.com,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-20,Other Sources,www.merachfit.ca,0.0,0.0,0.0,0.003,0.0,0.0
+2026-11-20,Paid Ads,Bing Ads,4.0,4.0,1.422,0.0,0.0,0.0
+2026-11-20,Paid Ads,Facebook Ads,252.1,201.0,25.353,12.095,0.533,158.4
+2026-11-20,Paid Ads,Google Ads,193.2,127.0,16.386,4.486,0.04,11.88
+2026-11-20,Review & Loyalty,Loox,0.0,0.0,0.007,0.0,0.0,0.0
+2026-11-21,AI Assistant,chatgpt.com,3.8,3.0,1.056,0.0,0.0,0.0
+2026-11-21,Affiliate,Impact,8.0,7.0,1.666,0.934,0.0,0.0
+2026-11-21,Affiliate,bixgrow_affiliate,11.0,6.0,2.0,1.903,0.0,0.0
+2026-11-21,Direct,Direct,95.0,51.0,8.0,11.0,0.0,0.0
+2026-11-21,Email & SMS,Email,2.4,1.0,0.016,0.0,0.0,0.0
+2026-11-21,Email & SMS,Klaviyo,22.27,15.0,3.561,4.54,1.033,2902.99
+2026-11-21,Organic Search,DuckDuckGo,0.0,0.0,0.051,0.02,0.0,0.0
+2026-11-21,Organic Search,Google Search,53.07,22.0,6.269,4.086,3.95,2246.13
+2026-11-21,Organic Social,Facebook Social,10.0,10.0,1.317,0.415,0.0,0.0
+2026-11-21,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-21,Organic Social,Other Social,1.0,1.0,1.0,1.0,0.0,0.0
+2026-11-21,Organic Social,Yotube Shopping,5.0,2.0,0.0,0.0,0.0,0.0
+2026-11-21,Other Sources,IP250104,0.0,0.0,0.4,0.0,0.0,0.0
+2026-11-21,Other Sources,KOL,5.52,3.0,0.0,0.0,0.0,0.0
+2026-11-21,Other Sources,OC260410,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-21,Other Sources,PR,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-21,Other Sources,flex_shop,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-21,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-21,Other Sources,www.merachfit.ca,0.0,0.0,0.0,0.003,0.0,0.0
+2026-11-21,Paid Ads,Bing Ads,2.0,2.0,0.4,0.0,0.0,0.0
+2026-11-21,Paid Ads,Facebook Ads,250.0,175.0,17.474,16.85,0.55,340.37
+2026-11-21,Paid Ads,Google Ads,103.95,68.0,17.79,5.249,0.467,42.0
+2026-11-21,Paid Ads,Other Ads,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-22,AI Assistant,chatgpt.com,1.4,2.0,0.418,0.0,0.0,0.0
+2026-11-22,Affiliate,Impact,7.0,7.0,3.529,2.605,0.04,116.0
+2026-11-22,Affiliate,bixgrow_affiliate,149.4,128.0,3.907,2.44,0.04,116.0
+2026-11-22,Direct,Direct,152.0,99.0,4.0,8.0,0.0,0.0
+2026-11-22,Email & SMS,Email,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-22,Email & SMS,Klaviyo,5.0,5.0,2.644,2.087,0.067,5.4
+2026-11-22,Organic Search,Bing Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-22,Organic Search,DuckDuckGo,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-22,Organic Search,Google Search,38.9,30.0,7.351,1.1,0.967,78.3
+2026-11-22,Organic Social,Facebook Social,18.5,19.0,0.916,0.013,0.0,0.0
+2026-11-22,Organic Social,Instagram Social,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-22,Organic Social,Other Social,9.7,10.0,0.0,0.0,0.0,0.0
+2026-11-22,Organic Social,Twitter Social,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-22,Organic Social,Yotube Shopping,5.0,4.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,CP250907-05,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,Influncer-YouTube,0.4,1.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,KOL,7.5,6.0,0.04,0.0,0.0,0.0
+2026-11-22,Other Sources,Linktree,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,OC260410,0.0,0.0,0.9,0.0,0.0,0.0
+2026-11-22,Other Sources,PR,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,flex_shop,0.0,0.0,0.067,0.0,0.0,0.0
+2026-11-22,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-22,Other Sources,merach.feishu.cn,0.0,0.0,0.013,2.812,0.0,0.0
+2026-11-22,Other Sources,merachfit.eu,0.0,0.0,2.0,0.375,0.0,0.0
+2026-11-22,Other Sources,social,0.0,0.0,0.013,0.0,0.0,0.0
+2026-11-22,Paid Ads,Bing Ads,6.0,3.0,1.0,0.0,0.0,0.0
+2026-11-22,Paid Ads,Facebook Ads,327.1,226.0,25.249,20.6,0.033,2.7
+2026-11-22,Paid Ads,Google Ads,124.1,77.0,14.947,5.966,4.853,6273.57
+2026-11-22,Review & Loyalty,Loox,1.0,1.0,0.007,0.0,0.0,0.0
+2026-11-23,AI Assistant,chatgpt.com,3.0,3.0,0.056,0.0,0.0,0.0
+2026-11-23,Affiliate,Impact,22.82,9.0,4.558,0.0,0.0,0.0
+2026-11-23,Affiliate,bixgrow_affiliate,45.97,35.0,4.867,0.0,0.0,0.0
+2026-11-23,Direct,Direct,171.0,122.0,7.0,4.0,0.0,0.0
+2026-11-23,Email & SMS,Email,0.0,0.0,0.016,0.0,0.0,0.0
+2026-11-23,Email & SMS,Klaviyo,14.0,11.0,9.678,0.495,0.0,0.0
+2026-11-23,Organic Search,DuckDuckGo,0.13,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Organic Search,Google Search,32.6,21.0,4.813,1.476,0.0,0.0
+2026-11-23,Organic Social,Facebook Social,5.0,5.0,0.429,0.0,0.0,0.0
+2026-11-23,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Organic Social,Other Social,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Organic Social,Yotube Shopping,4.0,2.0,0.0,0.0,0.0,0.0
+2026-11-23,Other Sources,KOL,9.0,3.0,0.0,0.0,0.0,0.0
+2026-11-23,Other Sources,flex_shop,4.0,1.0,0.022,0.0,0.0,0.0
+2026-11-23,Other Sources,merach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Other Sources,merachfit.eu,4.0,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Paid Ads,Bing Ads,1.87,2.0,1.02,0.0,0.0,0.0
+2026-11-23,Paid Ads,Facebook Ads,261.6,200.0,23.44,6.0,0.0,0.0
+2026-11-23,Paid Ads,Google Ads,93.6,63.0,13.107,1.029,1.0,297.0
+2026-11-23,Review & Loyalty,Loox,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-23,Review & Loyalty,Trustpilot,0.4,1.0,0.0,0.0,0.0,0.0
+2026-11-24,AI Assistant,chatgpt.com,0.0,0.0,0.0,0.064,0.0,0.0
+2026-11-24,Affiliate,Impact,8.0,7.0,2.039,2.8,0.0,0.0
+2026-11-24,Affiliate,bixgrow_affiliate,8.0,8.0,3.291,1.044,0.111,13.03
+2026-11-24,Direct,Direct,151.0,117.0,17.0,34.0,0.0,0.0
+2026-11-24,Email & SMS,Klaviyo,8.5,6.0,6.561,4.096,2.334,273.7
+2026-11-24,Organic Search,Bing Search,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-24,Organic Search,DuckDuckGo,1.5,2.0,0.0,0.0,0.0,0.0
+2026-11-24,Organic Search,Google Search,49.0,31.0,4.016,2.132,0.111,13.03
+2026-11-24,Organic Search,Yahoo Search,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-24,Organic Social,Facebook Social,2.5,3.0,1.744,0.0,0.0,0.0
+2026-11-24,Organic Social,LinkedIn Social,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-24,Organic Social,Other Social,3.2,4.0,0.0,0.0,0.0,0.0
+2026-11-24,Organic Social,Yotube Shopping,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-24,Other Sources,GG241202,0.0,0.0,0.0,0.888,2.222,260.67
+2026-11-24,Other Sources,KOL,6.0,6.0,0.04,0.044,0.111,13.03
+2026-11-24,Other Sources,Linktree,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-24,Other Sources,flex_shop,1.5,1.0,0.2,0.0,0.0,0.0
+2026-11-24,Other Sources,linkinreach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-24,Other Sources,merach.feishu.cn,1.0,2.0,0.013,0.0,0.0,0.0
+2026-11-24,Other Sources,social,11.3,5.0,0.013,0.0,0.0,0.0
+2026-11-24,Paid Ads,Applovin,6.0,5.0,0.0,0.0,0.0,0.0
+2026-11-24,Paid Ads,Bing Ads,12.0,9.0,1.429,0.429,0.0,0.0
+2026-11-24,Paid Ads,Facebook Ads,251.3,192.0,15.376,14.848,1.0,280.5
+2026-11-24,Paid Ads,Google Ads,83.0,54.0,7.274,2.656,0.111,13.03
+2026-11-24,Paid Ads,Other Ads,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-24,Paid Ads,Preciso,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-24,Review & Loyalty,Loox,0.2,2.0,0.007,0.0,0.0,0.0
+2026-11-25,AI Assistant,chatgpt.com,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-25,Affiliate,Impact,12.5,10.0,1.819,3.136,2.6,1395.0
+2026-11-25,Affiliate,bixgrow_affiliate,11.0,7.0,0.521,0.941,0.0,0.0
+2026-11-25,Direct,Direct,209.0,129.0,11.0,10.0,0.0,0.0
+2026-11-25,Email & SMS,Klaviyo,19.6,16.0,7.298,1.851,0.422,139.33
+2026-11-25,Organic Search,Bing Search,0.0,0.0,0.414,0.0,0.0,0.0
+2026-11-25,Organic Search,DuckDuckGo,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-25,Organic Search,Google Search,32.0,27.0,3.665,2.008,0.446,1164.46
+2026-11-25,Organic Social,Facebook Social,15.48,13.0,2.427,0.468,0.04,8.8
+2026-11-25,Organic Social,Other Social,11.6,9.0,0.0,0.0,0.0,0.0
+2026-11-25,Organic Social,Yotube Shopping,22.0,17.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,KOL,7.0,7.0,0.8,0.0,0.0,0.0
+2026-11-25,Other Sources,Linktree,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,cristobalworkingdu-create.github.io,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,gmail,0.0,0.0,0.036,0.0,0.0,0.0
+2026-11-25,Other Sources,linkinreach.feishu.cn,3.0,1.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,merach.feishu.cn,6.0,4.0,0.0,0.0,0.0,0.0
+2026-11-25,Other Sources,track123,0.0,0.0,0.067,0.0,0.0,0.0
+2026-11-25,Other Sources,www.merachfit.ca,0.0,0.0,0.0,0.003,0.0,0.0
+2026-11-25,Paid Ads,Applovin,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-25,Paid Ads,Bing Ads,7.0,6.0,1.543,0.0,0.0,0.0
+2026-11-25,Paid Ads,Facebook Ads,285.42,245.0,22.405,9.888,1.431,232.05
+2026-11-25,Paid Ads,Google Ads,111.4,67.0,12.005,3.704,1.061,2304.34
+2026-11-25,Paid Ads,Other Ads,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-26,AI Assistant,chatgpt.com,0.0,0.0,2.5,0.0,0.0,0.0
+2026-11-26,Affiliate,Impact,28.0,19.0,4.667,3.8,0.0,0.0
+2026-11-26,Affiliate,bixgrow_affiliate,11.6,13.0,2.4,0.0,0.0,0.0
+2026-11-26,Direct,Direct,187.0,131.0,9.0,8.0,0.0,0.0
+2026-11-26,Email & SMS,Klaviyo,23.2,14.0,6.15,0.8,0.4,118.8
+2026-11-26,Organic Search,Google Search,76.9,39.0,5.418,0.0,0.0,0.0
+2026-11-26,Organic Social,Facebook Social,8.0,8.0,0.836,0.0,0.0,0.0
+2026-11-26,Organic Social,Other Social,33.4,15.0,0.0,0.0,0.0,0.0
+2026-11-26,Organic Social,Yotube Shopping,7.0,6.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,KOL,5.0,5.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,Linktree,3.0,2.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,gmail,0.4,1.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,linkinreach.feishu.cn,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-26,Other Sources,ntp.msn.com,0.0,0.0,1.0,2.0,0.0,0.0
+2026-11-26,Other Sources,social,1.4,2.0,0.5,2.0,0.0,0.0
+2026-11-26,Other Sources,track123,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-26,Paid Ads,Applovin,6.0,4.0,0.0,0.0,0.0,0.0
+2026-11-26,Paid Ads,Bing Ads,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-26,Paid Ads,Facebook Ads,508.0,387.0,38.792,28.771,0.0,0.0
+2026-11-26,Paid Ads,Google Ads,95.1,70.0,23.47,3.762,1.6,268.2
+2026-11-26,Paid Ads,Other Ads,1.0,1.0,0.4,0.0,0.0,0.0
+2026-11-26,Paid Ads,Preciso,6.0,3.0,0.867,0.867,0.0,0.0
+2026-11-27,AI Assistant,chatgpt.com,6.04,3.0,1.0,0.0,0.0,0.0
+2026-11-27,Affiliate,Impact,22.01,21.0,5.209,1.867,4.98,540.9
+2026-11-27,Affiliate,bixgrow_affiliate,27.88,24.0,5.505,1.0,0.0,0.0
+2026-11-27,Direct,Direct,222.0,113.0,8.0,5.0,0.0,0.0
+2026-11-27,Email & SMS,Klaviyo,27.97,19.0,18.432,3.385,0.98,200.9
+2026-11-27,Organic Search,Bing Search,0.6,1.0,0.0,0.0,0.0,0.0
+2026-11-27,Organic Search,DuckDuckGo,1.0,1.0,1.0,0.0,0.0,0.0
+2026-11-27,Organic Search,Google Search,60.16,38.0,11.187,0.471,0.0,0.0
+2026-11-27,Organic Social,Facebook Social,28.47,21.0,1.934,0.83,0.0,0.0
+2026-11-27,Organic Social,Other Social,7.1,5.0,0.0,0.0,0.0,0.0
+2026-11-27,Organic Social,Yotube Shopping,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-27,Organic Social,YouTube Social,0.0,0.0,0.031,0.0,0.0,0.0
+2026-11-27,Other Sources,AMZN_US_ShopDirect,0.0,0.0,0.486,0.0,0.0,0.0
+2026-11-27,Other Sources,KOL,3.0,3.0,0.04,0.0,0.0,0.0
+2026-11-27,Other Sources,Linktree,6.0,2.0,0.5,0.0,0.0,0.0
+2026-11-27,Other Sources,Shop APP,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-27,Other Sources,flex_shop,0.0,0.0,0.6,0.0,0.0,0.0
+2026-11-27,Other Sources,gmail,0.0,0.0,0.444,0.0,0.0,0.0
+2026-11-27,Other Sources,linkinreach.feishu.cn,3.0,3.0,0.0,0.0,0.0,0.0
+2026-11-27,Other Sources,merach.feishu.cn,5.0,5.0,0.013,0.0,0.0,0.0
+2026-11-27,Other Sources,ntp.msn.com,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-27,Other Sources,social,0.9,1.0,2.013,0.0,0.0,0.0
+2026-11-27,Other Sources,track123,0.0,0.0,0.067,0.2,0.0,0.0
+2026-11-27,Paid Ads,Applovin,1.0,1.0,0.6,0.0,0.0,0.0
+2026-11-27,Paid Ads,Bing Ads,6.0,3.0,2.873,0.0,0.0,0.0
+2026-11-27,Paid Ads,Facebook Ads,441.6,347.0,33.584,22.637,1.04,343.19
+2026-11-27,Paid Ads,Google Ads,139.56,90.0,24.673,0.612,7.0,3324.99
+2026-11-27,Paid Ads,Other Ads,3.0,2.0,0.4,0.0,0.0,0.0
+2026-11-27,Paid Ads,Preciso,16.71,13.0,1.404,0.0,0.0,0.0
+2026-11-27,Review & Loyalty,Loox,0.0,0.0,0.007,0.0,0.0,0.0
+2026-11-28,AI Assistant,chatgpt.com,2.0,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Affiliate,Impact,14.4,10.0,3.664,1.0,0.0,0.0
+2026-11-28,Affiliate,bixgrow_affiliate,15.63,17.0,2.483,1.0,1.0,90.0
+2026-11-28,Direct,Direct,181.0,133.0,9.0,18.0,0.0,0.0
+2026-11-28,Email & SMS,Klaviyo,18.03,15.0,6.406,0.0,0.0,0.0
+2026-11-28,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Organic Search,Google Search,38.23,28.0,6.629,1.0,0.7,111.0
+2026-11-28,Organic Social,Facebook Social,20.05,15.0,3.0,0.0,0.0,0.0
+2026-11-28,Organic Social,Instagram Social,2.0,2.0,1.0,0.0,0.0,0.0
+2026-11-28,Organic Social,Other Social,5.0,5.0,0.4,0.4,0.0,0.0
+2026-11-28,Organic Social,Yotube Shopping,5.0,4.0,0.0,0.0,0.0,0.0
+2026-11-28,Other Sources,KOL,3.9,5.0,0.0,0.0,0.0,0.0
+2026-11-28,Other Sources,OC260410,0.0,0.0,1.0,0.0,0.0,0.0
+2026-11-28,Other Sources,Shop APP,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-28,Other Sources,checkmate,2.0,2.0,0.4,0.0,0.0,0.0
+2026-11-28,Other Sources,klarna,1.0,1.0,0.05,0.0,0.0,0.0
+2026-11-28,Other Sources,preciso,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Other Sources,social,0.5,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Other Sources,www.merachfit.ca,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Paid Ads,Applovin,2.0,2.0,0.0,0.0,0.0,0.0
+2026-11-28,Paid Ads,Bing Ads,3.03,3.0,0.0,0.0,0.0,0.0
+2026-11-28,Paid Ads,Facebook Ads,303.35,232.0,33.584,8.0,0.5,45.0
+2026-11-28,Paid Ads,Google Ads,154.06,101.0,19.344,4.6,2.4,2087.0
+2026-11-28,Paid Ads,Other Ads,1.0,1.0,0.0,0.0,0.0,0.0
+2026-11-28,Paid Ads,Preciso,8.83,6.0,1.042,1.0,0.4,132.0
