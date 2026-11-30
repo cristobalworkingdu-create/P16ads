@@ -10,6 +10,8 @@
 .rv-h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .rv-summary { margin: 0; max-width: 82ch; line-height: 1.7; padding: 10px 14px; border-left: 3px solid var(--color-border-line); background: var(--color-panel); border-radius: var(--cds-radius); }
+.rv-tall { max-height: 520px; overflow: auto; }
+.rv-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
 .rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
 .rv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
@@ -40,7 +42,7 @@
 .rv-tip .ev { color: var(--cds-text-secondary); white-space: normal; }
 .rv-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: 12px; color: var(--color-fg-muted); }
 .rv-legend span { display: inline-flex; align-items: center; gap: 6px; }
-.rv-legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.rv-legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .rv-detail { display: grid; gap: var(--cds-gap-sm); font-size: 13px; }
 .rv-detail h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-ev { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--color-border-line); }
@@ -55,10 +57,14 @@
 .rv-htrack { height: 12px; background: color-mix(in srgb, var(--color-fg) 6%, transparent); border-radius: 3px; overflow: hidden; }
 .rv-hfill { height: 100%; border-radius: 3px; }
 .rv-orders { display: grid; gap: 6px; font-size: 12px; }
-.rv-order { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--color-border-line); }
-.rv-order b { font-weight: 600; min-width: 64px; }
-.rv-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
-.rv-chip i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.rv-order { display: grid; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--color-border-line); }
+.rv-order-hd { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.rv-order-hd b { font-weight: 600; }
+.rv-flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.rv-arrow { color: var(--color-fg-muted); }
+.rv-step { display: grid; gap: 1px; padding: 4px 8px; border-left: 4px solid; border-radius: 4px; max-width: 280px; line-height: 1.4; overflow-wrap: anywhere; }
+.rv-step-top { display: flex; gap: 6px; align-items: baseline; }
+.rv-step-last { outline: 1px solid color-mix(in srgb, var(--color-fg) 35%, transparent); }
 .rv-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--cds-gap-lg); min-height: 180px; }
 .rv-panel { min-width: 0; }
 .rv-panel-title { font-size: 12px; color: var(--color-fg-muted); margin-bottom: 4px; }
@@ -207,7 +213,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
   <section class="rv-section" id="paths">
     <h2>成交路径中的内容触点</h2>
     <p class="rv-summary">本期 <span data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span> 单系列订单中，<span data-draw="fact" data-k="touch_ads" data-source="facts" data-field="touch_ads" data-row="0">—</span> 单经过付费广告，<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单经过 EDM，<span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单经过联盟（未登记在内容日历）；经过社媒、达人内容的订单分别只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单和 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单。</p>
-    <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。</p>
+    <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。展开每一单的触点路径，可看到每个触点的具体内容：广告的系列与素材、EDM 的邮件名、联盟的合作方等。</p>
     <div class="rv-two">
       <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary"></div></div>
       <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-last" data-source="touch_summary"></div></div>
@@ -215,6 +221,29 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     <details class="rv-more">
       <summary>查看每一单的触点路径</summary>
       <div class="rv-card"><div class="rv-orders" data-draw="order-list" data-source="orders touches"></div></div>
+    </details>
+  </section>
+
+  <section class="rv-section" id="touch-content">
+    <h2>成交路径中的有效内容</h2>
+    <p class="rv-summary">本期 <span data-draw="fact" data-k="path_orders" data-source="facts" data-field="path_orders" data-row="0">—</span> 单有触点记录的系列订单中，起作用的是讲清产品功能的内容（P16 功能图、自制卖点讲解视频、P16 主题邮件），最后多由品牌搜索收单；社媒、PR 与 Reddit 几乎不出现在成交路径中。</p>
+    <ol class="rv-concl">
+      <li><b>收单靠品牌搜索。</b>自然搜索（以 Google 为主）出现在 <span data-draw="fact" data-k="orgp_any" data-source="facts" data-field="orgp_any" data-row="0">—</span> 单的路径中，其中 <span data-draw="fact" data-k="orgp_last" data-source="facts" data-field="orgp_last" data-row="0">—</span> 单为最后触点；Google 与 Bing 的品牌词广告合计是 <span data-draw="fact" data-k="brand_paid_last" data-source="facts" data-field="brand_paid_last" data-row="0">—</span> 单的最后触点。用户多在其他内容或广告中被种草后，回来搜索品牌再下单。</li>
+      <li><b>讲清产品功能的素材在 Meta 广告中最常见。</b>出现最多的单条素材是 <span data-draw="fact" data-k="meta_top_name" data-source="facts" data-field="meta_top_name" data-row="0">—</span>，出现在 <span data-draw="fact" data-k="meta_top_orders" data-source="facts" data-field="meta_top_orders" data-row="0">—</span> 单中，涉及 <span data-draw="fact" data-k="meta_top_net" data-source="facts" data-field="meta_top_net" data-row="0">—</span>，但不是最后触点，起助攻作用。自制的 P16 卖点讲解视频（TwoPaths 双轨道）出现在 <span data-draw="fact" data-k="self_any" data-source="facts" data-field="self_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="self_last" data-source="facts" data-field="self_last" data-row="0">—</span> 单以它收尾。P16 再营销系列出现在 <span data-draw="fact" data-k="ret_any" data-source="facts" data-field="ret_any" data-row="0">—</span> 单中，作为最后触点的有 <span data-draw="fact" data-k="ret_last" data-source="facts" data-field="ret_last" data-row="0">—</span> 单，主要起提醒作用。</li>
+      <li><b>达人内容主要以广告素材的形式进入路径。</b>使用达人或 UGC 素材的 Meta 广告出现在 <span data-draw="fact" data-k="kol_ad_orders" data-source="facts" data-field="kol_ad_orders" data-row="0">—</span> 单中，其中不少是其他产品的达人素材，说明相当一部分系列买家原本就是 MERACH 其他产品的受众；达人原帖的自然流量只出现在 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单中。</li>
+      <li><b>EDM 中最有效的是 P16 主题邮件与欢迎、挽回类自动邮件。</b>欢迎邮件 Welcome Flow #1 出现在 <span data-draw="fact" data-k="welcome_orders" data-source="facts" data-field="welcome_orders" data-row="0">—</span> 单中；10-28 P16 品牌故事邮件出现在 <span data-draw="fact" data-k="story_orders" data-source="facts" data-field="story_orders" data-row="0">—</span> 单中，涉及 <span data-draw="fact" data-k="story_net" data-source="facts" data-field="story_net" data-row="0">—</span>；带折扣的弃购挽回邮件出现在 <span data-draw="fact" data-k="abandon_any" data-source="facts" data-field="abandon_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="abandon_last" data-source="facts" data-field="abandon_last" data-row="0">—</span> 单以它收尾。</li>
+      <li><b>联盟多在结账前截获订单。</b>联盟出现在 <span data-draw="fact" data-k="aff_any" data-source="facts" data-field="aff_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="aff_last" data-source="facts" data-field="aff_last" data-row="0">—</span> 单为最后触点，多为返利与折扣码网站，作用是在用户临近下单时提供优惠，而非带来新需求。</li>
+      <li><b>社媒、PR 与 Reddit 基本不在路径中。</b>经过社媒自然流量的订单只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单，PR 与 Reddit 没有出现在任何一单的路径中。</li>
+    </ol>
+    <p class="rv-sub">“有效”指出现在成交订单的路径中。由于只有成交订单的路径，没有未成交用户的路径，无法计算每条内容的转化率；订单样本较小，结论仅供判断方向。涉及金额为经过该内容的订单净销售额合计，同一订单会计入其经过的每条内容。</p>
+    <details class="rv-more">
+      <summary>查看按具体内容统计的明细</summary>
+      <div class="rv-card rv-scroll rv-tall">
+        <table class="rv-table" id="ct-table" data-source="content_touch" data-row-key="key">
+          <thead><tr><th class="l" data-field="type">类型</th><th class="l" data-field="name">内容</th><th class="l" data-field="via">渠道与系列</th><th data-field="orders">出现单数</th><th data-field="last">最后触点单数</th><th data-field="net">涉及金额</th></tr></thead>
+          <tbody data-draw="ct-body"></tbody>
+        </table>
+      </div>
     </details>
   </section>
 

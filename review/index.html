@@ -17,6 +17,8 @@ window.addEventListener('load',()=>{window.__ran=1;Dr.forEach(z=>run1(...z))});<
 .rv-h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-section > h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .rv-summary { margin: 0; max-width: 82ch; line-height: 1.7; padding: 10px 14px; border-left: 3px solid var(--color-border-line); background: var(--color-panel); border-radius: var(--cds-radius); }
+.rv-tall { max-height: 520px; overflow: auto; }
+.rv-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
 .rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
 .rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
 .rv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
@@ -47,7 +49,7 @@ window.addEventListener('load',()=>{window.__ran=1;Dr.forEach(z=>run1(...z))});<
 .rv-tip .ev { color: var(--cds-text-secondary); white-space: normal; }
 .rv-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: 12px; color: var(--color-fg-muted); }
 .rv-legend span { display: inline-flex; align-items: center; gap: 6px; }
-.rv-legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.rv-legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .rv-detail { display: grid; gap: var(--cds-gap-sm); font-size: 13px; }
 .rv-detail h3 { margin: 0; font-size: 14px; font-weight: 600; }
 .rv-ev { display: grid; gap: 2px; padding: 8px 0; border-bottom: 1px solid var(--color-border-line); }
@@ -62,10 +64,14 @@ window.addEventListener('load',()=>{window.__ran=1;Dr.forEach(z=>run1(...z))});<
 .rv-htrack { height: 12px; background: color-mix(in srgb, var(--color-fg) 6%, transparent); border-radius: 3px; overflow: hidden; }
 .rv-hfill { height: 100%; border-radius: 3px; }
 .rv-orders { display: grid; gap: 6px; font-size: 12px; }
-.rv-order { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--color-border-line); }
-.rv-order b { font-weight: 600; min-width: 64px; }
-.rv-chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 6px; background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
-.rv-chip i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.rv-order { display: grid; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--color-border-line); }
+.rv-order-hd { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.rv-order-hd b { font-weight: 600; }
+.rv-flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.rv-arrow { color: var(--color-fg-muted); }
+.rv-step { display: grid; gap: 1px; padding: 4px 8px; border-left: 4px solid; border-radius: 4px; max-width: 280px; line-height: 1.4; overflow-wrap: anywhere; }
+.rv-step-top { display: flex; gap: 6px; align-items: baseline; }
+.rv-step-last { outline: 1px solid color-mix(in srgb, var(--color-fg) 35%, transparent); }
 .rv-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--cds-gap-lg); min-height: 180px; }
 .rv-panel { min-width: 0; }
 .rv-panel-title { font-size: 12px; color: var(--color-fg-muted); margin-bottom: 4px; }
@@ -214,7 +220,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
   <section class="rv-section" id="paths">
     <h2>成交路径中的内容触点</h2>
     <p class="rv-summary">本期 <span data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span> 单系列订单中，<span data-draw="fact" data-k="touch_ads" data-source="facts" data-field="touch_ads" data-row="0">—</span> 单经过付费广告，<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单经过 EDM，<span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单经过联盟（未登记在内容日历）；经过社媒、达人内容的订单分别只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单和 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单。</p>
-    <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。</p>
+    <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。展开每一单的触点路径，可看到每个触点的具体内容：广告的系列与素材、EDM 的邮件名、联盟的合作方等。</p>
     <div class="rv-two">
       <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary"></div></div>
       <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-last" data-source="touch_summary"></div></div>
@@ -222,6 +228,29 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     <details class="rv-more">
       <summary>查看每一单的触点路径</summary>
       <div class="rv-card"><div class="rv-orders" data-draw="order-list" data-source="orders touches"></div></div>
+    </details>
+  </section>
+
+  <section class="rv-section" id="touch-content">
+    <h2>成交路径中的有效内容</h2>
+    <p class="rv-summary">本期 <span data-draw="fact" data-k="path_orders" data-source="facts" data-field="path_orders" data-row="0">—</span> 单有触点记录的系列订单中，起作用的是讲清产品功能的内容（P16 功能图、自制卖点讲解视频、P16 主题邮件），最后多由品牌搜索收单；社媒、PR 与 Reddit 几乎不出现在成交路径中。</p>
+    <ol class="rv-concl">
+      <li><b>收单靠品牌搜索。</b>自然搜索（以 Google 为主）出现在 <span data-draw="fact" data-k="orgp_any" data-source="facts" data-field="orgp_any" data-row="0">—</span> 单的路径中，其中 <span data-draw="fact" data-k="orgp_last" data-source="facts" data-field="orgp_last" data-row="0">—</span> 单为最后触点；Google 与 Bing 的品牌词广告合计是 <span data-draw="fact" data-k="brand_paid_last" data-source="facts" data-field="brand_paid_last" data-row="0">—</span> 单的最后触点。用户多在其他内容或广告中被种草后，回来搜索品牌再下单。</li>
+      <li><b>讲清产品功能的素材在 Meta 广告中最常见。</b>出现最多的单条素材是 <span data-draw="fact" data-k="meta_top_name" data-source="facts" data-field="meta_top_name" data-row="0">—</span>，出现在 <span data-draw="fact" data-k="meta_top_orders" data-source="facts" data-field="meta_top_orders" data-row="0">—</span> 单中，涉及 <span data-draw="fact" data-k="meta_top_net" data-source="facts" data-field="meta_top_net" data-row="0">—</span>，但不是最后触点，起助攻作用。自制的 P16 卖点讲解视频（TwoPaths 双轨道）出现在 <span data-draw="fact" data-k="self_any" data-source="facts" data-field="self_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="self_last" data-source="facts" data-field="self_last" data-row="0">—</span> 单以它收尾。P16 再营销系列出现在 <span data-draw="fact" data-k="ret_any" data-source="facts" data-field="ret_any" data-row="0">—</span> 单中，作为最后触点的有 <span data-draw="fact" data-k="ret_last" data-source="facts" data-field="ret_last" data-row="0">—</span> 单，主要起提醒作用。</li>
+      <li><b>达人内容主要以广告素材的形式进入路径。</b>使用达人或 UGC 素材的 Meta 广告出现在 <span data-draw="fact" data-k="kol_ad_orders" data-source="facts" data-field="kol_ad_orders" data-row="0">—</span> 单中，其中不少是其他产品的达人素材，说明相当一部分系列买家原本就是 MERACH 其他产品的受众；达人原帖的自然流量只出现在 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单中。</li>
+      <li><b>EDM 中最有效的是 P16 主题邮件与欢迎、挽回类自动邮件。</b>欢迎邮件 Welcome Flow #1 出现在 <span data-draw="fact" data-k="welcome_orders" data-source="facts" data-field="welcome_orders" data-row="0">—</span> 单中；10-28 P16 品牌故事邮件出现在 <span data-draw="fact" data-k="story_orders" data-source="facts" data-field="story_orders" data-row="0">—</span> 单中，涉及 <span data-draw="fact" data-k="story_net" data-source="facts" data-field="story_net" data-row="0">—</span>；带折扣的弃购挽回邮件出现在 <span data-draw="fact" data-k="abandon_any" data-source="facts" data-field="abandon_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="abandon_last" data-source="facts" data-field="abandon_last" data-row="0">—</span> 单以它收尾。</li>
+      <li><b>联盟多在结账前截获订单。</b>联盟出现在 <span data-draw="fact" data-k="aff_any" data-source="facts" data-field="aff_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="aff_last" data-source="facts" data-field="aff_last" data-row="0">—</span> 单为最后触点，多为返利与折扣码网站，作用是在用户临近下单时提供优惠，而非带来新需求。</li>
+      <li><b>社媒、PR 与 Reddit 基本不在路径中。</b>经过社媒自然流量的订单只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单，PR 与 Reddit 没有出现在任何一单的路径中。</li>
+    </ol>
+    <p class="rv-sub">“有效”指出现在成交订单的路径中。由于只有成交订单的路径，没有未成交用户的路径，无法计算每条内容的转化率；订单样本较小，结论仅供判断方向。涉及金额为经过该内容的订单净销售额合计，同一订单会计入其经过的每条内容。</p>
+    <details class="rv-more">
+      <summary>查看按具体内容统计的明细</summary>
+      <div class="rv-card rv-scroll rv-tall">
+        <table class="rv-table" id="ct-table" data-source="content_touch" data-row-key="key">
+          <thead><tr><th class="l" data-field="type">类型</th><th class="l" data-field="name">内容</th><th class="l" data-field="via">渠道与系列</th><th data-field="orders">出现单数</th><th data-field="last">最后触点单数</th><th data-field="net">涉及金额</th></tr></thead>
+          <tbody data-draw="ct-body"></tbody>
+        </table>
+      </div>
     </details>
   </section>
 
@@ -474,10 +503,40 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     },
   });
 
+  dash.calc('content_touch', {
+    title: '成交路径中的具体内容', description: '把每单系列订单下单前的触点细化到具体内容：Meta 广告按素材，Google 与 Bing 广告按广告系列，EDM 按邮件，联盟按合作方，其他按来源。统计每条内容出现在多少单的路径中、作为最后触点的单数，以及这些订单的净销售额合计（同一订单会计入其经过的每条内容）。',
+    inputs: ['touches', 'orders'],
+    fn: (touches, orders) => {
+      const net = new Map(orders.map((o) => [o.order_id, N(o.net)]));
+      const PLAT = { 'Facebook Ads': 'Meta', 'Google Ads': 'Google', 'Bing Ads': 'Bing', 'Other Ads': '其他' };
+      const keyOf = (s) => {
+        const camp = (s.campaign_name || '').trim(), ad = (s.ad_name || '').trim();
+        if (s.touch_type === '付费广告') return s.channel === 'Facebook Ads' ? { name: ad || camp || '未记录素材', via: 'Meta 广告 · ' + (camp || '—') } : { name: camp || ad || '未记录系列', via: (PLAT[s.channel] || s.channel) + ' 广告' };
+        if (s.touch_type === 'EDM') return { name: camp || s.channel, via: 'Klaviyo' };
+        if (s.touch_type === '联盟') return { name: camp || s.channel, via: s.channel };
+        return { name: s.channel + (camp ? '：' + camp : ''), via: s.channel };
+      };
+      const by = new Map();
+      for (const t of touches) { if (!by.has(t.order_id)) by.set(t.order_id, []); by.get(t.order_id).push(t); }
+      const g = new Map();
+      for (const [oid, steps] of by) {
+        steps.sort((a, b) => N(a.step) - N(b.step));
+        const last = steps[steps.length - 1];
+        for (const s of steps) {
+          const k = keyOf(s), id = s.touch_type + '|' + k.name;
+          if (!g.has(id)) g.set(id, { key: id, type: s.touch_type, name: k.name, via: k.via, ids: new Set(), last: new Set() });
+          const o = g.get(id); o.ids.add(oid); if (s === last) o.last.add(oid);
+        }
+      }
+      return [...g.values()].map((o) => ({ key: o.key, type: o.type, name: o.name, via: o.via, orders: o.ids.size, last: o.last.size, net: +[...o.ids].reduce((a, i) => a + (net.get(i) || 0), 0).toFixed(2) }))
+        .sort((a, b) => b.orders - a.orders || b.last - a.last || b.net - a.net);
+    },
+  });
+
   dash.calc('facts', {
     title: '复盘要点数字', description: '各板块摘要、概览与结论中引用的数字，均由其余数据集计算得出。',
-    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar', 'search_weekly', 'kol_posts', 'content_rows'],
-    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar, search_weekly, kol_posts, content_rows) => {
+    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar', 'search_weekly', 'kol_posts', 'content_rows', 'content_touch', 'touches'],
+    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar, search_weekly, kol_posts, content_rows, content_touch, touches) => {
       const sw = search_weekly.filter((r) => r.days > 0), sb = sw.map((r) => r.series_brand_impr);
       const ow = search_weekly.filter((r) => r.organic !== null);
       const th = (k) => edm_themes.find((r) => r.theme === k) || {};
@@ -501,6 +560,19 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
       const spread = [...new Set(kv.map((r) => r.creator + '|' + r.platform))].map((k) => { const [cr, pf] = k.split('|'); const v = kv.filter((r) => r.creator === cr && r.platform === pf && r.views > 0).map((r) => r.views); return v.length > 1 ? { cr, pf, ratio: Math.max(...v) / Math.min(...v) } : null; }).filter(Boolean).sort((a, b) => b.ratio - a.ratio)[0] || {};
       const offV = off.filter((r) => r.views !== null).sort((a, b) => b.views - a.views), offImg = off.filter((r) => r.views === null);
       const rd = soc.filter((r) => r.type === '社媒 · Reddit' && r.views).sort((a, b) => b.views - a.views);
+      const ct = content_touch;
+      const ordSet = (pick) => { const s = new Set(), l = new Set(); const by = new Map(); for (const t of touches) { if (!by.has(t.order_id)) by.set(t.order_id, []); by.get(t.order_id).push(t); } for (const [oid, st] of by) { st.sort((a, b) => N(a.step) - N(b.step)); if (st.some(pick)) s.add(oid); if (pick(st[st.length - 1])) l.add(oid); } return { any: s.size, last: l.size }; };
+      const camp = (re) => (t) => t.touch_type === '付费广告' && re.test(t.campaign_name || '');
+      const brandPaid = ordSet((t) => t.touch_type === '付费广告' && t.channel !== 'Facebook Ads' && /brand/i.test(t.campaign_name || ''));
+      const gOrg = ordSet((t) => t.touch_type === '自然搜索');
+      const metaTop = ct.filter((r) => r.type === '付费广告' && r.via.startsWith('Meta'))[0] || {};
+      const selfMade = ordSet(camp(/自制/)), retarget = ordSet(camp(/Retargeting/i));
+      const kolAd = ordSet((t) => t.touch_type === '付费广告' && t.channel === 'Facebook Ads' && /(_TK_|TK_|_INS_|reviews|TKvideo)/i.test(t.ad_name || ''));
+      const edmRow = (re) => ct.find((r) => r.type === 'EDM' && re.test(r.name)) || {};
+      const welcome = edmRow(/^LR \| Welcome Flow Email #1/), story = edmRow(/Brand Storytelling/);
+      const abandon = ordSet((t) => t.touch_type === 'EDM' && /Abandon/i.test(t.campaign_name || '') && /OFF/i.test(t.campaign_name || ''));
+      const affP = ordSet((t) => t.touch_type === '联盟');
+      const withPath = new Set(touches.map((t) => t.order_id)).size;
       return [{
         end: daily.length ? daily[daily.length - 1].date : '', orders_total: daily.reduce((a, r) => a + r.orders, 0), net_total: +daily.reduce((a, r) => a + r.net, 0).toFixed(2),
         edm_sends: events.filter((e) => e.type === 'EDM').length, edm_clicks: clk, edm_per_k: rec ? +(clk / rec * 1000).toFixed(2) : null,
@@ -527,6 +599,11 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
         s_min: mn(kv.filter((r) => r.level === 'S')), b_max: mx(kv.filter((r) => r.level === 'B')),
         spread_creator: spread.cr || '', spread_ratio: spread.ratio ? Math.round(spread.ratio) : null,
         off_top_name: offV[0] ? offV[0].name : '', off_top_views: offV[0] ? offV[0].views : null, off_top_likes: offV[0] ? offV[0].likes : null, off_next_views: offV[1] ? offV[1].views : null, off_img_likes_max: offImg.length ? Math.max(...offImg.map((r) => N(r.likes))) : null,
+        path_orders: withPath, orgp_any: gOrg.any, orgp_last: gOrg.last, brand_paid_last: brandPaid.last,
+        meta_top_name: metaTop.name || '', meta_top_orders: metaTop.orders ?? null, meta_top_net: metaTop.net ?? null,
+        self_any: selfMade.any, self_last: selfMade.last, ret_any: retarget.any, ret_last: retarget.last, kol_ad_orders: kolAd.any,
+        welcome_orders: welcome.orders ?? null, story_orders: story.orders ?? null, story_net: story.net ?? null, abandon_any: abandon.any, abandon_last: abandon.last,
+        aff_any: affP.any, aff_last: affP.last,
         rd1_views: rd[0] ? rd[0].views : null, rd1_comments: rd[0] ? rd[0].comments : null, rd1_likes: rd[0] ? rd[0].likes : null, rd2_views: rd[1] ? rd[1].views : null, rd2_comments: rd[1] ? rd[1].comments : null,
       }];
     },
@@ -554,6 +631,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     kol_sessions: fInt, pr_sessions: fInt, reddit_sessions: fInt, kol_cpa_best: usd1, kol_cpa_worst: usd1, aff_peak: fInt, aff_peak_date: (d) => md(d),
     pr_views: fInt, reddit_views: fInt, sb_min: f1, sb_max: f1, brand_first: fInt, brand_last: fInt, org_first: f1, org_last: f1,
     kol_views: fInt, kol_er: (v) => d3.format('.1%')(v), kol_top2: String, kol_top2_share: pct, social_n: fInt, official_n: fInt, official_views: fInt, pr_n: fInt, pr_views_n: fInt, touch_ads: fInt, touch_social: fInt, touch_kol: fInt, touch_pr: fInt,
+    path_orders: fInt, orgp_any: fInt, orgp_last: fInt, brand_paid_last: fInt, meta_top_name: String, meta_top_orders: fInt, meta_top_net: usd, self_any: fInt, self_last: fInt, ret_any: fInt, ret_last: fInt, kol_ad_orders: fInt, welcome_orders: fInt, story_orders: fInt, story_net: usd, abandon_any: fInt, abandon_last: fInt, aff_any: fInt, aff_last: fInt,
     exposure_total: fInt, kol_per10k: f1, top_post_creator: String, top_post_views: fInt, top_post_er: (v) => d3.format('.1%')(v), top_post_cpa: usd1, cheap_creator: String, cheap_cpa: usd1, cheap_max_views: fInt, tiktok_max: fInt, igyt_max: fInt, tiktok_n: fInt, s_min: fInt, b_max: fInt, spread_creator: String, spread_ratio: fInt, off_top_name: String, off_top_views: fInt, off_top_likes: fInt, off_next_views: fInt, off_img_likes_max: fInt, rd1_views: fInt, rd1_comments: fInt, rd1_likes: fInt, rd2_views: fInt, rd2_comments: fInt,
   };
   dash.draw('fact', (el) => {
@@ -714,7 +792,17 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
 
   const pal = (i) => dash.colors[i % dash.colors.length];
   const TORDER = ['EDM', '达人', '社媒自然流量', 'PR', '联盟', '自然搜索', '直接访问', '付费广告', 'AI 助手', '其他'];
-  const TCOL = { 'EDM': () => pal(0), '达人': () => pal(1), '社媒自然流量': () => pal(2), 'PR': () => pal(3), '联盟': () => pal(4), '自然搜索': () => pal(5), '直接访问': () => pal(6), '付费广告': () => 'var(--cds-chart-muted)', 'AI 助手': () => 'var(--color-fg-muted)', '其他': () => 'var(--color-border-line)' };
+  const TCOL = { 'EDM': () => '#4e79a7', '达人': () => '#f28e2b', '社媒自然流量': () => '#59a14f', 'PR': () => '#b07aa1', '联盟': () => '#9c755f', '自然搜索': () => '#17becf', '直接访问': () => '#bab0ac', '付费广告': () => '#e15759', 'AI 助手': () => '#edc948', '其他': () => '#7f7f7f' };
+  const tcol = (t) => (TCOL[t] || (() => '#7f7f7f'))();
+  const PLAT = { 'Facebook Ads': 'Meta 广告', 'Google Ads': 'Google 广告', 'Bing Ads': 'Bing 广告', 'Other Ads': '其他广告' };
+  const cut = (s, n) => (s && s.length > n ? s.slice(0, n - 1) + '…' : s || '');
+  const touchText = (s) => {
+    const camp = (s.campaign_name || '').trim(), ad = (s.ad_name || '').trim();
+    if (s.touch_type === '付费广告') return [(PLAT[s.channel] || s.channel) + (camp ? '：' + camp : ''), ad ? '素材：' + ad : ''];
+    if (s.touch_type === 'EDM') return [camp || s.channel, ''];
+    if (s.touch_type === '联盟') return [s.channel + (camp ? '：' + camp : ''), ''];
+    return [s.channel + (camp ? '：' + camp : ''), ''];
+  };
   dash.draw('order-list', (el) => {
     const o = dash.data('orders'), t = dash.data('touches');
     el.replaceChildren();
@@ -723,26 +811,41 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     const present = new Set(t.data.map((r) => r.touch_type));
     const lg = document.createElement('div'); lg.className = 'rv-legend rv-order-legend';
     for (const k of TORDER.filter((k) => present.has(k))) {
-      const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = TCOL[k]();
+      const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = tcol(k);
       s.append(i, document.createTextNode(k)); lg.append(s);
     }
     el.append(lg);
     for (const r of [...o.data].sort((a, b) => (a.date < b.date ? -1 : 1))) {
-      const row = document.createElement('div'); row.className = 'rv-order';
-      const b = document.createElement('b'); b.textContent = r.order_name; const d = document.createElement('span'); d.className = 'rv-muted'; d.textContent = md(r.date);
-      const it = document.createElement('span'); it.textContent = r.items + ' · ' + usd(N(r.net));
-      row.append(b, d, it);
       const steps = (by.get(r.order_id) || []).sort((a, c) => N(a.step) - N(c.step));
-      if (!steps.length) { const s = document.createElement('span'); s.className = 'rv-muted'; s.textContent = '无触点记录'; row.append(s); }
-      for (const s of steps) {
-        const c = document.createElement('span'); c.className = 'rv-chip';
-        const i = document.createElement('i'); i.style.background = (TCOL[s.touch_type] || (() => 'var(--color-border-line)'))();
-        const tx = document.createElement('span'); tx.textContent = s.touch_type + (s.campaign_name && /EDM|联盟|达人/.test(s.touch_type) ? '：' + s.campaign_name.slice(0, 48) : '');
-        c.title = s.time + ' ' + (s.campaign_name || s.channel);
-        c.append(i, tx); row.append(c);
-      }
+      const row = document.createElement('div'); row.className = 'rv-order';
+      const hd = document.createElement('div'); hd.className = 'rv-order-hd';
+      const b = document.createElement('b'); b.textContent = r.order_name;
+      const m = document.createElement('span'); m.className = 'rv-muted'; m.textContent = md(r.date) + ' · ' + r.items + ' · ' + usd(N(r.net)) + ' · ' + (steps.length ? '共 ' + steps.length + ' 个触点' : '无触点记录');
+      hd.append(b, m); row.append(hd);
+      const fl = document.createElement('div'); fl.className = 'rv-flow';
+      steps.forEach((s, k) => {
+        if (k) { const a = document.createElement('span'); a.className = 'rv-arrow'; a.textContent = '→'; fl.append(a); }
+        const col = tcol(s.touch_type), [main, sub] = touchText(s);
+        const c = document.createElement('div'); c.className = 'rv-step' + (k === steps.length - 1 ? ' rv-step-last' : '');
+        c.style.borderLeftColor = col; c.style.background = 'color-mix(in srgb, ' + col + ' 13%, transparent)';
+        c.title = s.time + '\n' + s.touch_type + '\n' + main + (sub ? '\n' + sub : '');
+        const top = document.createElement('div'); top.className = 'rv-step-top';
+        const ty = document.createElement('b'); ty.textContent = s.touch_type;
+        const tm = document.createElement('span'); tm.className = 'rv-muted'; tm.textContent = (s.time || '').slice(5, 10).replace('-', '/') + (k === steps.length - 1 ? ' · 最后触点' : '');
+        top.append(ty, tm); c.append(top);
+        const l1 = document.createElement('div'); l1.textContent = cut(main, 60); c.append(l1);
+        if (sub) { const l2 = document.createElement('div'); l2.className = 'rv-muted'; l2.textContent = cut(sub, 60); c.append(l2); }
+        fl.append(c);
+      });
+      if (steps.length) row.append(fl);
       el.append(row);
     }
+  });
+
+  tableDraw('ct-body', 'content_touch', 6, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.key);
+    const td = cell(tr, '', 'l'); const i = document.createElement('i'); i.className = 'rv-dot'; i.style.background = tcol(r.type); td.append(i, document.createTextNode(r.type));
+    cell(tr, r.name, 'l wrap'); cell(tr, r.via, 'l wrap'); cell(tr, fInt(r.orders)); cell(tr, r.last ? fInt(r.last) : '—'); cell(tr, usd(r.net));
   });
 
   dash.draw('checks', (ol) => {

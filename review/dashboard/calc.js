@@ -211,10 +211,40 @@
     },
   });
 
+  dash.calc('content_touch', {
+    title: '成交路径中的具体内容', description: '把每单系列订单下单前的触点细化到具体内容：Meta 广告按素材，Google 与 Bing 广告按广告系列，EDM 按邮件，联盟按合作方，其他按来源。统计每条内容出现在多少单的路径中、作为最后触点的单数，以及这些订单的净销售额合计（同一订单会计入其经过的每条内容）。',
+    inputs: ['touches', 'orders'],
+    fn: (touches, orders) => {
+      const net = new Map(orders.map((o) => [o.order_id, N(o.net)]));
+      const PLAT = { 'Facebook Ads': 'Meta', 'Google Ads': 'Google', 'Bing Ads': 'Bing', 'Other Ads': '其他' };
+      const keyOf = (s) => {
+        const camp = (s.campaign_name || '').trim(), ad = (s.ad_name || '').trim();
+        if (s.touch_type === '付费广告') return s.channel === 'Facebook Ads' ? { name: ad || camp || '未记录素材', via: 'Meta 广告 · ' + (camp || '—') } : { name: camp || ad || '未记录系列', via: (PLAT[s.channel] || s.channel) + ' 广告' };
+        if (s.touch_type === 'EDM') return { name: camp || s.channel, via: 'Klaviyo' };
+        if (s.touch_type === '联盟') return { name: camp || s.channel, via: s.channel };
+        return { name: s.channel + (camp ? '：' + camp : ''), via: s.channel };
+      };
+      const by = new Map();
+      for (const t of touches) { if (!by.has(t.order_id)) by.set(t.order_id, []); by.get(t.order_id).push(t); }
+      const g = new Map();
+      for (const [oid, steps] of by) {
+        steps.sort((a, b) => N(a.step) - N(b.step));
+        const last = steps[steps.length - 1];
+        for (const s of steps) {
+          const k = keyOf(s), id = s.touch_type + '|' + k.name;
+          if (!g.has(id)) g.set(id, { key: id, type: s.touch_type, name: k.name, via: k.via, ids: new Set(), last: new Set() });
+          const o = g.get(id); o.ids.add(oid); if (s === last) o.last.add(oid);
+        }
+      }
+      return [...g.values()].map((o) => ({ key: o.key, type: o.type, name: o.name, via: o.via, orders: o.ids.size, last: o.last.size, net: +[...o.ids].reduce((a, i) => a + (net.get(i) || 0), 0).toFixed(2) }))
+        .sort((a, b) => b.orders - a.orders || b.last - a.last || b.net - a.net);
+    },
+  });
+
   dash.calc('facts', {
     title: '复盘要点数字', description: '各板块摘要、概览与结论中引用的数字，均由其余数据集计算得出。',
-    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar', 'search_weekly', 'kol_posts', 'content_rows'],
-    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar, search_weekly, kol_posts, content_rows) => {
+    inputs: ['daily', 'edm_themes', 'edm_rows', 'edm_orders', 'events', 'touch_summary', 'kol_summary', 'daily_channels', 'content_calendar', 'search_weekly', 'kol_posts', 'content_rows', 'content_touch', 'touches'],
+    fn: (daily, edm_themes, edm_rows, edm_orders, events, touch_summary, kol_summary, daily_channels, content_calendar, search_weekly, kol_posts, content_rows, content_touch, touches) => {
       const sw = search_weekly.filter((r) => r.days > 0), sb = sw.map((r) => r.series_brand_impr);
       const ow = search_weekly.filter((r) => r.organic !== null);
       const th = (k) => edm_themes.find((r) => r.theme === k) || {};
@@ -238,6 +268,19 @@
       const spread = [...new Set(kv.map((r) => r.creator + '|' + r.platform))].map((k) => { const [cr, pf] = k.split('|'); const v = kv.filter((r) => r.creator === cr && r.platform === pf && r.views > 0).map((r) => r.views); return v.length > 1 ? { cr, pf, ratio: Math.max(...v) / Math.min(...v) } : null; }).filter(Boolean).sort((a, b) => b.ratio - a.ratio)[0] || {};
       const offV = off.filter((r) => r.views !== null).sort((a, b) => b.views - a.views), offImg = off.filter((r) => r.views === null);
       const rd = soc.filter((r) => r.type === '社媒 · Reddit' && r.views).sort((a, b) => b.views - a.views);
+      const ct = content_touch;
+      const ordSet = (pick) => { const s = new Set(), l = new Set(); const by = new Map(); for (const t of touches) { if (!by.has(t.order_id)) by.set(t.order_id, []); by.get(t.order_id).push(t); } for (const [oid, st] of by) { st.sort((a, b) => N(a.step) - N(b.step)); if (st.some(pick)) s.add(oid); if (pick(st[st.length - 1])) l.add(oid); } return { any: s.size, last: l.size }; };
+      const camp = (re) => (t) => t.touch_type === '付费广告' && re.test(t.campaign_name || '');
+      const brandPaid = ordSet((t) => t.touch_type === '付费广告' && t.channel !== 'Facebook Ads' && /brand/i.test(t.campaign_name || ''));
+      const gOrg = ordSet((t) => t.touch_type === '自然搜索');
+      const metaTop = ct.filter((r) => r.type === '付费广告' && r.via.startsWith('Meta'))[0] || {};
+      const selfMade = ordSet(camp(/自制/)), retarget = ordSet(camp(/Retargeting/i));
+      const kolAd = ordSet((t) => t.touch_type === '付费广告' && t.channel === 'Facebook Ads' && /(_TK_|TK_|_INS_|reviews|TKvideo)/i.test(t.ad_name || ''));
+      const edmRow = (re) => ct.find((r) => r.type === 'EDM' && re.test(r.name)) || {};
+      const welcome = edmRow(/^LR \| Welcome Flow Email #1/), story = edmRow(/Brand Storytelling/);
+      const abandon = ordSet((t) => t.touch_type === 'EDM' && /Abandon/i.test(t.campaign_name || '') && /OFF/i.test(t.campaign_name || ''));
+      const affP = ordSet((t) => t.touch_type === '联盟');
+      const withPath = new Set(touches.map((t) => t.order_id)).size;
       return [{
         end: daily.length ? daily[daily.length - 1].date : '', orders_total: daily.reduce((a, r) => a + r.orders, 0), net_total: +daily.reduce((a, r) => a + r.net, 0).toFixed(2),
         edm_sends: events.filter((e) => e.type === 'EDM').length, edm_clicks: clk, edm_per_k: rec ? +(clk / rec * 1000).toFixed(2) : null,
@@ -264,6 +307,11 @@
         s_min: mn(kv.filter((r) => r.level === 'S')), b_max: mx(kv.filter((r) => r.level === 'B')),
         spread_creator: spread.cr || '', spread_ratio: spread.ratio ? Math.round(spread.ratio) : null,
         off_top_name: offV[0] ? offV[0].name : '', off_top_views: offV[0] ? offV[0].views : null, off_top_likes: offV[0] ? offV[0].likes : null, off_next_views: offV[1] ? offV[1].views : null, off_img_likes_max: offImg.length ? Math.max(...offImg.map((r) => N(r.likes))) : null,
+        path_orders: withPath, orgp_any: gOrg.any, orgp_last: gOrg.last, brand_paid_last: brandPaid.last,
+        meta_top_name: metaTop.name || '', meta_top_orders: metaTop.orders ?? null, meta_top_net: metaTop.net ?? null,
+        self_any: selfMade.any, self_last: selfMade.last, ret_any: retarget.any, ret_last: retarget.last, kol_ad_orders: kolAd.any,
+        welcome_orders: welcome.orders ?? null, story_orders: story.orders ?? null, story_net: story.net ?? null, abandon_any: abandon.any, abandon_last: abandon.last,
+        aff_any: affP.any, aff_last: affP.last,
         rd1_views: rd[0] ? rd[0].views : null, rd1_comments: rd[0] ? rd[0].comments : null, rd1_likes: rd[0] ? rd[0].likes : null, rd2_views: rd[1] ? rd[1].views : null, rd2_comments: rd[1] ? rd[1].comments : null,
       }];
     },
