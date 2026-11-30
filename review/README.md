@@ -1,5 +1,8 @@
 # 无氧系列营销复盘
 
+- 独立网页：https://cristobalworkingdu-create.github.io/P16ads/review/
+- Claude 看板：https://claude.ai/artifact/KQasdBz1mnJYQ566XeWvdY
+
 复盘无氧系列（P15、P16、P17、P18、地垫套装合计，不分单品）在各类内容释放后的营销表现。
 
 - 数据范围：2026-10-20 至 2026-11-28（美西时间）
@@ -35,6 +38,7 @@
 | `data/content_calendar.csv` | 市场团队提供的内容释放日历，附播放与互动（TikTok 后台截至 11-26；Instagram、YouTube 与官号为 11-30 网页抓取；Reddit、PR 为日历登记） |
 | `data/brand_search.csv` | Google Search Console（美国）品牌词与品类词每日曝光、点击 |
 | `data/kol_ads.csv` | 使用达人内容的 Meta P16 专投广告表现 |
+| `data/ad_links.csv` | 成交路径中 Meta 广告素材的投放帖预览链接与达人 TikTok 原视频链接 |
 
 `index.html` 为可直接打开的独立页面；`dashboard/` 为 Claude 看板中的页面文件。
 

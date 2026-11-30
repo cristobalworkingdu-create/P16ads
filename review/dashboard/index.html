@@ -12,6 +12,7 @@
 .rv-summary { margin: 0; max-width: 82ch; line-height: 1.7; padding: 10px 14px; border-left: 3px solid var(--color-border-line); background: var(--color-panel); border-radius: var(--cds-radius); }
 .rv-tall { max-height: 520px; overflow: auto; }
 .rv-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.rv-links { display: flex; gap: 10px; font-size: 12px; margin-top: 2px; }
 .rv-sub { margin: 0; color: var(--color-fg-muted); font-size: 13px; max-width: 82ch; line-height: 1.6; }
 .rv-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
 .rv-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
@@ -220,7 +221,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     </div>
     <details class="rv-more">
       <summary>查看每一单的触点路径</summary>
-      <div class="rv-card"><div class="rv-orders" data-draw="order-list" data-source="orders touches"></div></div>
+      <div class="rv-card"><div class="rv-orders" data-draw="order-list" data-source="orders touches ad_links"></div></div>
     </details>
   </section>
 
@@ -235,7 +236,7 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
       <li><b>联盟多在结账前截获订单。</b>联盟出现在 <span data-draw="fact" data-k="aff_any" data-source="facts" data-field="aff_any" data-row="0">—</span> 单中，其中 <span data-draw="fact" data-k="aff_last" data-source="facts" data-field="aff_last" data-row="0">—</span> 单为最后触点，多为返利与折扣码网站，作用是在用户临近下单时提供优惠，而非带来新需求。</li>
       <li><b>社媒、PR 与 Reddit 基本不在路径中。</b>经过社媒自然流量的订单只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单，PR 与 Reddit 没有出现在任何一单的路径中。</li>
     </ol>
-    <p class="rv-sub">“有效”指出现在成交订单的路径中。由于只有成交订单的路径，没有未成交用户的路径，无法计算每条内容的转化率；订单样本较小，结论仅供判断方向。涉及金额为经过该内容的订单净销售额合计，同一订单会计入其经过的每条内容。</p>
+    <p class="rv-sub">“有效”指出现在成交订单的路径中。由于只有成交订单的路径，没有未成交用户的路径，无法计算每条内容的转化率；订单样本较小，结论仅供判断方向。涉及金额为经过该内容的订单净销售额合计，同一订单会计入其经过的每条内容。Meta 素材可点“预览素材”打开投放帖，达人 TikTok 素材可点“TikTok 原视频”；Google、Bing 搜索广告与 EDM 没有可公开预览的链接。</p>
     <details class="rv-more">
       <summary>查看按具体内容统计的明细</summary>
       <div class="rv-card rv-scroll rv-tall">

@@ -212,10 +212,11 @@
   });
 
   dash.calc('content_touch', {
-    title: '成交路径中的具体内容', description: '把每单系列订单下单前的触点细化到具体内容：Meta 广告按素材，Google 与 Bing 广告按广告系列，EDM 按邮件，联盟按合作方，其他按来源。统计每条内容出现在多少单的路径中、作为最后触点的单数，以及这些订单的净销售额合计（同一订单会计入其经过的每条内容）。',
-    inputs: ['touches', 'orders'],
-    fn: (touches, orders) => {
+    title: '成交路径中的具体内容', description: '把每单系列订单下单前的触点细化到具体内容：Meta 广告按素材，Google 与 Bing 广告按广告系列，EDM 按邮件，联盟按合作方，其他按来源。Meta 素材附投放帖预览链接，达人 TikTok 素材另附原视频链接。统计每条内容出现在多少单的路径中、作为最后触点的单数，以及这些订单的净销售额合计（同一订单会计入其经过的每条内容）。',
+    inputs: ['touches', 'orders', 'ad_links'],
+    fn: (touches, orders, ad_links) => {
       const net = new Map(orders.map((o) => [o.order_id, N(o.net)]));
+      const lk = new Map(ad_links.map((r) => [r.ad_name, r]));
       const PLAT = { 'Facebook Ads': 'Meta', 'Google Ads': 'Google', 'Bing Ads': 'Bing', 'Other Ads': '其他' };
       const keyOf = (s) => {
         const camp = (s.campaign_name || '').trim(), ad = (s.ad_name || '').trim();
@@ -232,11 +233,11 @@
         const last = steps[steps.length - 1];
         for (const s of steps) {
           const k = keyOf(s), id = s.touch_type + '|' + k.name;
-          if (!g.has(id)) g.set(id, { key: id, type: s.touch_type, name: k.name, via: k.via, ids: new Set(), last: new Set() });
+          if (!g.has(id)) { const l = s.channel === 'Facebook Ads' ? lk.get(k.name) : null; g.set(id, { key: id, type: s.touch_type, name: k.name, via: k.via, url: l ? l.preview_url : '', kind: l ? l.preview_kind : '', tk: l ? l.tiktok_url : '', ids: new Set(), last: new Set() }); }
           const o = g.get(id); o.ids.add(oid); if (s === last) o.last.add(oid);
         }
       }
-      return [...g.values()].map((o) => ({ key: o.key, type: o.type, name: o.name, via: o.via, orders: o.ids.size, last: o.last.size, net: +[...o.ids].reduce((a, i) => a + (net.get(i) || 0), 0).toFixed(2) }))
+      return [...g.values()].map((o) => ({ key: o.key, type: o.type, name: o.name, via: o.via, url: o.url, kind: o.kind, tk: o.tk, orders: o.ids.size, last: o.last.size, net: +[...o.ids].reduce((a, i) => a + (net.get(i) || 0), 0).toFixed(2) }))
         .sort((a, b) => b.orders - a.orders || b.last - a.last || b.net - a.net);
     },
   });

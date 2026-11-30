@@ -184,6 +184,14 @@
   const tcol = (t) => (TCOL[t] || (() => '#7f7f7f'))();
   const PLAT = { 'Facebook Ads': 'Meta 广告', 'Google Ads': 'Google 广告', 'Bing Ads': 'Bing 广告', 'Other Ads': '其他广告' };
   const cut = (s, n) => (s && s.length > n ? s.slice(0, n - 1) + '…' : s || '');
+  const addLinks = (el, url, tk) => {
+    if (!url && !tk) return;
+    const w = document.createElement('div'); w.className = 'rv-links';
+    const mk = (href, t) => { const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = t; return a; };
+    if (url) w.append(mk(url, '预览素材'));
+    if (tk) w.append(mk(tk, 'TikTok 原视频'));
+    el.append(w);
+  };
   const touchText = (s) => {
     const camp = (s.campaign_name || '').trim(), ad = (s.ad_name || '').trim();
     if (s.touch_type === '付费广告') return [(PLAT[s.channel] || s.channel) + (camp ? '：' + camp : ''), ad ? '素材：' + ad : ''];
@@ -192,9 +200,10 @@
     return [s.channel + (camp ? '：' + camp : ''), ''];
   };
   dash.draw('order-list', (el) => {
-    const o = dash.data('orders'), t = dash.data('touches');
+    const o = dash.data('orders'), t = dash.data('touches'), al = dash.data('ad_links');
     el.replaceChildren();
     if (o.status !== 'ok' || t.status !== 'ok') { if (o.status !== 'loading' && t.status !== 'loading') el.textContent = '暂无数据。'; return; }
+    const lk = new Map((al.status === 'ok' ? al.data : []).map((x) => [x.ad_name, x]));
     const by = d3.group(t.data, (r) => r.order_id);
     const present = new Set(t.data.map((r) => r.touch_type));
     const lg = document.createElement('div'); lg.className = 'rv-legend rv-order-legend';
@@ -223,6 +232,8 @@
         top.append(ty, tm); c.append(top);
         const l1 = document.createElement('div'); l1.textContent = cut(main, 60); c.append(l1);
         if (sub) { const l2 = document.createElement('div'); l2.className = 'rv-muted'; l2.textContent = cut(sub, 60); c.append(l2); }
+        const ln = s.channel === 'Facebook Ads' ? lk.get((s.ad_name || '').trim()) : null;
+        if (ln) addLinks(c, ln.preview_url, ln.tiktok_url);
         fl.append(c);
       });
       if (steps.length) row.append(fl);
@@ -233,7 +244,8 @@
   tableDraw('ct-body', 'content_touch', 6, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.key);
     const td = cell(tr, '', 'l'); const i = document.createElement('i'); i.className = 'rv-dot'; i.style.background = tcol(r.type); td.append(i, document.createTextNode(r.type));
-    cell(tr, r.name, 'l wrap'); cell(tr, r.via, 'l wrap'); cell(tr, fInt(r.orders)); cell(tr, r.last ? fInt(r.last) : '—'); cell(tr, usd(r.net));
+    const nm = cell(tr, '', 'l wrap'); nm.append(document.createTextNode(r.name)); addLinks(nm, r.url, r.tk);
+    cell(tr, r.via, 'l wrap'); cell(tr, fInt(r.orders)); cell(tr, r.last ? fInt(r.last) : '—'); cell(tr, usd(r.net));
   });
 
   dash.draw('checks', (ol) => {
