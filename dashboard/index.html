@@ -402,8 +402,8 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
     <h2>素材表现（按广告名称汇总）</h2>
     <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格按单次加购成本从低到高排序，没有加购的素材排在后面；花费不足 $50 的素材样本太小，统一排在表格末尾。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
     <div class="p16-card" id="creative-map">
-      <h3>素材象限：吸引力（CTR）× 承接力（加购率）</h3>
-      <p class="p16-sub">仅显示进站 ≥ 10 且加购率不超过 100% 的素材，圆点大小代表花费，标注了花费最高的 6 条。</p>
+      <h3>素材象限：吸引力（CTR）× 单次加购成本</h3>
+      <p class="p16-sub">仅显示花费 ≥ $50 且有加购的素材；纵轴为对数刻度，越靠上单次加购成本越低，越靠右 CTR 越高，右上角是又吸引人又便宜的素材。圆点大小代表花费，标注了花费最高的 6 条。</p>
       <div class="p16-chart" data-draw="scatter" data-source="creatives"></div>
     </div>
     <div class="p16-tablewrap">
@@ -447,7 +447,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="campaigns">
     <h2>Meta P16 专投 Campaign</h2>
-    <p class="p16-sub">上层 Lead 和 Traffic 目标的 Campaign 主要在站外收集线索或带量，进站和加购本来就低，不宜和 Purchase 目标的 Campaign 直接比较。</p>
+    <p class="p16-sub">上层 Lead 和 Traffic 目标的 Campaign 主要在站外收集线索或带量，进站和加购本来就低，不宜和 Purchase 目标的 Campaign 直接比较。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="campaigns" data-row-key="campaign_name">
         <thead><tr>
@@ -460,6 +460,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="cpc">CPC</th>
           <th data-field="sessions">进站</th>
           <th data-field="atc_rate">加购率</th>
+          <th data-field="cost_per_atc">单次加购成本</th>
           <th data-field="orders_attr">P16 归因订单</th>
           <th data-field="revenue_attr">P16 归因营收</th>
           <th data-field="other_revenue">带动其他无氧</th>
@@ -471,6 +472,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="google">
     <h2>Google P16 专投 Campaign</h2>
+    <p class="p16-sub">单次加购成本 = 花费 ÷ 加购会话。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="google_p16" data-row-key="campaign_name">
         <thead><tr>
@@ -480,6 +482,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="clicks">点击</th>
           <th data-field="sessions">进站</th>
           <th data-field="atc">加购（会话）</th>
+          <th data-field="cost_per_atc">单次加购成本</th>
           <th data-field="checkout">结账（会话）</th>
           <th data-field="atc_events">加购（事件）</th>
           <th data-field="ic_events">结账（事件）</th>
@@ -734,7 +737,7 @@ const wyGroup = (rows, keyFn, init, fields) => {
 
 dash.calc('campaigns', {
   title: 'Meta P16 专投 Campaign 汇总',
-  description: '把 Meta P16 专投广告按 Campaign 汇总，并算出 CTR、CPC、加购率。',
+  description: '把 Meta P16 专投广告按 Campaign 汇总，并算出 CTR、CPC、加购率与单次加购成本。',
   inputs: ['meta_ads'],
   fn: (metaAds) => {
     const n = (v) => (v == null || v === '' ? 0 : Number(v));
@@ -747,7 +750,7 @@ dash.calc('campaigns', {
     }
     return [...by.values()].map((o) => ({
       ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_revenue: rd(o.other_revenue, 2),
-      ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null,
+      ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null,
     })).sort((a, b) => b.spend - a.spend);
   },
 });
@@ -1202,26 +1205,27 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
       el.append(p);
       return;
     }
-    const pts = c.data.filter((r) => (r.sessions || 0) >= 10 && r.ctr != null && r.atc_rate != null && r.atc_rate <= 1);
+    const pts = c.data.filter((r) => (r.spend || 0) >= 50 && r.ctr != null && r.cost_per_atc != null);
     const W = Math.max(280, el.clientWidth || 600), H = 320;
     const m = { top: 16, right: 16, bottom: 40, left: 52 };
     const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('role', 'img').attr('aria-label', 'P16 素材的 CTR 与加购率散点图，圆点大小代表花费');
+      .attr('role', 'img').attr('aria-label', 'P16 素材的 CTR 与单次加购成本散点图，圆点大小代表花费');
     const x = d3.scaleLinear().domain([0, (d3.max(pts, (p) => p.ctr) || 0.05) * 1.1]).nice().range([m.left, W - m.right]);
-    const y = d3.scaleLinear().domain([0, (d3.max(pts, (p) => p.atc_rate) || 0.2) * 1.1]).nice().range([H - m.bottom, m.top]);
+    const y = d3.scaleLog().domain([(d3.min(pts, (p) => p.cost_per_atc) || 1) * 0.8, (d3.max(pts, (p) => p.cost_per_atc) || 100) * 1.25]).range([m.top, H - m.bottom]);
     const r = d3.scaleSqrt().domain([0, d3.max(pts, (p) => p.spend) || 1]).range([3, 18]);
-    svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)).tickFormat('')).call((g) => g.select('.domain').remove());
-    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('.0%'))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').remove());
+    const yt = [5, 10, 20, 50, 100, 200, 500].filter((v) => v >= y.domain()[0] && v <= y.domain()[1]);
+    svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).tickValues(yt).tickSize(-(W - m.left - m.right)).tickFormat('')).call((g) => g.select('.domain').remove());
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((v) => '$' + v)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').remove());
     svg.append('g').attr('transform', `translate(0,${H - m.bottom})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(W / 110))).tickFormat(d3.format('.1%')));
     svg.append('text').attr('x', W - m.right).attr('y', H - 6).attr('text-anchor', 'end').text('CTR（点击 ÷ 展示）');
-    svg.append('text').attr('x', m.left).attr('y', m.top - 4).attr('text-anchor', 'start').text('加购率（加购 ÷ 进站）');
+    svg.append('text').attr('x', m.left).attr('y', m.top - 4).attr('text-anchor', 'start').text('单次加购成本（越上越低）');
     const colorOf = (fmt) => ({ '图片': dash.colors[0], '视频': dash.colors[1], 'IG 帖子': dash.colors[2], '轮播': dash.colors[3] }[fmt] || dash.colors[4]);
     svg.append('g').selectAll('circle').data(pts.slice().sort((a, b) => b.spend - a.spend)).join('circle')
-      .attr('cx', (p) => x(p.ctr)).attr('cy', (p) => y(p.atc_rate)).attr('r', (p) => r(p.spend))
+      .attr('cx', (p) => x(p.ctr)).attr('cy', (p) => y(p.cost_per_atc)).attr('r', (p) => r(p.spend))
       .style('fill', (p) => colorOf(p.format)).style('fill-opacity', 0.55).style('stroke', (p) => colorOf(p.format));
     const top = pts.slice().sort((a, b) => b.spend - a.spend).slice(0, 6);
     svg.append('g').attr('class', 'p16-labels').selectAll('text').data(top).join('text')
-      .attr('x', (p) => x(p.ctr) + r(p.spend) + 3).attr('y', (p) => y(p.atc_rate) + 4)
+      .attr('x', (p) => x(p.ctr) + r(p.spend) + 3).attr('y', (p) => y(p.cost_per_atc) + 4)
       .attr('text-anchor', (p) => (x(p.ctr) > W * 0.7 ? 'end' : 'start'))
       .attr('dx', (p) => (x(p.ctr) > W * 0.7 ? -(2 * r(p.spend) + 6) : 0))
       .text((p) => short(p.ad_name).slice(0, 24));
@@ -1240,13 +1244,13 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
     const tip = document.createElement('div'); tip.className = 'p16-tip'; tip.hidden = true; el.append(tip);
     const line = (label, value) => { const d = document.createElement('div'); d.append(label + '：'); const b = document.createElement('b'); b.textContent = value; d.append(b); return d; };
     svg.append('g').selectAll('circle').data(pts).join('circle')
-      .attr('cx', (p) => x(p.ctr)).attr('cy', (p) => y(p.atc_rate)).attr('r', (p) => Math.max(10, r(p.spend)))
+      .attr('cx', (p) => x(p.ctr)).attr('cy', (p) => y(p.cost_per_atc)).attr('r', (p) => Math.max(10, r(p.spend)))
       .style('fill', 'transparent')
       .on('pointerenter pointermove', (ev, p) => {
         tip.replaceChildren();
         const h = document.createElement('div'); const hb = document.createElement('b'); hb.textContent = p.ad_name; h.append(hb); tip.append(h);
         tip.append(line('格式', p.format), line('花费', F.usd2(p.spend)), line('CTR', F.pct(p.ctr)), line('进站', F.num1(p.sessions)),
-          line('加购率', F.pct(p.atc_rate)), line('归因订单', F.num2(p.orders_attr)));
+          line('单次加购成本', F.usd2(p.cost_per_atc)), line('归因订单', F.num2(p.orders_attr)));
         tip.hidden = false;
         const [px, py] = d3.pointer(ev, el);
         const tw = tip.offsetWidth;
@@ -1272,11 +1276,11 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('campaigns-body', (tbody) => {
     const d = dash.data('campaigns');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 12); return; }
-    for (const r of d.data) {
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 13); return; }
+    for (const r of [...d.data].sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), pill(r.funnel), pill(r.objective), td(F.usd2(r.spend)), td(F.int(r.impressions)),
-        td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.atc_rate)),
+        td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.atc_rate)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
         td(F.usd(r.other_revenue), r.other_revenue > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
@@ -1325,11 +1329,12 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('google-body', (tbody) => {
     const d = dash.data('google_p16');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 12); return; }
-    for (const r of d.data) {
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 13); return; }
+    const withCpa = d.data.map((r) => ({ ...r, cost_per_atc: r.atc ? r.spend / r.atc : null }));
+    for (const r of withCpa.sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.int(r.clicks)),
-        td(F.num1(r.sessions)), td(F.num1(r.atc)), td(F.num1(r.checkout)), td(F.num1(r.atc_events)), td(F.num1(r.ic_events)),
+        td(F.num1(r.sessions)), td(F.num1(r.atc)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)), td(F.num1(r.checkout)), td(F.num1(r.atc_events)), td(F.num1(r.ic_events)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
         td(F.num2(r.other_units), r.other_units > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
