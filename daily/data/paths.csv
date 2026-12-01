@@ -216,7 +216,7 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7539692634287,6,6,2026-11-26 14:16,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/merach-adjustable-weight-bench-p18,6
 7539971784879,1,1,2026-11-16 17:46,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,/pages/sale,1
 7541458567343,1,2,2026-11-28 06:23,Facebook Ads,Paid Ads,,,,1
-7541458567343,2,2,2026-11-28 06:32,Google Search,Organic Search,,,/products/novarow-r50-air-resistance-rower,1
+7541458567343,2,2,2026-11-28 06:32,Google Search,Organic Search,,,/products/novarow-r50-air-resistance-rower,2
 7541645770927,1,1,2026-11-28 07:49,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,1
 7542955802799,1,3,2026-11-10 18:05,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
 7542955802799,2,3,2026-11-10 18:06,Google Search,Organic Search,,,/products/p14-adjustable-foldable-weight-bench,1
@@ -241,3 +241,84 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7546876887215,5,7,2026-11-27 16:59,Google Ads,Paid Ads,,,/products/all-in-one-angled-smith-machine-p16,2
 7546876887215,6,7,2026-11-27 17:28,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,1
 7546876887215,7,7,2026-11-29 14:32,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,4
+7548941926575,1,12,2026-11-19 06:44,Google Ads,Paid Ads,PMax_P16_MOF_US_20261102_Jiayi,,/products/all-in-one-angled-smith-machine-p16,1
+7548941926575,2,12,2026-11-19 07:15,chatgpt.com,AI Assistant,,,/,2
+7548941926575,3,12,2026-11-19 12:09,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/pages/sale,1
+7548941926575,4,12,2026-11-20 13:40,Google Ads,Paid Ads,PMax_P16_MOF_US_20261102_Jiayi,,/products/all-in-one-angled-smith-machine-p16,4
+7548941926575,5,12,2026-11-20 14:03,Klaviyo,Email & SMS,SMS welcome  #1,,/,1
+7548941926575,6,12,2026-11-21 10:23,Email,Email & SMS,,,/,1
+7548941926575,7,12,2026-11-21 10:35,chatgpt.com,AI Assistant,,,/,1
+7548941926575,8,12,2026-11-21 10:38,Klaviyo,Email & SMS,Verz Abandoned Checkout Email #1 - 8% Off,,/products/all-in-one-angled-smith-machine-p16,1
+7548941926575,9,12,2026-11-21 10:51,chatgpt.com,AI Assistant,,,/,1
+7548941926575,10,12,2026-11-23 08:19,Klaviyo,Email & SMS,LR |2026.11.21 | Favorable + W60 User Story SMS,,/pages/sale,2
+7548941926575,11,12,2026-11-29 08:13,Klaviyo,Email & SMS,LR | 2026.11.28 | Black Friday Weekend | Fitness Vibe | SMS,,/pages/sale,2
+7548941926575,12,12,2026-11-30 08:42,Klaviyo,Email & SMS,LR | 2026.11.29 | Cyber Weekend | Ends Tomorrow | SMS,,/pages/sale,2
+7549365354671,1,3,2026-11-03 13:41,Google Ads,Paid Ads,PMax-Rower-MagneticQuiet-RS3&R7-20260930-YJ,,/blogs/rowing-machines/air-vs-water-vs-magnetic-rowing-machine,2
+7549365354671,2,3,2026-11-10 09:19,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/,1
+7549365354671,3,3,2026-11-29 19:04,Klaviyo,Email & SMS,[Follow-up] LR | 2026.11.27 | Emotion | Black Friday | evening order reminder,,/pages/sale,1
+7549499113647,1,1,2026-11-30 10:32,Google Ads,Paid Ads,PMax_P16_MOF_US_20261102_Jiayi,,/collections/treadmills,1
+7551198593199,1,43,2026-11-02 11:28,Google Search,Organic Search,,,/pages/sale,3
+7551198593199,2,43,2026-11-16 14:18,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
+7551198593199,3,43,2026-11-16 14:19,bixgrow_affiliate,Affiliate,,,/collections/rowing-machines,4
+7551198593199,4,43,2026-11-16 14:22,Impact,Affiliate,Mimoni,,/,1
+7551198593199,5,43,2026-11-16 14:25,Impact,Affiliate,Revounts,,/,2
+7551198593199,6,43,2026-11-16 14:26,Impact,Affiliate,Simplycodes,,/,1
+7551198593199,7,43,2026-11-18 04:48,Google Search,Organic Search,,,/,1
+7551198593199,8,43,2026-11-19 03:26,Google Ads,Paid Ads,Products Type Search(Brand+Product&Product)-20260203-YJ,,/,1
+7551198593199,9,43,2026-11-19 03:28,Impact,Affiliate,"FlexOffers.com, LLC",,/,5
+7551198593199,10,43,2026-11-19 03:29,Impact,Affiliate,Simplycodes,,/,1
+7551198593199,11,43,2026-11-19 03:30,Impact,Affiliate,RetailMeNot.com,,/pages/sale,4
+7551198593199,12,43,2026-11-19 03:33,Impact,Affiliate,Mimoni,,/,3
+7551198593199,13,43,2026-11-19 17:19,Klaviyo,Email & SMS,Verz Abandoned Cart Email #2 - 8% Off,,/,1
+7551198593199,14,43,2026-11-20 02:38,Google Search,Organic Search,,,/,2
+7551198593199,15,43,2026-11-20 02:41,Impact,Affiliate,Seek & Score,,/,5
+7551198593199,16,43,2026-11-20 02:45,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,1
+7551198593199,17,43,2026-11-20 02:46,Impact,Affiliate,"FlexOffers.com, LLC",,/,4
+7551198593199,18,43,2026-11-22 07:50,Google Search,Organic Search,,,/,2
+7551198593199,19,43,2026-11-23 16:54,bixgrow_affiliate,Affiliate,,,/,1
+7551198593199,20,43,2026-11-23 16:54,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,6
+7551198593199,21,43,2026-11-23 16:59,Impact,Affiliate,Simplycodes,,/,1
+7551198593199,22,43,2026-11-23 17:01,Impact,Affiliate,LINKGAINS PTE.LTD.,,/products/all-in-one-angled-smith-machine-p16,2
+7551198593199,23,43,2026-11-23 17:02,Impact,Affiliate,RetailMeNot.com,,/,3
+7551198593199,24,43,2026-11-24 17:01,Google Search,Organic Search,,,/,4
+7551198593199,25,43,2026-11-27 16:13,Preciso,Paid Ads,{YOUR_CAMPAIGN_NAME},,/cart,1
+7551198593199,26,43,2026-11-27 16:21,Google Search,Organic Search,,,/,1
+7551198593199,27,43,2026-11-27 16:22,bixgrow_affiliate,Affiliate,,,/collections/training/,1
+7551198593199,28,43,2026-11-27 16:23,Google Search,Organic Search,,,/,1
+7551198593199,29,43,2026-11-27 16:25,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/pages/sale,1
+7551198593199,30,43,2026-11-27 16:26,bixgrow_affiliate,Affiliate,,,/,1
+7551198593199,31,43,2026-11-28 15:46,Google Search,Organic Search,,,/,1
+7551198593199,32,43,2026-11-28 15:46,Preciso,Paid Ads,{YOUR_CAMPAIGN_NAME},,/cart,1
+7551198593199,33,43,2026-11-29 15:07,Google Search,Organic Search,,,/,1
+7551198593199,34,43,2026-11-29 15:07,Preciso,Paid Ads,{YOUR_CAMPAIGN_NAME},,/cart,1
+7551198593199,35,43,2026-11-29 15:09,Google Search,Organic Search,,,/pages/newsletter,2
+7551198593199,36,43,2026-11-30 15:03,Impact,Affiliate,The Good Finds,,/,1
+7551198593199,37,43,2026-11-30 15:04,Google Search,Organic Search,,,/pages/newsletter,7
+7551198593199,38,43,2026-11-30 15:37,Klaviyo,Email & SMS,SMS welcome  #1,,/,1
+7551198593199,39,43,2026-11-30 15:47,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,1
+7551198593199,40,43,2026-11-30 16:49,Google Search,Organic Search,,,/collections/rowing-machines,2
+7551198593199,41,43,2026-11-30 17:12,Impact,Affiliate,SelectAware.com,,/,1
+7551198593199,42,43,2026-11-30 17:12,Impact,Affiliate,Wickfire,,/,1
+7551198593199,43,43,2026-11-30 17:13,Impact,Affiliate,Qurat ul Ain Abbas,,/,2
+7551291588783,1,2,2026-11-29 08:53,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,/products/merach-ultrawalk-w60-plus,1
+7551291588783,2,2,2026-11-29 08:56,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/,4
+7551725666479,1,12,2026-11-27 20:18,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,/pages/p16-all-in-one-angled-smith-machine,5
+7551725666479,2,12,2026-11-28 09:51,Facebook Ads,Paid Ads,Danni_US_261119_S29R2_MOF_Pur_BFCM_Sale,Image_S29R2_BFCM_Sale_1,/pages/sale,1
+7551725666479,3,12,2026-11-28 10:26,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,/pages/p16-all-in-one-angled-smith-machine,1
+7551725666479,4,12,2026-11-29 11:10,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,1
+7551725666479,5,12,2026-11-29 11:10,Google Search,Organic Search,,,/pages/p16-all-in-one-angled-smith-machine,2
+7551725666479,6,12,2026-11-29 12:59,Facebook Ads,Paid Ads,Winnie_US_260820_2510_MOF_Pur,Video_TK_2510_crazy.good.deals_260708_7660012964203859213,/products/merach-ab-trainer-dual-track-core-machine,1
+7551725666479,7,12,2026-11-29 18:59,Facebook Ads,Paid Ads,Danni_US_261119_S29R2_MOF_Pur_BFCM_Sale,Image_S29R2_BFCM_Sale_1,/pages/sale,1
+7551725666479,8,12,2026-11-30 17:20,Google Search,Organic Search,,,/,2
+7551725666479,9,12,2026-11-30 17:46,Impact,Affiliate,CouponMoto,,/,1
+7551725666479,10,12,2026-11-30 17:59,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,1
+7551725666479,11,12,2026-11-30 18:08,Google Search,Organic Search,,,/,1
+7551725666479,12,12,2026-11-30 18:18,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,1
+7551916376239,1,8,2026-11-29 12:20,DuckDuckGo,Organic Search,,,/pages/ultrawalk-w60-explore,1
+7551916376239,2,8,2026-11-29 12:41,Bing Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261020-YJ_bing,merachfit.com,/,1
+7551916376239,3,8,2026-11-29 12:41,Impact,Affiliate,RetailMeNot.com,,/,3
+7551916376239,4,8,2026-11-29 12:43,Impact,Affiliate,"Groupon, Inc",,/pages/sale,1
+7551916376239,5,8,2026-11-29 12:43,Impact,Affiliate,Ziff Davis - Offers.com,,/,3
+7551916376239,6,8,2026-11-29 12:43,Impact,Affiliate,Vision Star Marketing Group,,/,1
+7551916376239,7,8,2026-11-30 10:15,DuckDuckGo,Organic Search,,,/,3
+7551916376239,8,8,2026-11-30 12:21,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,2
