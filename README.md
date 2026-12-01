@@ -1,4 +1,4 @@
-# P16ads · MERACH 无氧系列广告看板
+# P16ads · MERACH 无氧系列看板
 
 ## 链接一览
 
