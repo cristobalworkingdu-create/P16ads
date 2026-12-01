@@ -127,6 +127,47 @@
     },
   });
 
+  dash.calc('touch_detail', {
+    title: '订单触点细分', description: '把触点类型再细分：付费广告按平台与广告类型（无氧专投、品牌词搜索、其他产品广告、大促 / 通用、未匹配到名称，与广告看板一致），EDM 按自动流程与群发，联盟按合作方，其他按来源；每行再细到具体 Campaign、素材或邮件。统计经过该触点的订单数与净销售额，以及作为最后一次触点的订单数与净销售额。',
+    inputs: ['touches', 'orders'],
+    fn: (touches, orders) => {
+      const on = new Map(orders.map((o) => [o.order_id, o]));
+      const PLAT = { 'Facebook Ads': 'Meta', 'Google Ads': 'Google', 'Bing Ads': 'Bing' };
+      const sub = (t) => {
+        const c = (t.campaign_name || '').trim();
+        if (t.touch_type === '付费广告') {
+          let typ;
+          if (!c || /[{}]/.test(c)) typ = '未匹配到名称';
+          else if (/P1[5-8]/.test(c)) typ = '无氧专投';
+          else if (/brand/i.test(c)) typ = '品牌词搜索';
+          else if (/(^|[^A-Za-z0-9])(P14|[RSTW]\d{2}|\d{4})(?![0-9])|rower|bike|cycling|treadmill|vibration|stepper|elliptical/i.test(c.replace(/[+&]/g, '_'))) typ = '其他产品广告';
+          else typ = '大促 / 通用';
+          return (PLAT[t.channel] || t.channel) + ' · ' + typ;
+        }
+        if (t.touch_type === 'EDM') return c ? (/flow|welcome|abandon|browse|post.?purchase|checkout|cart|win.?back|thank/i.test(c) ? '自动流程（欢迎、弃购、购后等）' : '群发 Campaign') : t.channel;
+        if (t.touch_type === '联盟') return t.channel + (c ? '：' + c : '');
+        return t.channel;
+      };
+      const detail = (t) => (t.touch_type === '付费广告' ? (t.campaign_name || '未记录 Campaign') + (t.ad_name ? ' · ' + t.ad_name : '') : (t.campaign_name || t.channel));
+      const by = new Map();
+      for (const t of touches) { if (!by.has(t.order_id)) by.set(t.order_id, []); by.get(t.order_id).push(t); }
+      const g = new Map();
+      for (const [oid, steps] of by) {
+        steps.sort((a, b) => N(a.step) - N(b.step));
+        const last = steps[steps.length - 1];
+        for (const t of steps) {
+          const s = sub(t), d = detail(t), k = t.touch_type + '|' + s + '|' + d;
+          if (!g.has(k)) g.set(k, { key: k, touch_type: t.touch_type, sub: s, detail: d, any: new Set(), last: new Set() });
+          const o = g.get(k); o.any.add(oid); if (t === last) o.last.add(oid);
+        }
+      }
+      const net = (ids) => +[...ids].reduce((a, i) => a + N((on.get(i) || {}).net), 0).toFixed(2);
+      const names = (ids) => [...ids].map((i) => (on.get(i) || {}).order_name || i).sort().join('、');
+      return [...g.values()].map((o) => ({ key: o.key, touch_type: o.touch_type, sub: o.sub, detail: o.detail,
+        orders_any: o.any.size, net_any: net(o.any), orders_any_list: names(o.any), orders_last: o.last.size, net_last: net(o.last), orders_last_list: names(o.last) }));
+    },
+  });
+
   dash.calc('kol_posts', {
     title: '达人内容逐条表现', description: '内容日历中已发布的每条达人内容及其播放与互动：TikTok 取 TikTok 后台数据（截至 11-26），Instagram、YouTube 为 11-30 网页抓取，Facebook 播放取达人合作管理表、互动为网页抓取。图文帖无播放，互动率留空；YouTube 无公开转发数，按赞与评计。互动率 =（赞 + 评 + 转）÷ 播放。',
     inputs: ['content_calendar'],

@@ -154,26 +154,47 @@
   });
 
   const hbars = (field) => (el) => {
-    const r = dash.data('touch_summary');
-    if (r.status === 'loading') return;
+    const r = dash.data('touch_summary'), dt = dash.data('touch_detail');
+    if (r.status === 'loading' || dt.status === 'loading') return;
     el.classList.remove('dash-skeleton'); el.replaceChildren();
     const h = document.createElement('p'); h.className = 'rv-muted'; h.style.margin = '0 0 4px';
-    h.textContent = field === 'orders_any' ? '经过该类触点的订单数' : '最后一次触点的类型';
+    h.textContent = field === 'orders_any' ? '经过该类触点的订单数（一单可经过多类触点）' : '最后一次触点（一单只计一次）';
     el.append(h);
     if (r.status !== 'ok' || !r.data.length) { const p = document.createElement('p'); p.textContent = '暂无数据。'; el.append(p); return; }
+    const netF = field === 'orders_any' ? 'net_any' : 'net_last', listF = field === 'orders_any' ? 'orders_any_list' : 'orders_last_list';
+    const det = dt.status === 'ok' ? dt.data.filter((x) => x[field] > 0) : [];
     const rows = [...r.data].filter((x) => x[field] > 0).sort((a, b) => b[field] - a[field]);
     const max = d3.max(rows, (x) => x[field]) || 1, tot = rows[0]?.orders_total || 1;
     for (const x of rows) {
-      const row = document.createElement('div'); row.className = 'rv-hrow';
+      const mine = det.filter((d) => d.touch_type === x.touch_type);
+      const ids = new Set(); for (const d of mine) for (const nm of d[listF].split('、')) if (nm) ids.add(nm);
+      const row = document.createElement('div'); row.className = 'rv-hrow rv-hrow-main';
       const l = document.createElement('span'); l.textContent = x.touch_type;
       const tr = document.createElement('div'); tr.className = 'rv-htrack';
-      const fl = document.createElement('div'); fl.className = 'rv-hfill'; fl.style.width = (x[field] / max * 100) + '%'; fl.style.background = x.touch_type === 'EDM' ? dash.colors[0] : 'var(--cds-chart-muted)';
+      const fl = document.createElement('div'); fl.className = 'rv-hfill'; fl.style.width = (x[field] / max * 100) + '%'; fl.style.background = tcol(x.touch_type);
       tr.append(fl);
       const v = document.createElement('span'); v.style.textAlign = 'right'; v.dataset.source = 'touch_summary'; v.dataset.field = field; v.dataset.where = 'touch_type=' + encodeURIComponent(x.touch_type);
-      v.textContent = fInt(x[field]) + ' 单';
+      v.textContent = fInt(x[field]) + ' 单' + (field === 'orders_last' ? ' · ' + usd(d3.sum(mine, (d) => d.net_last)) : '');
       row.append(l, tr, v); el.append(row);
+      const subs = d3.rollups(mine, (v2) => ({ items: v2, ids: new Set(v2.flatMap((d) => d[listF].split('、').filter(Boolean))) }), (d) => d.sub)
+        .map(([s, o]) => ({ s, items: o.items, n: o.ids.size, net: field === 'orders_last' ? d3.sum(o.items, (d) => d[netF]) : null }))
+        .sort((a, b) => b.n - a.n || (b.net || 0) - (a.net || 0));
+      for (const s of subs) {
+        const dd = document.createElement('details'); dd.className = 'rv-hsub';
+        const sm = document.createElement('summary');
+        const sl = document.createElement('span'); sl.textContent = s.s;
+        const st = document.createElement('div'); st.className = 'rv-htrack';
+        const sf = document.createElement('div'); sf.className = 'rv-hfill'; sf.style.width = (s.n / max * 100) + '%'; sf.style.background = tcol(x.touch_type); sf.style.opacity = '0.5'; st.append(sf);
+        const sv = document.createElement('span'); sv.className = 'rv-muted'; sv.style.textAlign = 'right'; sv.textContent = fInt(s.n) + ' 单' + (s.net != null ? ' · ' + usd(s.net) : '');
+        sm.append(sl, st, sv); dd.append(sm);
+        const ul = document.createElement('ul');
+        for (const it of [...s.items].sort((a, b) => b[field] - a[field])) {
+          const li = document.createElement('li'); li.textContent = it.detail + '（' + it[field] + ' 单：' + it[listF] + '）'; ul.append(li);
+        }
+        dd.append(ul); el.append(dd);
+      }
     }
-    const n = document.createElement('p'); n.className = 'rv-muted'; n.style.margin = '6px 0 0'; n.textContent = '共 ' + fInt(tot) + ' 单系列订单。'; el.append(n);
+    const n = document.createElement('p'); n.className = 'rv-muted'; n.style.margin = '6px 0 0'; n.textContent = '共 ' + fInt(tot) + ' 单系列订单。付费广告按平台与广告类型细分，EDM 按自动流程与群发，联盟按合作方；点开细分可看到具体 Campaign、素材或邮件及对应订单。'; el.append(n);
   };
   dash.draw('touch-any', hbars('orders_any'));
   dash.draw('touch-last', hbars('orders_last'));

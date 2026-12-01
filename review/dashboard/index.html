@@ -53,8 +53,14 @@
 .rv-win div { background: color-mix(in srgb, var(--color-fg) 4%, transparent); border-radius: 6px; padding: 6px 8px; }
 .rv-win b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 18px; display: block; }
 .rv-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--cds-gap-lg); }
-.rv-hbars { display: grid; gap: 8px; font-size: 13px; }
-.rv-hrow { display: grid; grid-template-columns: 110px 1fr 70px; gap: 8px; align-items: center; }
+.rv-hbars { display: grid; gap: 8px; font-size: 13px; align-content: start; }
+.rv-hrow-main > span:first-child { font-weight: 600; }
+.rv-hsub > summary { display: grid; grid-template-columns: var(--rv-hcols, 150px 1fr 120px); gap: 8px; align-items: center; cursor: pointer; list-style: none; padding-left: 12px; font-size: 12px; color: var(--color-fg-muted); }
+.rv-hsub > summary::-webkit-details-marker { display: none; }
+.rv-hsub > summary > span:first-child::before { content: "▸ "; }
+.rv-hsub[open] > summary > span:first-child::before { content: "▾ "; }
+.rv-hsub ul { margin: 4px 0 6px 28px; padding: 0; font-size: 12px; line-height: 1.6; color: var(--color-fg-muted); overflow-wrap: anywhere; }
+.rv-hrow { display: grid; grid-template-columns: var(--rv-hcols, 150px 1fr 120px); gap: 8px; align-items: center; }
 .rv-htrack { height: 12px; background: color-mix(in srgb, var(--color-fg) 6%, transparent); border-radius: 3px; overflow: hidden; }
 .rv-hfill { height: 100%; border-radius: 3px; }
 .rv-orders { display: grid; gap: 6px; font-size: 12px; }
@@ -216,8 +222,8 @@ details.rv-more summary { cursor: pointer; font-size: 13px; color: var(--color-f
     <p class="rv-summary">本期 <span data-draw="fact" data-k="orders_total" data-source="facts" data-field="orders_total" data-row="0">—</span> 单系列订单中，<span data-draw="fact" data-k="touch_ads" data-source="facts" data-field="touch_ads" data-row="0">—</span> 单经过付费广告，<span data-draw="fact" data-k="edm_orders" data-source="facts" data-field="edm_orders" data-row="0">—</span> 单经过 EDM，<span data-draw="fact" data-k="orders_affiliate" data-source="facts" data-field="orders_affiliate" data-row="0">—</span> 单经过联盟（未登记在内容日历）；经过社媒、达人内容的订单分别只有 <span data-draw="fact" data-k="touch_social" data-source="facts" data-field="touch_social" data-row="0">—</span> 单和 <span data-draw="fact" data-k="touch_kol" data-source="facts" data-field="touch_kol" data-row="0">—</span> 单。</p>
     <p class="rv-sub">每一单系列订单在 Convbox 中记录的下单前触点。左图为经过该类触点的订单数，右图为最后一次触点的类型。展开每一单的触点路径，可看到每个触点的具体内容：广告的系列与素材、EDM 的邮件名、联盟的合作方等。</p>
     <div class="rv-two">
-      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary"></div></div>
-      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-last" data-source="touch_summary"></div></div>
+      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-any" data-source="touch_summary touch_detail"></div></div>
+      <div class="rv-card"><div class="rv-hbars dash-skeleton" data-draw="touch-last" data-source="touch_summary touch_detail"></div></div>
     </div>
     <details class="rv-more">
       <summary>查看每一单的触点路径</summary>
