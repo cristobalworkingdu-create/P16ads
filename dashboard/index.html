@@ -400,7 +400,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="creatives">
     <h2>素材表现（按广告名称汇总）</h2>
-    <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格按加购率从高到低排序。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
+    <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格按单次加购成本从低到高排序，没有加购的素材排在最后。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
     <div class="p16-card" id="creative-map">
       <h3>素材象限：吸引力（CTR）× 承接力（加购率）</h3>
       <p class="p16-sub">仅显示进站 ≥ 10 且加购率不超过 100% 的素材，圆点大小代表花费，标注了花费最高的 6 条。</p>
@@ -419,6 +419,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="sessions">进站</th>
           <th data-field="visit_rate">进站率</th>
           <th data-field="atc_rate">加购率</th>
+          <th data-field="cost_per_atc">单次加购成本</th>
           <th data-field="orders_attr">P16 归因订单</th>
           <th data-field="revenue_attr">P16 归因营收</th>
           <th data-field="other_revenue">带动其他无氧</th>
@@ -753,7 +754,7 @@ dash.calc('campaigns', {
 
 dash.calc('creatives', {
   title: '素材汇总',
-  description: '把 Meta P16 专投广告按广告名称（素材）汇总，跨 Campaign 合并，并算出 CTR、CPC、进站率、加购率。',
+  description: '把 Meta P16 专投广告按广告名称（素材）汇总，跨 Campaign 合并，并算出 CTR、CPC、进站率、加购率与单次加购成本。',
   inputs: ['meta_ads'],
   fn: (metaAds) => {
     const n = (v) => (v == null || v === '' ? 0 : Number(v));
@@ -770,7 +771,7 @@ dash.calc('creatives', {
     return [...by.values()].map(({ _top, ad_ids, ...o }) => ({
       ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), checkout: rd(o.checkout, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_revenue: rd(o.other_revenue, 2),
       ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null,
-      visit_rate: o.clicks ? rd(o.sessions / o.clicks, 4) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null,
+      visit_rate: o.clicks ? rd(o.sessions / o.clicks, 4) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null,
     })).sort((a, b) => b.spend - a.spend);
   },
 });
@@ -1285,7 +1286,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('creatives-body', (tbody) => {
     const d = dash.data('creatives');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 13); return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
     const safe = (u) => (typeof u === 'string' && /^https:\/\/(www\.facebook\.com|www\.instagram\.com)\//.test(u) ? u : '');
     const links = (r) => {
       const c = document.createElement('td'); c.className = 'p16-text p16-links';
@@ -1297,11 +1298,11 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
       if (!c.childNodes.length) c.textContent = '—';
       return c;
     };
-    const rows = [...d.data].sort((x, y) => (y.atc_rate ?? -1) - (x.atc_rate ?? -1) || (y.sessions || 0) - (x.sessions || 0));
+    const rows = [...d.data].sort((x, y) => (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0));
     for (const r of rows) {
       const tr = document.createElement('tr');
       tr.append(td(r.ad_name, 'p16-name'), links(r), pill(r.format), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.pct(r.ctr)),
-        td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.visit_rate)), td(F.pct(r.atc_rate)),
+        td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.visit_rate)), td(F.pct(r.atc_rate)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
         td(F.usd(r.other_revenue), r.other_revenue > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
