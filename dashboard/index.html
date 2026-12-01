@@ -349,55 +349,6 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
     <div class="p16-tablewrap" data-draw="heatmap" data-source="matrix"></div>
   </section>
 
-  <section class="p16-section" id="audiences">
-    <h2>人群表现</h2>
-    <p class="p16-sub">按 Ad Set 的定向归类。兴趣标签来自 Meta Ad Set 设置；再营销为自定义受众，兴趣标签表中不记录，需在 Meta 后台查看具体受众包。</p>
-    <div class="p16-two">
-      <div class="p16-card" id="audience-cost">
-        <h3>各类人群的单次加购成本</h3>
-        <p class="p16-sub">只统计以 Purchase 为目标的 Campaign。条形越短越好，右侧为花费与加购率。各类人群用的素材不同，差异里也包含素材本身的影响；人群之间的对比以右侧同条件测试为准。</p>
-        <div class="p16-bars" data-draw="audience-bars" data-source="audiences"></div>
-      </div>
-      <div class="p16-card" id="audience-tests">
-        <h3>两组同条件人群测试</h3>
-        <p class="p16-sub">中层视频 Campaign C / D / E 用同一批素材测试宽泛、健身内容、力量训练三组人群；11 月 6 日起的 ABO 自制视频测试宽泛、健身房品牌、CrossFit 三组，每组 $30/天。</p>
-        <div class="p16-tablewrap">
-          <table class="p16-table" data-source="audience_tests" data-row-key="test,adset_name">
-            <thead><tr>
-              <th class="p16-text" data-field="test">测试</th>
-              <th class="p16-text" data-field="audience">人群</th>
-              <th data-field="spend">花费</th>
-              <th data-field="ctr">CTR</th>
-              <th data-field="sessions">进站</th>
-              <th data-field="atc_rate">加购率</th>
-              <th data-field="cost_per_atc">单次加购成本</th>
-            </tr></thead>
-            <tbody data-draw="tests-body"></tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-    <div class="p16-tablewrap">
-      <table class="p16-table" data-source="adsets" data-row-key="adset_name">
-        <thead><tr>
-          <th data-field="adset_name">Ad Set</th>
-          <th class="p16-text" data-field="audience">人群类型</th>
-          <th class="p16-text" data-field="interests">兴趣标签 / 受众</th>
-          <th data-field="spend">花费</th>
-          <th data-field="impressions">展示</th>
-          <th data-field="ctr">CTR</th>
-          <th data-field="cpc">CPC</th>
-          <th data-field="sessions">进站</th>
-          <th data-field="atc_rate">加购率</th>
-          <th data-field="cost_per_atc">单次加购成本</th>
-          <th data-field="orders_attr">P16 归因订单</th>
-          <th data-field="other_revenue">带动其他无氧</th>
-        </tr></thead>
-        <tbody data-draw="adsets-body"></tbody>
-      </table>
-    </div>
-  </section>
-
   <section class="p16-section" id="creatives">
     <h2>素材表现（按广告名称汇总）</h2>
     <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格按单次加购成本从低到高排序，没有加购的素材排在后面；花费不足 $50 的素材样本太小，统一排在表格末尾。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
@@ -491,6 +442,55 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="other_units">带动其他无氧（件）</th>
         </tr></thead>
         <tbody data-draw="google-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="p16-section" id="audiences">
+    <h2>人群表现</h2>
+    <p class="p16-sub">按 Ad Set 的定向归类。兴趣标签来自 Meta Ad Set 设置；再营销为自定义受众，兴趣标签表中不记录，需在 Meta 后台查看具体受众包。</p>
+    <div class="p16-two">
+      <div class="p16-card" id="audience-cost">
+        <h3>各类人群的单次加购成本</h3>
+        <p class="p16-sub">只统计以 Purchase 为目标的 Campaign。条形越短越好，右侧为花费与加购率。各类人群用的素材不同，差异里也包含素材本身的影响；人群之间的对比以右侧同条件测试为准。</p>
+        <div class="p16-bars" data-draw="audience-bars" data-source="audiences"></div>
+      </div>
+      <div class="p16-card" id="audience-tests">
+        <h3>两组同条件人群测试</h3>
+        <p class="p16-sub">中层视频 Campaign C / D / E 用同一批素材测试宽泛、健身内容、力量训练三组人群；11 月 6 日起的 ABO 自制视频测试宽泛、健身房品牌、CrossFit 三组，每组 $30/天。</p>
+        <div class="p16-tablewrap">
+          <table class="p16-table" data-source="audience_tests" data-row-key="test,adset_name">
+            <thead><tr>
+              <th class="p16-text" data-field="test">测试</th>
+              <th class="p16-text" data-field="audience">人群</th>
+              <th data-field="spend">花费</th>
+              <th data-field="ctr">CTR</th>
+              <th data-field="sessions">进站</th>
+              <th data-field="atc_rate">加购率</th>
+              <th data-field="cost_per_atc">单次加购成本</th>
+            </tr></thead>
+            <tbody data-draw="tests-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="p16-tablewrap">
+      <table class="p16-table" data-source="adsets" data-row-key="adset_name">
+        <thead><tr>
+          <th data-field="adset_name">Ad Set</th>
+          <th class="p16-text" data-field="audience">人群类型</th>
+          <th class="p16-text" data-field="interests">兴趣标签 / 受众</th>
+          <th data-field="spend">花费</th>
+          <th data-field="impressions">展示</th>
+          <th data-field="ctr">CTR</th>
+          <th data-field="cpc">CPC</th>
+          <th data-field="sessions">进站</th>
+          <th data-field="atc_rate">加购率</th>
+          <th data-field="cost_per_atc">单次加购成本</th>
+          <th data-field="orders_attr">P16 归因订单</th>
+          <th data-field="other_revenue">带动其他无氧</th>
+        </tr></thead>
+        <tbody data-draw="adsets-body"></tbody>
       </table>
     </div>
   </section>
