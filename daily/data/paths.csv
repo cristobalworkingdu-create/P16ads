@@ -329,16 +329,25 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7551916376239,6,8,2026-11-29 12:43,Impact,Affiliate,Vision Star Marketing Group,,/,1
 7551916376239,7,8,2026-11-30 10:15,DuckDuckGo,Organic Search,,,/,3
 7551916376239,8,8,2026-11-30 12:21,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,2
-7555868983471,1,13,2026-11-12 21:04,Facebook Ads,Paid Ads,p16_abo_tkugc_20261106,,/pages/p16-all-in-one-angled-smith-machine,1
-7555868983471,2,13,2026-11-19 19:21,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/vibration-plate-with-ems,1
-7555868983471,3,13,2026-11-20 17:38,Facebook Ads,Paid Ads,Remi_US_20260904_T27_MOF_ASC_MenGym,Video_T27_tk_100proofflowfitness_260624_7655014334728391949,/pages/ultrawalk-w60-explore,1
-7555868983471,4,13,2026-11-20 18:18,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,/products/merach-ultrawalk-w60-plus,1
-7555868983471,5,13,2026-11-22 08:59,Facebook Ads,Paid Ads,Winnie_US_261117_R11B4_MOF_Pur_Strength,Video_R11B4_INS_brady.ifbbpro_261102_JP250518-05-01,/products/novarow-r50-air-resistance-rower,1
-7555868983471,6,13,2026-11-26 20:04,Facebook Ads,Paid Ads,Danni_US_251203_S19B1_PUR_TKvideo,S19_TK_fitreadywithsteff_250922,/products/s23-recumbent-exercise-bike-with-resistance-bands,1
-7555868983471,7,13,2026-11-28 18:54,track123,Other Sources,track123-tracking-page-campaign,,/apps/track123,1
-7555868983471,8,13,2026-11-28 22:36,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/t12-pro-foldable-treadmill-with-15-auto-incline,5
-7555868983471,9,13,2026-11-29 18:44,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,/products/novarow-rs3-magnetic-rowing-machine,2
-7555868983471,10,13,2026-11-29 21:20,Facebook Ads,Paid Ads,Danni_US_251203_S19B1_PUR_TKvideo,S19_TK_fitreadywithsteff_250922,/products/s19-pro-home-recumbent-bike,1
-7555868983471,11,13,2026-11-29 22:27,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,/products/novarow-rs3-magnetic-rowing-machine,1
-7555868983471,12,13,2026-11-30 07:05,track123,Other Sources,track123-tracking-page-campaign,,/apps/track123,1
-7555868983471,13,13,2026-12-01 09:30,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,/pages/p16-all-in-one-angled-smith-machine,2
+7555868983471,1,15,2026-11-07 14:02,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,/pages/p16-all-in-one-angled-smith-machine,4
+7555868983471,2,15,2026-11-09 20:22,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_Broad_20261106,/pages/p16-all-in-one-angled-smith-machine,2
+7555868983471,3,15,2026-11-14 07:19,Klaviyo,Email & SMS,LR | 2026.11.13 | Smart & Useful | Black Friday Gift Guide,,/pages/contact-us,1
+7555868983471,4,15,2026-11-19 19:21,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/vibration-plate-with-ems,1
+7555868983471,5,15,2026-11-20 17:38,Facebook Ads,Paid Ads,Remi_US_20260904_T27_MOF_ASC_MenGym,Video_T27_tk_100proofflowfitness_260624_7655014334728391949,/pages/ultrawalk-w60-explore,1
+7555868983471,6,15,2026-11-20 18:18,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,/products/merach-ultrawalk-w60-plus,1
+7555868983471,7,15,2026-11-22 08:59,Facebook Ads,Paid Ads,Winnie_US_261117_R11B4_MOF_Pur_Strength,Video_R11B4_INS_brady.ifbbpro_261102_JP250518-05-01,/products/novarow-r50-air-resistance-rower,1
+7555868983471,8,15,2026-11-26 20:04,Facebook Ads,Paid Ads,Danni_US_251203_S19B1_PUR_TKvideo,S19_TK_fitreadywithsteff_250922,/products/s23-recumbent-exercise-bike-with-resistance-bands,1
+7555868983471,9,15,2026-11-28 18:54,track123,Other Sources,track123-tracking-page-campaign,,/apps/track123,1
+7555868983471,10,15,2026-11-28 22:36,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/t12-pro-foldable-treadmill-with-15-auto-incline,5
+7555868983471,11,15,2026-11-29 18:44,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,/products/novarow-rs3-magnetic-rowing-machine,2
+7555868983471,12,15,2026-11-29 21:20,Facebook Ads,Paid Ads,Danni_US_251203_S19B1_PUR_TKvideo,S19_TK_fitreadywithsteff_250922,/products/s19-pro-home-recumbent-bike,1
+7555868983471,13,15,2026-11-29 22:27,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,/products/novarow-rs3-magnetic-rowing-machine,1
+7555868983471,14,15,2026-11-30 07:05,track123,Other Sources,track123-tracking-page-campaign,,/apps/track123,1
+7555868983471,15,15,2026-12-01 09:30,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,/pages/p16-all-in-one-angled-smith-machine,2
+7556721049775,1,3,2026-11-18 04:44,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,/pages/p16-all-in-one-angled-smith-machine,3
+7556721049775,2,3,2026-11-18 10:03,Facebook Ads,Paid Ads,Lyfi_US_260617_T27_MOF_creativetest,video_T27_TK_100proofflowfitness_260615_7651648123269336334,/products/merach-ultrawalk-w60-plus,1
+7556721049775,3,3,2026-12-02 05:07,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,/pages/p16-all-in-one-angled-smith-machine,2
+7557169316015,1,4,2026-11-18 04:44,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,/pages/p16-all-in-one-angled-smith-machine,3
+7557169316015,2,4,2026-11-18 10:03,Facebook Ads,Paid Ads,Lyfi_US_260617_T27_MOF_creativetest,video_T27_TK_100proofflowfitness_260615_7651648123269336334,/products/merach-ultrawalk-w60-plus,1
+7557169316015,3,4,2026-12-02 05:07,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,/pages/p16-all-in-one-angled-smith-machine,3
+7557169316015,4,4,2026-12-02 09:03,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,/pages/p16-all-in-one-angled-smith-machine,1
