@@ -1,256 +1,396 @@
 channel,date,campaign_name,spu,spend,impressions,clicks
 Google Ads,2026-10-20,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-20,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-20,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-20,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-20,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-20,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-20,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-20,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-21,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-21,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-21,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-22,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-22,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-22,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-23,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-23,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-23,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-24,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-24,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-24,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-25,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-25,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-25,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-26,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-26,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-26,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-27,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-27,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-27,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-28,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-28,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-28,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-29,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-29,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-29,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-30,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-30,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-30,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-31,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-10-31,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-10-31,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-01,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-01,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-01,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-02,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,38.86,4057,76
 Google Ads,2026-11-02,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,126.61,8333,55
+Google Ads,2026-11-02,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-02,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-02,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-02,PMax_P16_MOF_US_20261102_Jiayi,P16,17.26,946,8
 Google Ads,2026-11-02,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.46,2,1
 Google Ads,2026-11-02,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,17,0
 Google Ads,2026-11-03,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,129.78,12282,243
 Google Ads,2026-11-03,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,162.95,11283,54
+Google Ads,2026-11-03,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-03,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-03,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-03,PMax_P16_MOF_US_20261102_Jiayi,P16,140.88,6186,70
 Google Ads,2026-11-03,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,10.47,19,6
 Google Ads,2026-11-03,Search_P16_MOF_General_US_20261102_Jiayi,P16,239.98,1845,66
 Google Ads,2026-11-04,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,85.56,5402,194
 Google Ads,2026-11-04,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,144.85,7399,36
+Google Ads,2026-11-04,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-04,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-04,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-04,PMax_P16_MOF_US_20261102_Jiayi,P16,156.22,2393,60
 Google Ads,2026-11-04,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,4.88,15,5
 Google Ads,2026-11-04,Search_P16_MOF_General_US_20261102_Jiayi,P16,144.53,808,40
 Google Ads,2026-11-05,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,83.61,8437,235
 Google Ads,2026-11-05,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,144.85,6254,34
+Google Ads,2026-11-05,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-05,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-05,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-05,PMax_P16_MOF_US_20261102_Jiayi,P16,30.33,170,9
 Google Ads,2026-11-05,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,16.92,32,10
 Google Ads,2026-11-05,Search_P16_MOF_General_US_20261102_Jiayi,P16,124.5,409,28
 Google Ads,2026-11-06,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,79.73,8017,238
 Google Ads,2026-11-06,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,122.21,5778,33
+Google Ads,2026-11-06,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-06,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-06,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-06,PMax_P16_MOF_US_20261102_Jiayi,P16,182.14,4447,123
 Google Ads,2026-11-06,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,47.71,55,20
 Google Ads,2026-11-06,Search_P16_MOF_General_US_20261102_Jiayi,P16,99.0,978,31
 Google Ads,2026-11-07,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,90.56,6016,239
 Google Ads,2026-11-07,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,169.36,7746,57
+Google Ads,2026-11-07,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-07,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-07,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-07,PMax_P16_MOF_US_20261102_Jiayi,P16,109.39,3387,88
 Google Ads,2026-11-07,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,28.31,35,12
 Google Ads,2026-11-07,Search_P16_MOF_General_US_20261102_Jiayi,P16,21.81,93,6
 Google Ads,2026-11-08,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,89.61,9419,287
 Google Ads,2026-11-08,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,148.97,7587,58
+Google Ads,2026-11-08,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-08,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-08,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-08,PMax_P16_MOF_US_20261102_Jiayi,P16,113.43,4794,155
 Google Ads,2026-11-08,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,43.58,46,13
 Google Ads,2026-11-08,Search_P16_MOF_General_US_20261102_Jiayi,P16,39.25,128,5
 Google Ads,2026-11-09,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,51.42,6127,176
 Google Ads,2026-11-09,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,64.25,3200,26
+Google Ads,2026-11-09,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-09,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-09,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-09,PMax_P16_MOF_US_20261102_Jiayi,P16,101.01,5291,138
 Google Ads,2026-11-09,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,9.67,37,4
 Google Ads,2026-11-09,Search_P16_MOF_General_US_20261102_Jiayi,P16,15.73,222,7
 Google Ads,2026-11-10,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,46.07,5943,147
 Google Ads,2026-11-10,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,66.51,3196,17
+Google Ads,2026-11-10,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-10,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-10,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-10,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-10,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-10,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-11,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,42.65,4288,139
 Google Ads,2026-11-11,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,65.48,2619,10
+Google Ads,2026-11-11,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-11,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-11,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-11,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-11,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-11,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-12,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,43.77,3735,132
 Google Ads,2026-11-12,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,64.98,2938,15
+Google Ads,2026-11-12,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-12,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-12,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-12,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-12,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-12,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-13,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,42.75,4590,131
 Google Ads,2026-11-13,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,65.44,2478,16
+Google Ads,2026-11-13,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-13,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-13,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-13,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-13,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-13,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-14,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,44.74,5918,148
 Google Ads,2026-11-14,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,65.27,2493,6
+Google Ads,2026-11-14,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-14,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-14,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-14,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-14,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-14,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-15,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,45.76,4345,140
 Google Ads,2026-11-15,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,64.97,2404,10
+Google Ads,2026-11-15,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-15,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-15,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-15,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-15,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-15,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-16,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,43.15,4104,147
 Google Ads,2026-11-16,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,66.03,2480,13
+Google Ads,2026-11-16,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-16,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-16,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-16,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-16,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-16,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-17,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,42.22,5063,130
 Google Ads,2026-11-17,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,63.64,2428,6
+Google Ads,2026-11-17,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-17,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-17,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-17,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-17,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-17,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-18,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,42.73,3560,89
 Google Ads,2026-11-18,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,63.47,2194,4
+Google Ads,2026-11-18,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-18,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-18,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-18,PMax_P16_MOF_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-18,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-18,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-19,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.96,5467,24
 Google Ads,2026-11-19,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,64.5,2210,9
+Google Ads,2026-11-19,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-19,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-19,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-19,PMax_P16_MOF_US_20261102_Jiayi,P16,102.75,5741,202
 Google Ads,2026-11-19,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-19,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-20,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,41.86,6024,45
 Google Ads,2026-11-20,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,63.34,1861,10
+Google Ads,2026-11-20,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-20,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-20,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-20,PMax_P16_MOF_US_20261102_Jiayi,P16,99.39,6583,140
 Google Ads,2026-11-20,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-20,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-21,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,42.99,3561,61
 Google Ads,2026-11-21,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,65.33,2045,11
+Google Ads,2026-11-21,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-21,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-21,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-21,PMax_P16_MOF_US_20261102_Jiayi,P16,103.21,3779,136
 Google Ads,2026-11-21,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-21,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-22,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,41.72,3229,88
 Google Ads,2026-11-22,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,64.51,2220,14
+Google Ads,2026-11-22,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-22,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-22,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-22,PMax_P16_MOF_US_20261102_Jiayi,P16,102.03,4151,45
 Google Ads,2026-11-22,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-22,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-23,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,47.33,3729,117
 Google Ads,2026-11-23,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,59.59,2027,5
+Google Ads,2026-11-23,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-23,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-23,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-23,PMax_P16_MOF_US_20261102_Jiayi,P16,114.08,1324,48
 Google Ads,2026-11-23,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-23,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-24,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,43.96,2332,87
-Google Ads,2026-11-24,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,61.98,2173,6
+Google Ads,2026-11-24,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,61.96,2172,6
+Google Ads,2026-11-24,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-24,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-24,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-24,PMax_P16_MOF_US_20261102_Jiayi,P16,94.82,2999,59
 Google Ads,2026-11-24,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-24,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-25,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.81,3254,88
 Google Ads,2026-11-25,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,61.88,1998,4
+Google Ads,2026-11-25,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-25,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-25,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-25,PMax_P16_MOF_US_20261102_Jiayi,P16,98.79,1827,43
 Google Ads,2026-11-25,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-25,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-26,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,38.71,3710,93
 Google Ads,2026-11-26,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,61.35,1823,0
+Google Ads,2026-11-26,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-26,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-26,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-26,PMax_P16_MOF_US_20261102_Jiayi,P16,90.26,2191,68
 Google Ads,2026-11-26,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-26,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-27,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,38.02,2544,91
-Google Ads,2026-11-27,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,63.32,1662,4
+Google Ads,2026-11-27,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,63.2,1661,4
+Google Ads,2026-11-27,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-27,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-27,PLA_P16_MOF_US_20261128_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-27,PMax_P16_MOF_US_20261102_Jiayi,P16,88.54,1128,51
 Google Ads,2026-11-27,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-27,Search_P16_MOF_General_US_20261102_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-28,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,37.3,1957,81
 Google Ads,2026-11-28,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,61.23,1455,1
+Google Ads,2026-11-28,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-28,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-28,PLA_P16_MOF_US_20261128_Jiayi,P16,109.79,3459,30
 Google Ads,2026-11-28,PMax_P16_MOF_US_20261102_Jiayi,P16,79.33,1347,41
 Google Ads,2026-11-28,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,15.0,38,7
 Google Ads,2026-11-28,Search_P16_MOF_General_US_20261102_Jiayi,P16,28.06,288,9
 Google Ads,2026-11-29,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,37.61,2178,90
-Google Ads,2026-11-29,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,56.33,1288,6
+Google Ads,2026-11-29,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,56.32,1287,6
+Google Ads,2026-11-29,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-29,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-29,PLA_P16_MOF_US_20261128_Jiayi,P16,85.0,4308,14
 Google Ads,2026-11-29,PMax_P16_MOF_US_20261102_Jiayi,P16,94.01,2605,55
 Google Ads,2026-11-29,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,66.95,41,13
 Google Ads,2026-11-29,Search_P16_MOF_General_US_20261102_Jiayi,P16,98.15,879,29
 Google Ads,2026-11-30,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,38.41,1892,75
 Google Ads,2026-11-30,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,51.96,1051,6
+Google Ads,2026-11-30,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-11-30,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
 Google Ads,2026-11-30,PLA_P16_MOF_US_20261128_Jiayi,P16,103.58,2830,13
 Google Ads,2026-11-30,PMax_P16_MOF_US_20261102_Jiayi,P16,84.15,1373,44
 Google Ads,2026-11-30,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,27.22,58,9
 Google Ads,2026-11-30,Search_P16_MOF_General_US_20261102_Jiayi,P16,173.5,638,28
+Google Ads,2026-12-01,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.9,2980,89
+Google Ads,2026-12-01,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,51.19,1036,1
+Google Ads,2026-12-01,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-12-01,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-12-01,PLA_P16_MOF_US_20261128_Jiayi,P16,140.86,2197,16
+Google Ads,2026-12-01,PMax_P16_MOF_US_20261102_Jiayi,P16,101.76,424,13
+Google Ads,2026-12-01,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,29.07,48,10
+Google Ads,2026-12-01,Search_P16_MOF_General_US_20261102_Jiayi,P16,124.33,1093,30
+Google Ads,2026-12-02,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,41.14,3097,72
+Google Ads,2026-12-02,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,52.05,1274,4
+Google Ads,2026-12-02,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-12-02,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,0.0,0,0
+Google Ads,2026-12-02,PLA_P16_MOF_US_20261128_Jiayi,P16,277.5,5188,25
+Google Ads,2026-12-02,PMax_P16_MOF_US_20261102_Jiayi,P16,77.23,2783,80
+Google Ads,2026-12-02,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,47.7,45,14
+Google Ads,2026-12-02,Search_P16_MOF_General_US_20261102_Jiayi,P16,110.46,1122,29
+Google Ads,2026-12-03,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.62,2521,64
+Google Ads,2026-12-03,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,53.37,1704,9
+Google Ads,2026-12-03,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,49.93,2170,18
+Google Ads,2026-12-03,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,50.06,3184,13
+Google Ads,2026-12-03,PLA_P16_MOF_US_20261128_Jiayi,P16,207.16,8856,43
+Google Ads,2026-12-03,PMax_P16_MOF_US_20261102_Jiayi,P16,80.7,627,19
+Google Ads,2026-12-03,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,51.58,44,17
+Google Ads,2026-12-03,Search_P16_MOF_General_US_20261102_Jiayi,P16,93.98,808,22
+Google Ads,2026-12-04,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.32,4779,70
+Google Ads,2026-12-04,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,52.76,1244,5
+Google Ads,2026-12-04,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,52.34,2169,7
+Google Ads,2026-12-04,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,52.28,1653,6
+Google Ads,2026-12-04,PLA_P16_MOF_US_20261128_Jiayi,P16,207.01,7348,30
+Google Ads,2026-12-04,PMax_P16_MOF_US_20261102_Jiayi,P16,81.93,764,21
+Google Ads,2026-12-04,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,50.3,55,13
+Google Ads,2026-12-04,Search_P16_MOF_General_US_20261102_Jiayi,P16,102.98,940,33
+Google Ads,2026-12-05,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,44.3,2890,84
+Google Ads,2026-12-05,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,36.43,1213,2
+Google Ads,2026-12-05,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,52.47,1901,24
+Google Ads,2026-12-05,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,52.43,1928,12
+Google Ads,2026-12-05,PLA_P16_MOF_US_20261128_Jiayi,P16,206.32,12035,51
+Google Ads,2026-12-05,PMax_P16_MOF_US_20261102_Jiayi,P16,86.2,910,27
+Google Ads,2026-12-05,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,21.96,42,9
+Google Ads,2026-12-05,Search_P16_MOF_General_US_20261102_Jiayi,P16,86.11,428,23
+Google Ads,2026-12-06,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,40.98,3012,86
+Google Ads,2026-12-06,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,69.38,2472,20
+Google Ads,2026-12-06,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,52.25,1530,3
+Google Ads,2026-12-06,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,52.42,2010,7
+Google Ads,2026-12-06,PLA_P16_MOF_US_20261128_Jiayi,P16,225.4,8930,39
+Google Ads,2026-12-06,PMax_P16_MOF_US_20261102_Jiayi,P16,79.6,1815,44
+Google Ads,2026-12-06,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,28.08,73,14
+Google Ads,2026-12-06,Search_P16_MOF_General_US_20261102_Jiayi,P16,29.86,428,11
+Google Ads,2026-12-07,DemandGen_P16_Image_TOF_US_20261102_Jiayi,P16,43.03,2356,82
+Google Ads,2026-12-07,DemandGen_P16_TVC_TOF_US_20261102_Jiayi,P16,46.24,1978,24
+Google Ads,2026-12-07,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,P16,51.97,1560,3
+Google Ads,2026-12-07,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,P16,51.85,1790,4
+Google Ads,2026-12-07,PLA_P16_MOF_US_20261128_Jiayi,P16,196.31,3963,20
+Google Ads,2026-12-07,PMax_P16_MOF_US_20261102_Jiayi,P16,82.07,1144,46
+Google Ads,2026-12-07,Search_P16_BOF_Brand_US_20261102_Jiayi,P16,30.37,55,10
+Google Ads,2026-12-07,Search_P16_MOF_General_US_20261102_Jiayi,P16,10.12,260,5
 Meta Ads,2026-10-20,Remi_US_20261020_P16_TOF_Family_Traffic_early-access,P16,42.29,8014,202
 Meta Ads,2026-10-20,Remi_US_20261020_P16_TOF_Traffic_Product,P16,44.01,11623,223
 Meta Ads,2026-10-21,Remi_US_20261020_P16_TOF_Family_Traffic_early-access,P16,46.21,6799,243
@@ -555,14 +695,89 @@ Meta Ads,2026-11-29,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,27
 Meta Ads,2026-11-29,Remi_US_20261113_P16_CBO_ProofTest_Pur,P16,0.0,0,
 Meta Ads,2026-11-29,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,77.59,1316,57
 Meta Ads,2026-11-29,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,205.3,6704,268
-Meta Ads,2026-11-29,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,64.11,3432,50
-Meta Ads,2026-11-30,Lyfi_US_261112_P16_MOF_video creativetest,P16,46.66,2237,52
-Meta Ads,2026-11-30,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,18.82,1224,40
-Meta Ads,2026-11-30,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,57.03,3797,83
-Meta Ads,2026-11-30,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,141.16,3874,77
-Meta Ads,2026-11-30,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,60.8,1322,46
-Meta Ads,2026-11-30,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,22.12,673,11
+Meta Ads,2026-11-29,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,64.15,3433,50
+Meta Ads,2026-11-30,Lyfi_US_261112_P16_MOF_video creativetest,P16,47.79,2253,52
+Meta Ads,2026-11-30,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,18.84,1226,40
+Meta Ads,2026-11-30,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,57.33,3807,83
+Meta Ads,2026-11-30,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,143.1,3911,78
+Meta Ads,2026-11-30,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,61.17,1330,46
+Meta Ads,2026-11-30,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,22.19,675,11
 Meta Ads,2026-11-30,Remi_US_20261113_P16_CBO_ProofTest_Pur,P16,0.0,0,
-Meta Ads,2026-11-30,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,57.41,1133,40
-Meta Ads,2026-11-30,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,205.63,6484,194
-Meta Ads,2026-11-30,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,56.37,2910,29
+Meta Ads,2026-11-30,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,57.96,1143,40
+Meta Ads,2026-11-30,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,208.25,6536,197
+Meta Ads,2026-11-30,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,56.99,2922,29
+Meta Ads,2026-12-01,Lyfi_US_261112_P16_MOF_video creativetest,P16,62.26,3178,48
+Meta Ads,2026-12-01,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,26.34,1564,60
+Meta Ads,2026-12-01,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,60.65,4225,107
+Meta Ads,2026-12-01,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,148.46,4073,66
+Meta Ads,2026-12-01,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,60.02,1259,87
+Meta Ads,2026-12-01,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,25.53,776,28
+Meta Ads,2026-12-01,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,71.36,1348,46
+Meta Ads,2026-12-01,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,188.35,6481,234
+Meta Ads,2026-12-01,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,0.24,15,
+Meta Ads,2026-12-01,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,59.84,1901,36
+Meta Ads,2026-12-02,Lyfi_US_261112_P16_MOF_video creativetest,P16,44.96,2367,35
+Meta Ads,2026-12-02,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,17.77,1198,24
+Meta Ads,2026-12-02,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,0.0,0,
+Meta Ads,2026-12-02,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,95.65,2789,51
+Meta Ads,2026-12-02,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,67.62,1563,67
+Meta Ads,2026-12-02,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,21.99,585,11
+Meta Ads,2026-12-02,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,45.44,1132,40
+Meta Ads,2026-12-02,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,117.02,4070,122
+Meta Ads,2026-12-02,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,0.0,0,
+Meta Ads,2026-12-02,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,47.63,1895,24
+Meta Ads,2026-12-03,Lyfi_US_261112_P16_MOF_video creativetest,P16,116.13,7939,134
+Meta Ads,2026-12-03,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,98.46,7275,247
+Meta Ads,2026-12-03,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,0.0,0,
+Meta Ads,2026-12-03,Lyfi_US_261203_P16_procut_MOF_video_creativetest,P16,24.43,661,16
+Meta Ads,2026-12-03,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,115.99,4542,75
+Meta Ads,2026-12-03,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,56.91,1883,98
+Meta Ads,2026-12-03,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,14.89,610,21
+Meta Ads,2026-12-03,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,55.48,1565,57
+Meta Ads,2026-12-03,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,97.51,3845,80
+Meta Ads,2026-12-03,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,0.0,0,
+Meta Ads,2026-12-03,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,38.94,3098,25
+Meta Ads,2026-12-04,Lyfi_US_261112_P16_MOF_video creativetest,P16,90.27,4911,73
+Meta Ads,2026-12-04,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,75.73,4922,173
+Meta Ads,2026-12-04,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,0.0,0,
+Meta Ads,2026-12-04,Lyfi_US_261203_P16_procut_MOF_video_creativetest,P16,19.49,640,16
+Meta Ads,2026-12-04,Lyfi_US_261204_P16_MOF_video_creativetest,P16,89.55,2105,40
+Meta Ads,2026-12-04,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,112.58,4152,81
+Meta Ads,2026-12-04,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,72.74,2124,71
+Meta Ads,2026-12-04,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,15.76,571,9
+Meta Ads,2026-12-04,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,58.71,1383,50
+Meta Ads,2026-12-04,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,107.24,3963,101
+Meta Ads,2026-12-04,Remi_US_20261125_P16_CBO_BF_Stills_Value,P16,0.0,0,
+Meta Ads,2026-12-04,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,38.72,2872,39
+Meta Ads,2026-12-05,Lyfi_US_261112_P16_MOF_video creativetest,P16,86.71,4742,64
+Meta Ads,2026-12-05,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,60.09,3467,113
+Meta Ads,2026-12-05,Lyfi_US_261119_P16_MOF_pic_BF_Series,P16,0.0,0,
+Meta Ads,2026-12-05,Lyfi_US_261203_P16_procut_MOF_video_creativetest,P16,18.54,591,18
+Meta Ads,2026-12-05,Lyfi_US_261204_P16_MOF_video_creativetest,P16,72.98,1794,40
+Meta Ads,2026-12-05,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,129.69,4518,86
+Meta Ads,2026-12-05,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,73.59,2178,101
+Meta Ads,2026-12-05,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,11.86,417,18
+Meta Ads,2026-12-05,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,52.82,1334,29
+Meta Ads,2026-12-05,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,111.46,3656,83
+Meta Ads,2026-12-05,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,35.89,2139,29
+Meta Ads,2026-12-06,Lyfi_US_261112_P16_MOF_video creativetest,P16,120.4,6890,115
+Meta Ads,2026-12-06,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,99.62,7382,197
+Meta Ads,2026-12-06,Lyfi_US_261203_P16_procut_MOF_video_creativetest,P16,28.36,830,26
+Meta Ads,2026-12-06,Lyfi_US_261204_P16_MOF_video_creativetest,P16,111.93,2658,83
+Meta Ads,2026-12-06,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,137.44,5347,110
+Meta Ads,2026-12-06,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,85.45,2536,123
+Meta Ads,2026-12-06,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,26.26,1011,35
+Meta Ads,2026-12-06,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,73.06,1774,50
+Meta Ads,2026-12-06,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,132.91,3789,74
+Meta Ads,2026-12-06,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,55.23,2693,37
+Meta Ads,2026-12-07,Lyfi_US_261112_P16_MOF_video creativetest,P16,48.22,2691,44
+Meta Ads,2026-12-07,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16,59.3,4379,100
+Meta Ads,2026-12-07,Lyfi_US_261203_P16_procut_MOF_video_creativetest,P16,18.56,433,20
+Meta Ads,2026-12-07,Lyfi_US_261204_P16_MOF_video_creativetest,P16,42.0,916,30
+Meta Ads,2026-12-07,Lyfi_US_261207_P16_MOF_video_creativetest,P16,47.25,883,40
+Meta Ads,2026-12-07,Remi_US_20261102_P16_BOF_Retargeting_Pur,P16,79.45,2962,56
+Meta Ads,2026-12-07,Remi_US_20261106_P16_ABO_自制_AudienceTest,P16,47.94,1391,49
+Meta Ads,2026-12-07,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16,13.77,411,10
+Meta Ads,2026-12-07,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,P16,0.0,0,
+Meta Ads,2026-12-07,Remi_US_20261125_P16_ABO_YT_IG_Value,P16,82.6,1843,39
+Meta Ads,2026-12-07,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,P16,36.4,1926,14
