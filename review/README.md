@@ -5,7 +5,7 @@
 
 复盘无氧系列（P15、P16、P17、P18、地垫套装合计，不分单品）在各类内容释放后的营销表现。
 
-- 数据范围：2026-10-20 至 2026-11-28（美西时间）
+- 数据范围：2026-10-20 至 2026-12-07（美西时间）
 - 刷新方式：按需刷新，由 Claude 重新导出数据并更新页面
 
 ## 内容
@@ -35,7 +35,7 @@
 | `data/orders.csv` | Shopify 订单（已排除取消单） |
 | `data/touches.csv` | Convbox 订单触点，Klaviyo 触点统一归为 EDM |
 | `data/edm_emails.csv` | Klaviyo 后台逐封 EDM 记录与无氧系列页面点击（EDM 以此为准） |
-| `data/content_calendar.csv` | 市场团队提供的内容释放日历，附播放与互动（TikTok 后台截至 11-26；Instagram、YouTube 与官号为 11-30 网页抓取；Reddit、PR 为日历登记） |
+| `data/content_calendar.csv` | 市场团队提供的内容释放日历，附播放与互动（TikTok 后台截至 11-26，其余为 11-30 或 12-08 网页抓取；Reddit、PR 为日历登记） |
 | `data/brand_search.csv` | Google Search Console（美国）品牌词与品类词每日曝光、点击 |
 | `data/kol_ads.csv` | 使用达人内容的 Meta P16 专投广告表现 |
 | `data/ad_links.csv` | 成交路径中 Meta 广告素材的投放帖预览链接与达人 TikTok 原视频链接 |

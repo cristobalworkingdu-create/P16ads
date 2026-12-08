@@ -40,9 +40,7 @@
     const f = r.data[0];
     el.replaceChildren();
     const add = (t, k, fmt) => { if (t) el.append(t); if (k) { const b = document.createElement('b'); b.dataset.source = 'facts'; b.dataset.field = k; b.dataset.row = '0'; b.textContent = fmt(f[k]); el.append(b); } };
-    add('本期无氧系列成交 ', 'orders_total', fInt);
-    add(' 单，净销售额 ', 'net_total', usd);
-    add('。下文按 EDM、达人、社媒、PR 四类内容，以同一口径并列复盘。');
+    add('下文按 EDM、达人、社媒、PR 四类内容，以同一口径并列复盘。');
   });
 
   const cell = (tr, text, cls) => { const td = tr.insertCell(); td.textContent = text; if (cls) td.className = cls; return td; };
