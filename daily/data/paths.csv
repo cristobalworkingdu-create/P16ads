@@ -383,9 +383,33 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7570908905647,6,6,2026-12-07 19:19,Impact,Affiliate,Seek & Score,,/,2
 7573455077551,1,2,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,/,2
 7573455077551,2,2,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,/pages/sale,1
-7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,2
-7573868150959,1,5,2026-12-04 06:28,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_thejamestownsend_DC261006-01-01,/products/all-in-one-angled-smith-machine-p16,1
-7573868150959,2,5,2026-12-04 20:59,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,VID_P16_YT_SBF_Reviews_IG250304-07-01,/pages/p16-all-in-one-angled-smith-machine,1
-7573868150959,3,5,2026-12-07 09:58,Google Search,Organic Search,,,/,2
-7573868150959,4,5,2026-12-08 18:52,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,/pages/p16-all-in-one-angled-smith-machine,1
-7573868150959,5,5,2026-12-08 19:14,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,1
+7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,1
+7573868150959,1,8,2026-11-20 12:22,Google Search,Organic Search,,,/products/all-in-one-angled-smith-machine-p16,2
+7573868150959,2,8,2026-11-20 13:27,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,/pages/p16-all-in-one-angled-smith-machine,2
+7573868150959,3,8,2026-11-20 22:47,Google Search,Organic Search,,,/pages/p16-all-in-one-angled-smith-machine,1
+7573868150959,4,8,2026-12-04 06:28,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_thejamestownsend_DC261006-01-01,/products/all-in-one-angled-smith-machine-p16,1
+7573868150959,5,8,2026-12-04 20:59,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,VID_P16_YT_SBF_Reviews_IG250304-07-01,/pages/p16-all-in-one-angled-smith-machine,1
+7573868150959,6,8,2026-12-07 09:58,Google Search,Organic Search,,,/,2
+7573868150959,7,8,2026-12-08 18:52,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,/pages/p16-all-in-one-angled-smith-machine,1
+7573868150959,8,8,2026-12-08 19:14,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,1
+7575396647087,1,7,2026-11-11 08:41,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,/pages/p16-all-in-one-angled-smith-machine,3
+7575396647087,2,7,2026-11-12 04:28,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,/pages/p16-all-in-one-angled-smith-machine,1
+7575396647087,3,7,2026-11-14 08:07,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_GymBrands_20261106,/pages/p16-all-in-one-angled-smith-machine,1
+7575396647087,4,7,2026-11-18 09:11,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_UGC-001-2_GarageAssembly,/pages/p16-all-in-one-angled-smith-machine,1
+7575396647087,5,7,2026-11-20 03:43,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_Broad_20261106,/pages/p16-all-in-one-angled-smith-machine,1
+7575396647087,6,7,2026-12-02 11:29,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,/pages/p16-all-in-one-angled-smith-machine,1
+7575396647087,7,7,2026-12-09 12:07,Facebook Social,Organic Social,,,/collections/smith-machine,1
+7575622484143,1,1,2026-12-09 13:46,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/pages/sale,2
+7576075600047,1,13,2026-11-28 09:06,Impact,Affiliate,Realry,,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,2,13,2026-12-04 19:51,Google Ads,Paid Ads,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,DGV_Partnership_starboy_camair_MyEBZ1TfxOk,/pages/p16-all-in-one-angled-smith-machine,2
+7576075600047,3,13,2026-12-06 06:57,Google Search,Organic Search,,,/pages/giveaway,1
+7576075600047,4,13,2026-12-06 10:54,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,5,13,2026-12-06 14:03,Google Ads,Paid Ads,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,DGV_Partnership_frank_medrano_QUw8m-tpIT4,/pages/p16-all-in-one-angled-smith-machine,1
+7576075600047,6,13,2026-12-06 16:44,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,7,13,2026-12-08 13:51,Google Ads,Paid Ads,PMax_P16_MOF_US_20261102_Jiayi,,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,8,13,2026-12-09 12:01,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
+7576075600047,9,13,2026-12-09 12:03,Google Ads,Paid Ads,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,DGV_Partnership_frank_medrano_QUw8m-tpIT4,/pages/p16-all-in-one-angled-smith-machine,1
+7576075600047,10,13,2026-12-09 12:04,Google Search,Organic Search,,,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,11,13,2026-12-09 12:05,Klaviyo,Email & SMS,SMS welcome  #1,,/,1
+7576075600047,12,13,2026-12-09 17:19,KOL,Other Sources,,,/products/all-in-one-angled-smith-machine-p16,1
+7576075600047,13,13,2026-12-09 17:23,Google Search,Organic Search,,,/,1
