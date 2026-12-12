@@ -383,7 +383,7 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7570908905647,6,6,2026-12-07 19:19,Impact,Affiliate,Seek & Score,,/,2
 7573455077551,1,2,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,/,2
 7573455077551,2,2,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,/pages/sale,1
-7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,1
+7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,2
 7573868150959,1,8,2026-11-20 12:22,Google Search,Organic Search,,,/products/all-in-one-angled-smith-machine-p16,2
 7573868150959,2,8,2026-11-20 13:27,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,/pages/p16-all-in-one-angled-smith-machine,2
 7573868150959,3,8,2026-11-20 22:47,Google Search,Organic Search,,,/pages/p16-all-in-one-angled-smith-machine,1
@@ -406,3 +406,11 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7576075600047,11,13,2026-12-09 12:05,Klaviyo,Email & SMS,SMS welcome  #1,,/,1
 7576075600047,12,13,2026-12-09 17:19,KOL,Other Sources,,,/products/all-in-one-angled-smith-machine-p16,1
 7576075600047,13,13,2026-12-09 17:23,Google Search,Organic Search,,,/,1
+7580168781999,1,4,2026-11-20 03:17,Google Search,Organic Search,,,/products/all-in-one-angled-smith-machine-p16,4
+7580168781999,2,4,2026-11-27 20:18,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,3
+7580168781999,3,4,2026-12-08 09:47,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,/products/merach-440-lbs-vibration-plate-fat-loss-lymphatic-drainage-machine,1
+7580168781999,4,4,2026-12-09 06:04,Facebook Ads,Paid Ads,Danni_US_260511_2398_PUR_Tkvideo_CBO,2398_sunireviews_20251108,/products/whole-body-vibration-plate,1
+7581029990575,1,4,2026-12-09 20:27,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,1
+7581029990575,2,4,2026-12-09 21:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
+7581029990575,3,4,2026-12-10 20:29,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,2
+7581029990575,4,4,2026-12-11 14:47,Google Search,Organic Search,,,/pages/exclusive-discounts,1
