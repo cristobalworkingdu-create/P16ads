@@ -383,7 +383,7 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7570908905647,6,6,2026-12-07 19:19,Impact,Affiliate,Seek & Score,,/,2
 7573455077551,1,2,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,/,2
 7573455077551,2,2,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,/pages/sale,1
-7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,1
+7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,/products/merach-interlocking-rubber-gym-floor-tiles,2
 7573868150959,1,8,2026-11-20 12:22,Google Search,Organic Search,,,/products/all-in-one-angled-smith-machine-p16,2
 7573868150959,2,8,2026-11-20 13:27,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,/pages/p16-all-in-one-angled-smith-machine,2
 7573868150959,3,8,2026-11-20 22:47,Google Search,Organic Search,,,/pages/p16-all-in-one-angled-smith-machine,1
@@ -420,3 +420,10 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7588064657583,3,5,2026-12-13 14:17,Facebook Ads,Paid Ads,Remi_US_20260904_T27_MOF_ASC_MenGym,Video_T27_tk_100proofflowfitness_260624_7655014334728391949,/pages/ultrawalk-w60-explore,2
 7588064657583,4,5,2026-12-13 14:38,Facebook Ads,Paid Ads,Danni_US_260703_R26_MOF_Pur,Video_TK_R26_100proofflowfitness_260303_7612841727627398413,/products/novarow-rs3-magnetic-rowing-machine,1
 7588064657583,5,5,2026-12-14 14:41,Klaviyo,Email & SMS,Copy of Verz Abandoned Checkout Email #1 - 8% Off,,/checkouts/cn/hWNKFhyMIoC1AnEHzsYV8NgA/en-us,1
+7591148257455,1,7,2026-11-30 16:29,Facebook Ads,Paid Ads,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,Video_P16_tk_carlosmurray706_261119_7709238200773971230_DualAngle,/products/all-in-one-angled-smith-machine-p16,1
+7591148257455,2,7,2026-11-30 16:43,Facebook Ads,Paid Ads,Remi_US_260409_TK_2448_Pur,2448-tk-100proofflowfitness-0319,/products/folding-vertical-cardio-exercise-climber,1
+7591148257455,3,7,2026-12-14 19:10,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,/pages/p16-all-in-one-angled-smith-machine,1
+7591148257455,4,7,2026-12-15 19:44,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/,1
+7591148257455,5,7,2026-12-15 20:19,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
+7591148257455,6,7,2026-12-15 20:19,Impact,Affiliate,SelectAware.com,,/,1
+7591148257455,7,7,2026-12-15 20:35,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,/products/all-in-one-angled-smith-machine-p16,1
