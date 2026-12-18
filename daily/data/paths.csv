@@ -414,7 +414,6 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7581029990575,2,4,2026-12-09 21:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
 7581029990575,3,4,2026-12-10 20:29,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,/products/all-in-one-angled-smith-machine-p16,2
 7581029990575,4,4,2026-12-11 14:47,Google Search,Organic Search,,,/pages/exclusive-discounts,1
-7587763388591,1,1,2026-12-14 12:04,Direct,Direct,,,,1
 7588064657583,1,5,2026-12-13 13:23,Facebook Social,Organic Social,,,/products/novarow-rs3-magnetic-rowing-machine,1
 7588064657583,2,5,2026-12-13 13:24,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,/,2
 7588064657583,3,5,2026-12-13 14:17,Facebook Ads,Paid Ads,Remi_US_20260904_T27_MOF_ASC_MenGym,Video_T27_tk_100proofflowfitness_260624_7655014334728391949,/pages/ultrawalk-w60-explore,2
@@ -444,3 +443,11 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7592327151791,1,3,2026-12-16 04:27,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,1
 7592327151791,2,3,2026-12-16 09:46,Klaviyo,Email & SMS,SMS welcome  #1,,/,1
 7592327151791,3,3,2026-12-16 09:50,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_therealmaddyotto_261209_HG250408-03-03,/pages/p16-all-in-one-angled-smith-machine,1
+7595591008431,1,7,2026-11-20 05:00,Facebook Ads,Paid Ads,Winnie_US_261104_2519_MOF_Pur_TKvideo,Video_2519_TK_curveswithconfidence1_261014_7696529871786233118,/products/seated-hip-abductor-machine-for-home,1
+7595591008431,2,7,2026-11-21 00:18,Facebook Ads,Paid Ads,Lyfi_US_260710_P14_creativetest,P14_TK_cuteclassycart_260617_7652498680792042765,/products/p14-adjustable-foldable-weight-bench,1
+7595591008431,3,7,2026-12-12 10:47,Facebook Ads,Paid Ads,Winnie_US_260602_2440_PUR_TKvideo_CBO,2440_boomreviews0_20260519,/products/merach-440-lbs-vibration-plate-fat-loss-lymphatic-drainage-machine,3
+7595591008431,4,7,2026-12-15 11:03,Facebook Ads,Paid Ads,Lyfi_US_261210_T27_MOF_video_creativetest,video_T27_TK_effymichell_260625_7655129318489607437,/products/merach-ultrawalk-w60-plus,1
+7595591008431,5,7,2026-12-15 19:41,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,/products/merach-ultrawalk-w60-plus,1
+7595591008431,6,7,2026-12-17 10:56,Facebook Ads,Paid Ads,Lyfi_US_260710_P14_creativetest,P14_TK_cuteclassycart_260617_7652498680792042765,/products/p14-adjustable-foldable-weight-bench,3
+7595591008431,7,7,2026-12-17 11:11,Facebook Ads,Paid Ads,Lyfi_US_261210_T27_MOF_video_creativetest,video_T27_TK_effymichell_260625_7655129318489607437,/products/merach-ultrawalk-w60-plus,4
+7596278251695,1,1,2026-12-17 14:37,chatgpt.com,AI Assistant,,,/products/merach-womens-olympic-barbell-15kg-700-lb-capacity,3
