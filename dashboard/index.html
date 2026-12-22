@@ -83,6 +83,11 @@
 .wy-tab { font: inherit; font-size: var(--cds-font-size-caption); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; }
 .wy-tab:hover { color: var(--color-fg); }
 .wy-tab.is-on { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.wy-sorts { margin-bottom: var(--cds-gap-sm, 8px); }
+.wy-sortbtn { font: inherit; font-size: var(--cds-font-size-caption); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-bg); color: var(--color-fg-muted); cursor: pointer; }
+.wy-sortbtn:hover { color: var(--color-fg); }
+.wy-sortbtn.is-on { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.wy-sortbtn:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 .wy-tab:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
 .wy-stack { display: flex; flex-direction: column; gap: 12px; position: relative; min-height: 120px; }
 .wy-stack-row { display: grid; grid-template-columns: 4.5em 1fr 6.5em; gap: var(--cds-gap-sm); align-items: center; font-size: 12px; font-variant-numeric: tabular-nums; }
@@ -352,11 +357,15 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="creatives">
     <h2>素材表现（按广告名称汇总）</h2>
-    <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格按单次加购成本从低到高排序，没有加购的素材排在后面；花费不足 $50 的素材样本太小，统一排在表格末尾。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
+    <p class="p16-sub">同一个广告名称在多个 Campaign 和受众里投放时合并计算。点击到进站反映素材承诺与落地页是否一致，进站到加购反映页面和价格能否接住流量。表格默认按单次加购成本从低到高排序，没有加购的素材排在后面，可切换为按 P16 归因 ROAS 从高到低；花费不足 $50 的素材样本太小，统一排在表格末尾。“预览”一栏：FB、IG 打开该素材花费最高那条广告的帖子。</p>
     <div class="p16-card" id="creative-map">
       <h3>素材象限：吸引力（CTR）× 单次加购成本</h3>
       <p class="p16-sub">仅显示花费 ≥ $50 且有加购的素材；纵轴为对数刻度，越靠上单次加购成本越低，越靠右 CTR 越高，右上角是又吸引人又便宜的素材。圆点大小代表花费，标注了花费最高的 6 条。</p>
       <div class="p16-chart" data-draw="scatter" data-source="creatives"></div>
+    </div>
+    <div class="wy-tabs wy-sorts" role="group" aria-label="表格排序方式" data-sort-for="creatives-body">
+      <button type="button" class="wy-sortbtn is-on" aria-pressed="true" data-sort="cpa">按单次加购成本</button>
+      <button type="button" class="wy-sortbtn" aria-pressed="false" data-sort="roas">按 P16 归因 ROAS</button>
     </div>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="creatives" data-row-key="ad_name">
@@ -400,7 +409,11 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="campaigns">
     <h2>Meta P16 专投 Campaign</h2>
-    <p class="p16-sub">上层 Lead 和 Traffic 目标的 Campaign 主要在站外收集线索或带量，进站和加购本来就低，不宜和 Purchase 目标的 Campaign 直接比较。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
+    <p class="p16-sub">上层 Lead 和 Traffic 目标的 Campaign 主要在站外收集线索或带量，进站和加购本来就低，不宜和 Purchase 目标的 Campaign 直接比较。表格默认按单次加购成本从低到高排序，没有加购的排在后面，可切换为按 P16 归因 ROAS 从高到低；花费不足 $50 的排在末尾。</p>
+    <div class="wy-tabs wy-sorts" role="group" aria-label="表格排序方式" data-sort-for="campaigns-body">
+      <button type="button" class="wy-sortbtn is-on" aria-pressed="true" data-sort="cpa">按单次加购成本</button>
+      <button type="button" class="wy-sortbtn" aria-pressed="false" data-sort="roas">按 P16 归因 ROAS</button>
+    </div>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="campaigns" data-row-key="campaign_name">
         <thead><tr>
@@ -426,7 +439,11 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="google">
     <h2>Google P16 专投 Campaign</h2>
-    <p class="p16-sub">单次加购成本 = 花费 ÷ 加购会话；P16 归因 ROAS = P16 归因营收 ÷ 花费，不含带动的其他无氧。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
+    <p class="p16-sub">单次加购成本 = 花费 ÷ 加购会话；P16 归因 ROAS = P16 归因营收 ÷ 花费，不含带动的其他无氧。表格默认按单次加购成本从低到高排序，没有加购的排在后面，可切换为按 P16 归因 ROAS 从高到低；花费不足 $50 的排在末尾。</p>
+    <div class="wy-tabs wy-sorts" role="group" aria-label="表格排序方式" data-sort-for="google-body">
+      <button type="button" class="wy-sortbtn is-on" aria-pressed="true" data-sort="cpa">按单次加购成本</button>
+      <button type="button" class="wy-sortbtn" aria-pressed="false" data-sort="roas">按 P16 归因 ROAS</button>
+    </div>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="google_p16" data-row-key="campaign_name">
         <thead><tr>
@@ -928,6 +945,17 @@ document.querySelectorAll('.wy-tab').forEach((btn) => {
   });
 });
 document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventListener('change', () => dash.draw('driver-stack')));
+window.wySort = { 'creatives-body': 'cpa', 'campaigns-body': 'cpa', 'google-body': 'cpa' };
+window.wySortCmp = (key) => (x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50)
+  || (key === 'roas' ? (y.roas ?? -Infinity) - (x.roas ?? -Infinity) : (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity))
+  || (y.spend || 0) - (x.spend || 0);
+document.querySelectorAll('.wy-sorts').forEach((g) => {
+  g.querySelectorAll('.wy-sortbtn').forEach((btn) => btn.addEventListener('click', () => {
+    window.wySort[g.dataset.sortFor] = btn.dataset.sort;
+    g.querySelectorAll('.wy-sortbtn').forEach((b) => { const on = b === btn; b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    dash.draw(g.dataset.sortFor);
+  }));
+});
 
 (function () {
   const F = window.p16fmt;
@@ -1281,7 +1309,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
     const d = dash.data('campaigns');
     tbody.replaceChildren();
     if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
-    for (const r of [...d.data].sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
+    for (const r of [...d.data].sort(window.wySortCmp(window.wySort['campaigns-body']))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), pill(r.funnel), pill(r.objective), td(F.usd2(r.spend)), td(F.int(r.impressions)),
         td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.atc_rate)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)),
@@ -1308,7 +1336,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
       return c;
     };
     const small = (r) => (r.spend || 0) < 50 ? 1 : 0;
-    const rows = [...d.data].sort((x, y) => small(x) - small(y) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0));
+    const rows = [...d.data].sort(window.wySortCmp(window.wySort['creatives-body']));
     for (const r of rows) {
       const tr = document.createElement('tr');
       tr.append(td(r.ad_name, 'p16-name'), links(r), pill(r.format), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.pct(r.ctr)),
@@ -1337,7 +1365,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
     tbody.replaceChildren();
     if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
     const withCpa = d.data.map((r) => ({ ...r, cost_per_atc: r.atc ? r.spend / r.atc : null }));
-    for (const r of withCpa.sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
+    for (const r of withCpa.sort(window.wySortCmp(window.wySort['google-body']))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.int(r.clicks)),
         td(F.num1(r.sessions)), td(F.num1(r.atc)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)), td(F.num1(r.checkout)), td(F.num1(r.atc_events)), td(F.num1(r.ic_events)),
