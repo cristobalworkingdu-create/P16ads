@@ -374,6 +374,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="cost_per_atc">单次加购成本</th>
           <th data-field="orders_attr">P16 归因订单</th>
           <th data-field="revenue_attr">P16 归因营收</th>
+          <th data-field="roas">P16 归因 ROAS</th>
           <th data-field="other_revenue">带动其他无氧</th>
         </tr></thead>
         <tbody data-draw="creatives-body"></tbody>
@@ -415,6 +416,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="cost_per_atc">单次加购成本</th>
           <th data-field="orders_attr">P16 归因订单</th>
           <th data-field="revenue_attr">P16 归因营收</th>
+          <th data-field="roas">P16 归因 ROAS</th>
           <th data-field="other_revenue">带动其他无氧</th>
         </tr></thead>
         <tbody data-draw="campaigns-body"></tbody>
@@ -424,7 +426,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
 
   <section class="p16-section" id="google">
     <h2>Google P16 专投 Campaign</h2>
-    <p class="p16-sub">单次加购成本 = 花费 ÷ 加购会话。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
+    <p class="p16-sub">单次加购成本 = 花费 ÷ 加购会话；P16 归因 ROAS = P16 归因营收 ÷ 花费，不含带动的其他无氧。表格按单次加购成本从低到高排序，没有加购的排在后面，花费不足 $50 的排在末尾。</p>
     <div class="p16-tablewrap">
       <table class="p16-table" data-source="google_p16" data-row-key="campaign_name">
         <thead><tr>
@@ -440,6 +442,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
           <th data-field="ic_events">结账（事件）</th>
           <th data-field="orders_attr">P16 归因订单</th>
           <th data-field="revenue_attr">P16 归因营收</th>
+          <th data-field="roas">P16 归因 ROAS</th>
           <th data-field="other_units">带动其他无氧（件）</th>
         </tr></thead>
         <tbody data-draw="google-body"></tbody>
@@ -677,7 +680,7 @@ dash.calc('google_p16', {
       else { o.other_units += n(r.orders_attr); o.other_revenue += n(r.revenue_attr); }
     }
     const rd = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
-    return [...by.values()].map((o) => ({ ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), checkout: rd(o.checkout, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_units: rd(o.other_units, 2), other_revenue: rd(o.other_revenue, 2) }))
+    return [...by.values()].map((o) => ({ ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), checkout: rd(o.checkout, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_units: rd(o.other_units, 2), other_revenue: rd(o.other_revenue, 2), roas: o.spend ? rd(o.revenue_attr / o.spend, 2) : null }))
       .sort((a, b) => b.spend - a.spend);
   },
 });
@@ -751,7 +754,7 @@ dash.calc('campaigns', {
     }
     return [...by.values()].map((o) => ({
       ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_revenue: rd(o.other_revenue, 2),
-      ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null,
+      ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null, roas: o.spend ? rd(o.revenue_attr / o.spend, 2) : null,
     })).sort((a, b) => b.spend - a.spend);
   },
 });
@@ -775,7 +778,7 @@ dash.calc('creatives', {
     return [...by.values()].map(({ _top, ad_ids, ...o }) => ({
       ...o, spend: rd(o.spend, 2), sessions: rd(o.sessions, 1), atc: rd(o.atc, 1), checkout: rd(o.checkout, 1), atc_events: rd(o.atc_events, 1), ic_events: rd(o.ic_events, 1), orders_attr: rd(o.orders_attr, 2), revenue_attr: rd(o.revenue_attr, 2), other_revenue: rd(o.other_revenue, 2),
       ctr: o.impressions ? rd(o.clicks / o.impressions, 4) : null, cpc: o.clicks ? rd(o.spend / o.clicks, 2) : null,
-      visit_rate: o.clicks ? rd(o.sessions / o.clicks, 4) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null,
+      visit_rate: o.clicks ? rd(o.sessions / o.clicks, 4) : null, atc_rate: o.sessions ? rd(o.atc / o.sessions, 4) : null, cost_per_atc: o.atc ? rd(o.spend / o.atc, 2) : null, roas: o.spend ? rd(o.revenue_attr / o.spend, 2) : null,
     })).sort((a, b) => b.spend - a.spend);
   },
 });
@@ -1277,12 +1280,13 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('campaigns-body', (tbody) => {
     const d = dash.data('campaigns');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 13); return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
     for (const r of [...d.data].sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), pill(r.funnel), pill(r.objective), td(F.usd2(r.spend)), td(F.int(r.impressions)),
         td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.atc_rate)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
+        td(r.roas == null ? '—' : F.num2(r.roas), r.roas >= 1 ? 'p16-good' : 'p16-muted'),
         td(F.usd(r.other_revenue), r.other_revenue > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
     }
@@ -1291,7 +1295,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('creatives-body', (tbody) => {
     const d = dash.data('creatives');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 15); return; }
     const safe = (u) => (typeof u === 'string' && /^https:\/\/(www\.facebook\.com|www\.instagram\.com)\//.test(u) ? u : '');
     const links = (r) => {
       const c = document.createElement('td'); c.className = 'p16-text p16-links';
@@ -1310,6 +1314,7 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
       tr.append(td(r.ad_name, 'p16-name'), links(r), pill(r.format), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.pct(r.ctr)),
         td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.num1(r.sessions)), td(F.pct(r.visit_rate)), td(F.pct(r.atc_rate)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
+        td(r.roas == null ? '—' : F.num2(r.roas), r.roas >= 1 ? 'p16-good' : 'p16-muted'),
         td(F.usd(r.other_revenue), r.other_revenue > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
     }
@@ -1330,13 +1335,14 @@ document.querySelectorAll('#wy-driver-metric').forEach((sel) => sel.addEventList
   dash.draw('google-body', (tbody) => {
     const d = dash.data('google_p16');
     tbody.replaceChildren();
-    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 13); return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 14); return; }
     const withCpa = d.data.map((r) => ({ ...r, cost_per_atc: r.atc ? r.spend / r.atc : null }));
     for (const r of withCpa.sort((x, y) => ((x.spend || 0) < 50) - ((y.spend || 0) < 50) || (x.cost_per_atc ?? Infinity) - (y.cost_per_atc ?? Infinity) || (y.spend || 0) - (x.spend || 0))) {
       const tr = document.createElement('tr');
       tr.append(td(r.campaign_name, 'p16-name'), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.int(r.clicks)),
         td(F.num1(r.sessions)), td(F.num1(r.atc)), td(r.cost_per_atc == null ? '—' : F.usd2(r.cost_per_atc)), td(F.num1(r.checkout)), td(F.num1(r.atc_events)), td(F.num1(r.ic_events)),
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
+        td(r.roas == null ? '—' : F.num2(r.roas), r.roas >= 1 ? 'p16-good' : 'p16-muted'),
         td(F.num2(r.other_units), r.other_units > 0 ? 'p16-good' : 'p16-muted'));
       tbody.append(tr);
     }
