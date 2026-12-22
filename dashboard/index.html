@@ -259,11 +259,11 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
   </section>
 
   <section class="p16-section" id="trend">
-    <h2>每日专投花费与实际订单</h2>
+    <h2>每日专投花费与无氧系列销售额</h2>
     <div class="p16-legend">
       <span><i data-draw="legend-meta"></i>Meta 专投花费</span>
       <span><i data-draw="legend-google"></i>Google 专投花费</span>
-      <span><i class="p16-dot" data-draw="legend-orders"></i>所选产品的 Shopify 实际订单（圆点上方为单数）</span>
+      <span><i class="p16-dot" data-draw="legend-orders"></i>无氧系列 Shopify 净销售额（含地垫套装，不随上方产品切换）</span>
     </div>
     <div class="p16-chart" data-draw="trend" data-source="trend"></div>
   </section>
@@ -649,8 +649,8 @@ dash.calc('sources_spu', {
 });
 
 dash.calc('trend', {
-  title: '每日专投花费与实际订单',
-  description: '按日期和产品（含系列合计）汇总 Meta / Google 专投花费与 Shopify 实际订单、净销售。',
+  title: '每日专投花费与无氧系列销售额',
+  description: '按日期和产品（含系列合计）汇总 Meta / Google 专投花费与 Shopify 实际订单、净销售；图中销售额折线固定取无氧系列合计。',
   inputs: ['sales_daily', 'spend_daily', 'order_lines'],
   fn: (sales, spend, orderLines) => {
     const n = (v) => (v == null || v === '' ? 0 : Number(v));
@@ -1125,16 +1125,17 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
     const d = dash.data('trend');
     el.replaceChildren();
     if (d.status !== 'ok' || !Array.isArray(d.data)) { placeholder(el, d.status); return; }
-    const rows = d.data.filter((r) => r.spu === window.wySpu).map((r) => ({ ...r, total: (r.meta_spend || 0) + (r.google_spend || 0) }));
+    const series = new Map(d.data.filter((r) => r.spu === '全部').map((r) => [r.date, r]));
+    const rows = d.data.filter((r) => r.spu === window.wySpu).map((r) => ({ ...r, total: (r.meta_spend || 0) + (r.google_spend || 0), s_net: (series.get(r.date) || {}).net_sales || 0, s_orders: (series.get(r.date) || {}).orders || 0 }));
     const W = Math.max(280, el.clientWidth || 600), H = 280;
     const parse = d3.utcParse('%Y-%m-%d'), fmtDay = d3.utcFormat('%m-%d');
     const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
-      .attr('role', 'img').attr('aria-label', '每日专投花费（Meta 与 Google 堆叠）及所选产品的 Shopify 实际订单');
-    const y = d3.scaleLinear().domain([0, (d3.max(rows, (r) => r.total) || 1) * 1.15]).nice();
+      .attr('role', 'img').attr('aria-label', '每日专投花费（Meta 与 Google 堆叠）及无氧系列 Shopify 净销售额');
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (r) => r.s_net) || 0) * 1.1, (d3.max(rows, (r) => Math.max(r.total, r.s_net)) || 1) * 1.1]).nice();
     const tmp = svg.append('g');
     const widest = d3.max(y.ticks(5).map((t) => { const t1 = tmp.append('text').text(F.usd(t)); const w = t1.node().getComputedTextLength(); t1.remove(); return w; })) || 30;
     tmp.remove();
-    const m = { top: 34, right: 8, bottom: 26, left: Math.ceil(widest) + 10 };
+    const m = { top: 12, right: 8, bottom: 26, left: Math.ceil(widest) + 10 };
     const x = d3.scaleBand().domain(rows.map((r) => r.date)).range([m.left, W - m.right]).padding(0.25);
     y.range([H - m.bottom, m.top]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.left},0)`)
@@ -1148,12 +1149,11 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
       .attr('y', (r) => y(r.meta_spend || 0)).attr('height', (r) => y(0) - y(r.meta_spend || 0)).style('fill', dash.colors[0]);
     bars.selectAll('rect.g').data(rows).join('rect').attr('class', 'g').attr('x', (r) => x(r.date)).attr('width', x.bandwidth())
       .attr('y', (r) => y(r.total)).attr('height', (r) => y(r.meta_spend || 0) - y(r.total)).style('fill', dash.colors[1]);
-    const withOrders = rows.filter((r) => r.orders > 0);
-    const dots = svg.append('g');
-    dots.selectAll('circle').data(withOrders).join('circle')
-      .attr('cx', (r) => x(r.date) + x.bandwidth() / 2).attr('cy', (r) => y(r.total) - 12).attr('r', (r) => 4 + Math.sqrt(r.orders) * 2).style('fill', dash.colors[2]);
-    dots.selectAll('text').data(withOrders).join('text')
-      .attr('x', (r) => x(r.date) + x.bandwidth() / 2).attr('y', (r) => y(r.total) - 22 - Math.sqrt(r.orders) * 2).attr('text-anchor', 'middle').text((r) => F.int(r.orders));
+    const cx = (r) => x(r.date) + x.bandwidth() / 2;
+    svg.append('path').datum(rows).attr('d', d3.line().x(cx).y((r) => y(r.s_net)))
+      .style('fill', 'none').style('stroke', dash.colors[2]).style('stroke-width', 2);
+    svg.append('g').selectAll('circle').data(rows.filter((r) => r.s_net > 0)).join('circle')
+      .attr('cx', cx).attr('cy', (r) => y(r.s_net)).attr('r', 3).style('fill', dash.colors[2]);
     const tip = document.createElement('div'); tip.className = 'p16-tip'; tip.hidden = true; el.append(tip);
     const line = (label, value) => { const p = document.createElement('div'); p.append(label + '：'); const b = document.createElement('b'); b.textContent = value; p.append(b); return p; };
     svg.append('g').selectAll('rect').data(rows).join('rect')
@@ -1161,7 +1161,7 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
       .on('pointerenter pointermove', (ev, r) => {
         tip.replaceChildren();
         const h = document.createElement('div'); const hb = document.createElement('b'); hb.textContent = r.date; h.append(hb); tip.append(h);
-        tip.append(line('Meta 专投花费', F.usd2(r.meta_spend || 0)), line('Google 专投花费', F.usd2(r.google_spend || 0)), line('实际订单', F.int(r.orders || 0)), line('净销售', F.usd(r.net_sales || 0)));
+        tip.append(line('Meta 专投花费', F.usd2(r.meta_spend || 0)), line('Google 专投花费', F.usd2(r.google_spend || 0)), line('无氧系列净销售额', F.usd(r.s_net || 0)), line('无氧系列订单', F.int(r.s_orders || 0)));
         tip.hidden = false;
         const [px] = d3.pointer(ev, el);
         tip.style.left = Math.max(0, Math.min(el.clientWidth - tip.offsetWidth, px + 12)) + 'px';
