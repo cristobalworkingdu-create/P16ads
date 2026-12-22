@@ -263,7 +263,7 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
     <div class="p16-legend">
       <span><i data-draw="legend-meta"></i>Meta 专投花费</span>
       <span><i data-draw="legend-google"></i>Google 专投花费</span>
-      <span><i class="p16-dot" data-draw="legend-orders"></i>无氧系列 Shopify 净销售额（含地垫套装，不随上方产品切换）</span>
+      <span><i class="p16-dot" data-draw="legend-orders"></i>无氧系列 Shopify 净销售额（右轴；含地垫套装，不随上方产品切换）</span>
     </div>
     <div class="p16-chart" data-draw="trend" data-source="trend"></div>
   </section>
@@ -1131,16 +1131,25 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
     const parse = d3.utcParse('%Y-%m-%d'), fmtDay = d3.utcFormat('%m-%d');
     const svg = d3.select(el).append('svg').attr('width', '100%').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
       .attr('role', 'img').attr('aria-label', '每日专投花费（Meta 与 Google 堆叠）及无氧系列 Shopify 净销售额');
-    const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (r) => r.s_net) || 0) * 1.1, (d3.max(rows, (r) => Math.max(r.total, r.s_net)) || 1) * 1.1]).nice();
+    const sMax = (d3.max(rows, (r) => r.total) || 1) * 1.15;
+    const rMax = (d3.max(rows, (r) => r.s_net) || 1) * 1.1, rMin = Math.min(0, d3.min(rows, (r) => r.s_net) || 0) * 1.1;
+    const y = d3.scaleLinear().domain([rMin / rMax * sMax, sMax]);
+    const y2 = d3.scaleLinear().domain([rMin, rMax]);
+    const yTicks = y.ticks(5).filter((t) => t >= 0);
     const tmp = svg.append('g');
-    const widest = d3.max(y.ticks(5).map((t) => { const t1 = tmp.append('text').text(F.usd(t)); const w = t1.node().getComputedTextLength(); t1.remove(); return w; })) || 30;
+    const textW = (ts) => d3.max(ts.map((t) => { const t1 = tmp.append('text').text(F.usd(t)); const w = t1.node().getComputedTextLength(); t1.remove(); return w; })) || 30;
+    const widest = textW(yTicks), widest2 = textW(y2.ticks(5));
     tmp.remove();
-    const m = { top: 12, right: 8, bottom: 26, left: Math.ceil(widest) + 10 };
+    const m = { top: 24, right: Math.ceil(widest2) + 10, bottom: 26, left: Math.ceil(widest) + 10 };
     const x = d3.scaleBand().domain(rows.map((r) => r.date)).range([m.left, W - m.right]).padding(0.25);
-    y.range([H - m.bottom, m.top]);
+    y.range([H - m.bottom, m.top]); y2.range([H - m.bottom, m.top]);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.left},0)`)
-      .call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.left - m.right)).tickFormat('')).call((g) => g.select('.domain').remove());
-    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(F.usd)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').remove());
+      .call(d3.axisLeft(y).tickValues(yTicks).tickSize(-(W - m.left - m.right)).tickFormat('')).call((g) => g.select('.domain').remove());
+    svg.append('g').attr('transform', `translate(${m.left},0)`).call(d3.axisLeft(y).tickValues(yTicks).tickFormat(F.usd)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').remove());
+    svg.append('g').attr('transform', `translate(${W - m.right},0)`).call(d3.axisRight(y2).ticks(5).tickFormat(F.usd)).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('.tick line').remove())
+      .call((g) => g.selectAll('text').style('fill', dash.colors[2]));
+    svg.append('text').attr('x', m.left).attr('y', 12).attr('text-anchor', 'end').style('font-size', '11px').style('fill', 'currentColor').style('opacity', 0.7).text('专投花费');
+    svg.append('text').attr('x', W).attr('y', 12).attr('text-anchor', 'end').style('font-size', '11px').style('fill', dash.colors[2]).text('无氧系列销售额');
     const every = Math.max(1, Math.ceil(rows.length / Math.floor((W - m.left) / 46)));
     svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
       .call(d3.axisBottom(x).tickValues(rows.map((r) => r.date).filter((_, i) => i % every === 0)).tickFormat((s) => fmtDay(parse(s))).tickSizeOuter(0));
@@ -1150,10 +1159,10 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
     bars.selectAll('rect.g').data(rows).join('rect').attr('class', 'g').attr('x', (r) => x(r.date)).attr('width', x.bandwidth())
       .attr('y', (r) => y(r.total)).attr('height', (r) => y(r.meta_spend || 0) - y(r.total)).style('fill', dash.colors[1]);
     const cx = (r) => x(r.date) + x.bandwidth() / 2;
-    svg.append('path').datum(rows).attr('d', d3.line().x(cx).y((r) => y(r.s_net)))
+    svg.append('path').datum(rows).attr('d', d3.line().x(cx).y((r) => y2(r.s_net)))
       .style('fill', 'none').style('stroke', dash.colors[2]).style('stroke-width', 2);
     svg.append('g').selectAll('circle').data(rows.filter((r) => r.s_net > 0)).join('circle')
-      .attr('cx', cx).attr('cy', (r) => y(r.s_net)).attr('r', 3).style('fill', dash.colors[2]);
+      .attr('cx', cx).attr('cy', (r) => y2(r.s_net)).attr('r', 3).style('fill', dash.colors[2]);
     const tip = document.createElement('div'); tip.className = 'p16-tip'; tip.hidden = true; el.append(tip);
     const line = (label, value) => { const p = document.createElement('div'); p.append(label + '：'); const b = document.createElement('b'); b.textContent = value; p.append(b); return p; };
     svg.append('g').selectAll('rect').data(rows).join('rect')
