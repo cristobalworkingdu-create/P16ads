@@ -1974,7 +1974,7 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-07,P16,Direct,Direct,164.0,98.0,0.0,3.0,0.0,5.0,0.0,0.0
 2026-12-07,P16,Email & SMS,Klaviyo,19.4,14.0,1.0,2.0,0.45,0.483,0.0,0.0
 2026-12-07,P16,Organic Search,DuckDuckGo,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-07,P16,Organic Search,Google Search,49.53,28.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-07,P16,Organic Search,Google Search,49.52,28.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-07,P16,Organic Social,Facebook Social,7.6,9.0,1.0,0.0,0.44,0.0,0.0,0.0
 2026-12-07,P16,Organic Social,Instagram Social,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-07,P16,Organic Social,Other Social,6.1,7.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -1987,7 +1987,7 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-07,P16,Other Sources,social,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-07,P16,Paid Ads,Bing Ads,12.5,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-07,P16,Paid Ads,Facebook Ads,343.8,247.0,10.0,10.0,8.581,10.267,0.0,0.0
-2026-12-07,P16,Paid Ads,Google Ads,158.2,110.0,1.0,3.0,0.45,2.006,0.0,0.0
+2026-12-07,P16,Paid Ads,Google Ads,158.19,110.0,1.0,3.0,0.45,2.006,0.0,0.0
 2026-12-07,P17,Direct,Direct,20.0,15.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-07,P17,Email & SMS,Klaviyo,0.0,0.0,0.0,1.0,0.0,0.033,0.0,0.0
 2026-12-07,P17,Organic Search,Google Search,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2021,10 +2021,10 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-08,P15,Paid Ads,Facebook Ads,6.0,5.0,1.0,2.0,0.999,2.0,0.0,0.0
 2026-12-08,P15,Paid Ads,Google Ads,4.3,3.0,1.0,0.0,0.4,0.0,0.4,292.0
 2026-12-08,P16,AI Assistant,chatgpt.com,2.2,2.0,0.0,0.0,0.0,0.0,0.6,1739.99
-2026-12-08,P16,Affiliate,Impact,4.5,4.0,0.0,2.0,0.0,1.044,0.0,0.0
+2026-12-08,P16,Affiliate,Impact,4.5,4.0,0.0,2.0,0.0,1.04,0.0,0.0
 2026-12-08,P16,Affiliate,bixgrow_affiliate,44.5,34.0,0.0,1.0,0.0,1.0,0.0,0.0
 2026-12-08,P16,Direct,Direct,105.0,84.0,1.0,0.0,1.0,0.0,0.0,0.0
-2026-12-08,P16,Email & SMS,Klaviyo,23.2,14.0,0.0,1.0,0.0,0.444,0.0,0.0
+2026-12-08,P16,Email & SMS,Klaviyo,23.2,14.0,0.0,1.0,0.0,0.44,0.0,0.0
 2026-12-08,P16,Organic Search,Bing Search,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Organic Search,DuckDuckGo,1.0,1.0,1.0,1.0,0.057,0.057,0.0,0.0
 2026-12-08,P16,Organic Search,Google Search,36.03,24.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2033,14 +2033,14 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-08,P16,Organic Social,Yotube Shopping,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Other Sources,KOL,4.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Other Sources,PR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-08,P16,Other Sources,gmail,0.0,0.0,0.0,1.0,0.0,0.044,0.0,0.0
+2026-12-08,P16,Other Sources,gmail,0.0,0.0,0.0,1.0,0.0,0.08,0.0,0.0
 2026-12-08,P16,Other Sources,merach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Other Sources,track123,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Other Sources,www.merachfit.ca,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Paid Ads,Applovin,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Paid Ads,Bing Ads,5.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P16,Paid Ads,Facebook Ads,269.93,209.0,10.0,9.0,9.533,8.443,0.0,0.0
-2026-12-08,P16,Paid Ads,Google Ads,190.57,120.0,5.0,4.0,3.41,2.867,0.4,1160.0
+2026-12-08,P16,Paid Ads,Google Ads,190.57,120.0,5.0,4.0,3.41,2.84,0.4,1160.0
 2026-12-08,P16,Paid Ads,Other Ads,1.5,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-08,P17,AI Assistant,chatgpt.com,0.0,0.0,0.0,0.0,0.0,0.0,0.6,89.99
 2026-12-08,P17,Affiliate,Impact,7.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2097,14 +2097,14 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-09,P16,Other Sources,track123,0.0,0.0,1.0,2.0,0.5,1.38,0.0,0.0
 2026-12-09,P16,Paid Ads,Bing Ads,6.0,4.0,0.0,1.0,0.0,0.6,0.0,0.0
 2026-12-09,P16,Paid Ads,Facebook Ads,296.4,225.0,11.0,8.0,11.1,7.42,0.617,1788.33
-2026-12-09,P16,Paid Ads,Google Ads,212.4,142.0,10.0,8.0,7.074,7.234,0.117,338.33
+2026-12-09,P16,Paid Ads,Google Ads,212.4,142.0,10.0,8.0,7.075,7.234,0.117,338.33
 2026-12-09,P16,Paid Ads,Other Ads,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-09,P17,Affiliate,Impact,0.0,0.0,1.0,0.0,0.006,0.0,0.0,0.0
 2026-12-09,P17,Affiliate,bixgrow_affiliate,2.0,2.0,0.0,1.0,0.0,1.0,0.0,0.0
 2026-12-09,P17,Direct,Direct,12.0,11.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-09,P17,Organic Search,Google Search,3.0,3.0,0.0,1.0,0.0,0.4,0.0,0.0
 2026-12-09,P17,Organic Social,Facebook Social,0.0,0.0,1.0,1.0,0.006,0.415,0.0,0.0
-2026-12-09,P17,Paid Ads,Facebook Ads,4.0,3.0,2.0,1.0,1.989,0.169,0.0,0.0
+2026-12-09,P17,Paid Ads,Facebook Ads,4.0,3.0,2.0,1.0,1.99,0.169,0.0,0.0
 2026-12-09,P17,Paid Ads,Google Ads,0.0,0.0,0.0,2.0,0.0,1.015,0.0,0.0
 2026-12-09,P18,Affiliate,Impact,0.0,0.0,1.0,0.0,0.009,0.0,0.0,0.0
 2026-12-09,P18,Affiliate,bixgrow_affiliate,2.0,1.0,1.0,1.0,0.018,1.0,0.0,0.0
@@ -2165,9 +2165,9 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-10,地垫套装,Direct,Direct,12.0,11.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-10,地垫套装,Organic Search,Brave Search,0.4,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-10,地垫套装,Organic Search,Google Search,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-10,地垫套装,Organic Social,Facebook Social,0.5,1.0,1.0,0.0,0.026,0.0,0.0,0.0
+2026-12-10,地垫套装,Organic Social,Facebook Social,0.5,1.0,1.0,0.0,0.03,0.0,0.0,0.0
 2026-12-10,地垫套装,Other Sources,linkinreach.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-10,地垫套装,Paid Ads,Facebook Ads,4.5,5.0,1.0,0.0,0.974,0.0,0.0,0.0
+2026-12-10,地垫套装,Paid Ads,Facebook Ads,4.5,5.0,1.0,0.0,0.97,0.0,0.0,0.0
 2026-12-10,地垫套装,Paid Ads,Google Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-11,P15,Affiliate,Impact,0.0,0.0,0.0,1.0,0.0,0.6,0.0,0.0
 2026-12-11,P15,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,1.0,0.0,0.4,0.0,0.0
@@ -2230,13 +2230,13 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-12,P15,Paid Ads,Bing Ads,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P15,Paid Ads,Facebook Ads,25.0,12.0,1.0,0.0,0.999,0.0,0.0,0.0
 2026-12-12,P15,Paid Ads,Google Ads,20.6,11.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-12,P16,Affiliate,Impact,2.0,3.0,0.0,2.0,0.0,0.157,0.0,0.0
+2026-12-12,P16,Affiliate,Impact,2.0,3.0,0.0,2.0,0.0,0.153,0.0,0.0
 2026-12-12,P16,Affiliate,bixgrow_affiliate,10.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P16,Direct,Direct,83.0,75.0,2.0,2.0,3.0,2.0,0.0,0.0
-2026-12-12,P16,Email & SMS,Klaviyo,19.8,14.0,1.0,2.0,0.4,0.054,0.0,0.0
+2026-12-12,P16,Email & SMS,Klaviyo,19.8,14.0,1.0,2.0,0.4,0.452,0.0,0.0
 2026-12-12,P16,Organic Search,DuckDuckGo,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P16,Organic Search,Google Search,72.1,49.0,1.0,1.0,1.0,1.0,0.0,0.0
-2026-12-12,P16,Organic Social,Facebook Social,13.87,13.0,1.0,2.0,0.4,0.059,0.0,0.0
+2026-12-12,P16,Organic Social,Facebook Social,13.87,13.0,1.0,2.0,0.4,0.058,0.0,0.0
 2026-12-12,P16,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P16,Organic Social,Other Social,29.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P16,Organic Social,Yotube Shopping,6.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2246,8 +2246,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-12,P16,Other Sources,www.shape.com,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P16,Paid Ads,Applovin,37.5,35.0,0.0,1.0,0.0,1.0,0.0,0.0
 2026-12-12,P16,Paid Ads,Bing Ads,5.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-12,P16,Paid Ads,Facebook Ads,264.63,210.0,6.0,10.0,4.193,7.93,0.0,0.0
-2026-12-12,P16,Paid Ads,Google Ads,236.1,147.0,5.0,6.0,3.007,5.8,0.0,0.0
+2026-12-12,P16,Paid Ads,Facebook Ads,264.63,210.0,6.0,10.0,4.193,7.539,0.0,0.0
+2026-12-12,P16,Paid Ads,Google Ads,236.1,147.0,5.0,6.0,3.007,5.798,0.0,0.0
 2026-12-12,P17,Direct,Direct,10.0,9.0,1.0,1.0,1.0,1.0,0.0,0.0
 2026-12-12,P17,Organic Search,Google Search,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,P17,Paid Ads,Facebook Ads,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
@@ -2264,8 +2264,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-12,地垫套装,Direct,Direct,10.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,地垫套装,Email & SMS,Klaviyo,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-12,地垫套装,Organic Search,Google Search,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-12,地垫套装,Organic Social,Facebook Social,0.0,0.0,1.0,1.0,0.026,0.04,0.0,0.0
-2026-12-12,地垫套装,Paid Ads,Facebook Ads,9.0,7.0,1.0,1.0,0.974,0.48,0.0,0.0
+2026-12-12,地垫套装,Organic Social,Facebook Social,0.0,0.0,1.0,1.0,0.03,0.04,0.0,0.0
+2026-12-12,地垫套装,Paid Ads,Facebook Ads,9.0,7.0,1.0,1.0,0.97,0.48,0.0,0.0
 2026-12-12,地垫套装,Paid Ads,Google Ads,3.0,3.0,0.0,1.0,0.0,0.48,0.0,0.0
 2026-12-13,P15,Affiliate,bixgrow_affiliate,2.5,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-13,P15,Direct,Direct,20.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2321,8 +2321,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-13,P18,Paid Ads,Google Ads,9.0,8.0,1.0,0.0,0.022,0.0,0.0,0.0
 2026-12-13,地垫套装,Direct,Direct,7.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-13,地垫套装,Email & SMS,Klaviyo,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-13,地垫套装,Organic Social,Facebook Social,0.0,0.0,2.0,0.0,0.44,0.0,0.0,0.0
-2026-12-13,地垫套装,Paid Ads,Facebook Ads,7.0,6.0,2.0,0.0,1.56,0.0,0.0,0.0
+2026-12-13,地垫套装,Organic Social,Facebook Social,0.0,0.0,2.0,0.0,0.444,0.0,0.0,0.0
+2026-12-13,地垫套装,Paid Ads,Facebook Ads,7.0,6.0,2.0,0.0,1.556,0.0,0.0,0.0
 2026-12-14,P15,Affiliate,Impact,0.0,0.0,1.0,0.0,0.444,0.0,0.0,0.0
 2026-12-14,P15,Direct,Direct,8.0,8.0,1.0,2.0,1.0,2.0,0.0,0.0
 2026-12-14,P15,Email & SMS,Klaviyo,3.5,3.0,1.0,2.0,0.5,1.071,0.48,48.0
@@ -2331,13 +2331,13 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-14,P15,Paid Ads,Bing Ads,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-14,P15,Paid Ads,Facebook Ads,9.5,6.0,0.0,1.0,0.0,0.075,0.12,12.0
 2026-12-14,P15,Paid Ads,Google Ads,17.4,5.0,3.0,2.0,2.055,1.429,0.0,0.0
-2026-12-14,P16,Affiliate,Impact,13.4,9.0,2.0,4.0,1.492,2.07,0.0,0.0
+2026-12-14,P16,Affiliate,Impact,13.4,9.0,2.0,4.0,1.492,1.667,0.0,0.0
 2026-12-14,P16,Affiliate,bixgrow_affiliate,14.0,9.0,1.0,1.0,0.4,0.086,0.0,0.0
 2026-12-14,P16,Direct,Direct,139.0,96.0,4.0,4.0,4.0,4.0,1.0,2899.99
-2026-12-14,P16,Email & SMS,Klaviyo,26.9,18.0,0.0,3.0,0.0,1.429,0.0,0.0
+2026-12-14,P16,Email & SMS,Klaviyo,26.9,18.0,0.0,3.0,0.0,1.827,0.0,0.0
 2026-12-14,P16,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-14,P16,Organic Search,Google Search,39.9,32.0,2.0,3.0,1.0,1.041,0.0,0.0
-2026-12-14,P16,Organic Social,Facebook Social,26.4,14.0,1.0,3.0,1.0,1.472,0.0,0.0
+2026-12-14,P16,Organic Search,Google Search,39.9,32.0,2.0,4.0,1.0,1.441,0.0,0.0
+2026-12-14,P16,Organic Social,Facebook Social,26.4,14.0,1.0,3.0,1.0,1.471,0.0,0.0
 2026-12-14,P16,Organic Social,Other Social,5.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-14,P16,Organic Social,Yotube Shopping,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-14,P16,Other Sources,KOL,6.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2348,14 +2348,14 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-14,P16,Other Sources,wekobear.github.io,0.0,0.0,0.0,1.0,0.0,0.914,0.0,0.0
 2026-12-14,P16,Paid Ads,Applovin,26.0,22.0,1.0,2.0,1.0,2.0,0.0,0.0
 2026-12-14,P16,Paid Ads,Bing Ads,14.0,8.0,0.0,1.0,0.0,2.0,0.0,0.0
-2026-12-14,P16,Paid Ads,Facebook Ads,324.83,244.0,9.0,6.0,8.5,4.333,0.0,0.0
-2026-12-14,P16,Paid Ads,Google Ads,184.87,121.0,5.0,7.0,3.208,3.597,0.0,0.0
+2026-12-14,P16,Paid Ads,Facebook Ads,324.83,244.0,9.0,6.0,8.5,3.942,0.0,0.0
+2026-12-14,P16,Paid Ads,Google Ads,184.87,121.0,5.0,7.0,3.208,3.595,0.0,0.0
 2026-12-14,P17,Affiliate,Impact,0.0,0.0,1.0,1.0,0.014,0.013,0.0,0.0
 2026-12-14,P17,Direct,Direct,8.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-14,P17,Organic Search,Google Search,0.0,0.0,1.0,1.0,0.429,0.427,0.0,0.0
-2026-12-14,P17,Organic Social,Facebook Social,0.0,0.0,2.0,1.0,0.49,0.453,0.0,0.0
+2026-12-14,P17,Organic Social,Facebook Social,0.0,0.0,2.0,1.0,0.486,0.453,0.0,0.0
 2026-12-14,P17,Other Sources,flex_shop,3.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
-2026-12-14,P17,Paid Ads,Facebook Ads,2.0,2.0,2.0,2.0,1.024,1.067,0.0,0.0
+2026-12-14,P17,Paid Ads,Facebook Ads,2.0,2.0,2.0,2.0,1.028,1.067,0.0,0.0
 2026-12-14,P17,Paid Ads,Google Ads,4.0,3.0,1.0,1.0,0.043,0.04,0.0,0.0
 2026-12-14,P18,Affiliate,Impact,0.0,0.0,0.0,1.0,0.0,0.013,0.0,0.0
 2026-12-14,P18,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2388,7 +2388,7 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-15,P16,Organic Search,Bing Search,0.0,0.0,0.0,1.0,0.0,0.4,0.0,0.0
 2026-12-15,P16,Organic Search,DuckDuckGo,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-15,P16,Organic Search,Google Search,57.0,35.0,2.0,2.0,1.014,0.6,0.0,0.0
-2026-12-15,P16,Organic Social,Facebook Social,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-15,P16,Organic Social,Facebook Social,4.0,4.0,1.0,0.0,0.012,0.0,0.0,0.0
 2026-12-15,P16,Organic Social,Other Social,5.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-15,P16,Organic Social,Yotube Shopping,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-15,P16,Other Sources,KOL,9.0,7.0,1.0,0.0,0.5,0.0,0.0,0.0
@@ -2400,7 +2400,7 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-15,P16,Other Sources,ntp.msn.com,0.0,0.0,0.0,1.0,0.0,0.16,0.0,0.0
 2026-12-15,P16,Paid Ads,Applovin,22.0,22.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-15,P16,Paid Ads,Bing Ads,19.0,10.0,2.0,1.0,2.0,1.0,0.0,0.0
-2026-12-15,P16,Paid Ads,Facebook Ads,290.0,223.0,10.0,6.0,8.248,5.2,0.56,1623.99
+2026-12-15,P16,Paid Ads,Facebook Ads,290.0,223.0,10.0,6.0,8.237,5.2,0.56,1623.99
 2026-12-15,P16,Paid Ads,Google Ads,194.4,125.0,4.0,4.0,2.15,2.126,0.427,1237.33
 2026-12-15,P17,Affiliate,Impact,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
 2026-12-15,P17,Affiliate,bixgrow_affiliate,2.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2419,8 +2419,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-15,地垫套装,Paid Ads,Applovin,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-15,地垫套装,Paid Ads,Facebook Ads,1.0,1.0,2.0,0.0,1.5,0.0,0.0,0.0
 2026-12-15,地垫套装,Paid Ads,Google Ads,5.0,1.0,1.0,0.0,0.5,0.0,0.0,0.0
-2026-12-16,P15,Affiliate,Impact,1.0,1.0,0.0,1.0,0.0,0.913,0.0,0.0
-2026-12-16,P15,Affiliate,bixgrow_affiliate,6.2,2.0,2.0,1.0,0.8,0.087,0.4,252.0
+2026-12-16,P15,Affiliate,Impact,1.0,1.0,0.0,1.0,0.0,0.908,0.0,0.0
+2026-12-16,P15,Affiliate,bixgrow_affiliate,6.2,2.0,2.0,1.0,0.8,0.092,0.4,252.0
 2026-12-16,P15,Direct,Direct,16.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-16,P15,Email & SMS,Klaviyo,7.0,3.0,1.0,0.0,0.2,0.0,0.2,126.0
 2026-12-16,P15,Organic Search,Google Search,10.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2461,10 +2461,10 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-16,P17,Direct,Direct,12.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-16,P17,Email & SMS,Klaviyo,1.0,1.0,1.0,1.0,0.2,0.5,0.2,30.0
 2026-12-16,P17,Organic Search,Google Search,0.0,0.0,1.0,0.0,0.429,0.0,0.0,0.0
-2026-12-16,P17,Organic Social,Facebook Social,2.0,2.0,3.0,1.0,1.49,1.0,0.0,0.0
+2026-12-16,P17,Organic Social,Facebook Social,2.0,2.0,3.0,1.0,1.486,1.0,0.0,0.0
 2026-12-16,P17,Other Sources,PR,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-16,P17,Paid Ads,Applovin,0.0,0.0,0.0,1.0,0.0,0.2,0.0,0.0
-2026-12-16,P17,Paid Ads,Facebook Ads,1.0,1.0,5.0,1.0,3.424,0.8,0.4,60.0
+2026-12-16,P17,Paid Ads,Facebook Ads,1.0,1.0,5.0,1.0,3.428,0.8,0.4,60.0
 2026-12-16,P17,Paid Ads,Google Ads,2.0,2.0,3.0,0.0,2.043,0.0,0.0,0.0
 2026-12-16,P18,Affiliate,Impact,0.0,0.0,1.0,1.0,0.018,0.013,0.433,143.0
 2026-12-16,P18,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,1.0,0.0,0.5,0.4,132.0
@@ -2520,9 +2520,9 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-17,P17,Direct,Direct,21.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-17,P17,Email & SMS,Klaviyo,0.0,0.0,1.0,0.0,0.05,0.0,0.0,0.0
 2026-12-17,P17,Organic Search,Google Search,1.0,1.0,2.0,2.0,1.429,1.427,0.0,0.0
-2026-12-17,P17,Organic Social,Facebook Social,0.0,0.0,4.0,1.0,0.996,0.453,0.0,0.0
+2026-12-17,P17,Organic Social,Facebook Social,0.0,0.0,4.0,1.0,0.577,0.453,0.0,0.0
 2026-12-17,P17,Paid Ads,Applovin,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-17,P17,Paid Ads,Facebook Ads,6.0,4.0,7.0,2.0,5.312,1.067,0.0,0.0
+2026-12-17,P17,Paid Ads,Facebook Ads,6.0,4.0,7.0,2.0,5.733,1.067,0.0,0.0
 2026-12-17,P17,Paid Ads,Google Ads,0.0,0.0,3.0,1.0,1.193,0.04,0.0,0.0
 2026-12-17,P18,Affiliate,Impact,0.0,0.0,1.0,1.0,0.018,0.013,0.0,0.0
 2026-12-17,P18,Direct,Direct,9.0,8.0,3.0,2.0,3.0,2.0,0.0,0.0
@@ -2539,8 +2539,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-17,地垫套装,Organic Social,Facebook Social,0.0,0.0,1.0,0.0,0.013,0.0,0.0,0.0
 2026-12-17,地垫套装,Paid Ads,Facebook Ads,2.0,2.0,4.0,1.0,3.986,1.0,1.0,99.99
 2026-12-18,P15,AI Assistant,chatgpt.com,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-18,P15,Affiliate,Impact,0.0,0.0,0.0,3.0,0.0,2.313,0.0,0.0
-2026-12-18,P15,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,1.0,0.0,0.087,0.0,0.0
+2026-12-18,P15,Affiliate,Impact,0.0,0.0,0.0,3.0,0.0,2.308,0.0,0.0
+2026-12-18,P15,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,1.0,0.0,0.092,0.0,0.0
 2026-12-18,P15,Direct,Direct,28.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P15,Email & SMS,Klaviyo,4.0,4.0,2.0,1.0,0.45,0.4,0.0,0.0
 2026-12-18,P15,Organic Search,Google Search,18.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2553,13 +2553,13 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-18,P15,Paid Ads,Facebook Ads,42.5,9.0,3.0,5.0,2.348,4.558,0.0,0.0
 2026-12-18,P15,Paid Ads,Google Ads,8.0,2.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-18,P16,AI Assistant,chatgpt.com,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-18,P16,Affiliate,Impact,3.0,3.0,2.0,4.0,2.0,1.957,0.014,41.43
+2026-12-18,P16,Affiliate,Impact,3.0,3.0,2.0,4.0,2.0,1.953,0.014,41.43
 2026-12-18,P16,Affiliate,bixgrow_affiliate,11.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P16,Direct,Direct,141.0,95.0,0.0,1.0,0.0,1.0,0.0,0.0
-2026-12-18,P16,Email & SMS,Klaviyo,34.5,22.0,3.0,3.0,1.409,1.429,0.0,0.0
+2026-12-18,P16,Email & SMS,Klaviyo,34.5,22.0,3.0,3.0,1.409,1.827,0.0,0.0
 2026-12-18,P16,Organic Search,Bing Search,5.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P16,Organic Search,Google Search,18.0,14.0,0.0,0.0,0.0,0.0,0.043,124.29
-2026-12-18,P16,Organic Social,Facebook Social,11.4,13.0,3.0,4.0,1.457,1.129,0.429,1242.85
+2026-12-18,P16,Organic Social,Facebook Social,11.4,13.0,3.0,4.0,1.457,1.128,0.429,1242.85
 2026-12-18,P16,Organic Social,Instagram Social,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P16,Organic Social,Other Social,8.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P16,Organic Social,Yotube Shopping,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2572,8 +2572,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-18,P16,Other Sources,ui.ads.microsoft.com,0.0,0.0,0.0,1.0,0.0,0.5,0.0,0.0
 2026-12-18,P16,Other Sources,www.shape.com,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P16,Paid Ads,Bing Ads,6.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-18,P16,Paid Ads,Facebook Ads,435.5,344.0,11.0,8.0,10.971,6.89,1.057,2465.7
-2026-12-18,P16,Paid Ads,Google Ads,201.1,131.0,7.0,4.0,6.164,3.095,0.457,1325.71
+2026-12-18,P16,Paid Ads,Facebook Ads,435.5,344.0,11.0,8.0,10.971,6.499,1.057,2465.7
+2026-12-18,P16,Paid Ads,Google Ads,201.1,131.0,7.0,4.0,6.164,3.093,0.457,1325.71
 2026-12-18,P17,Affiliate,Impact,0.0,0.0,0.0,2.0,0.0,1.4,0.014,2.14
 2026-12-18,P17,Direct,Direct,15.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-18,P17,Email & SMS,Klaviyo,0.0,0.0,2.0,0.0,0.1,0.0,0.0,0.0
@@ -2621,7 +2621,7 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-19,P16,Email & SMS,Klaviyo,12.6,12.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P16,Organic Search,DuckDuckGo,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P16,Organic Search,Google Search,45.0,25.0,3.0,1.0,2.267,0.433,0.0,0.0
-2026-12-19,P16,Organic Social,Facebook Social,34.0,15.0,4.0,2.0,0.927,0.485,0.009,26.36
+2026-12-19,P16,Organic Social,Facebook Social,34.0,15.0,5.0,2.0,1.327,0.485,0.009,26.36
 2026-12-19,P16,Organic Social,Instagram Social,8.0,1.0,1.0,0.0,0.4,0.0,0.0,0.0
 2026-12-19,P16,Organic Social,Other Social,5.0,5.0,1.0,0.0,0.5,0.0,0.0,0.0
 2026-12-19,P16,Organic Social,Yotube Shopping,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2630,15 +2630,15 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-19,P16,Other Sources,gmail,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P16,Paid Ads,Applovin,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P16,Paid Ads,Bing Ads,5.5,6.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-19,P16,Paid Ads,Facebook Ads,387.0,280.0,27.0,15.0,24.951,13.201,1.182,3427.26
+2026-12-19,P16,Paid Ads,Facebook Ads,387.0,280.0,27.0,15.0,24.551,13.201,1.182,3427.26
 2026-12-19,P16,Paid Ads,Google Ads,199.2,136.0,5.0,4.0,3.378,1.848,0.409,1186.36
 2026-12-19,P16,Paid Ads,Other Ads,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P17,Affiliate,Impact,0.0,0.0,1.0,0.0,0.006,0.0,0.0,0.0
 2026-12-19,P17,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-19,P17,Direct,Direct,11.0,11.0,2.0,3.0,2.0,3.0,0.0,0.0
 2026-12-19,P17,Organic Search,Google Search,0.0,0.0,2.0,1.0,0.8,0.4,0.4,60.0
-2026-12-19,P17,Organic Social,Facebook Social,2.5,3.0,6.0,0.0,1.423,0.0,0.0,0.0
-2026-12-19,P17,Paid Ads,Facebook Ads,1.5,2.0,10.0,1.0,6.772,0.1,0.05,7.5
+2026-12-19,P17,Organic Social,Facebook Social,2.5,3.0,6.0,0.0,1.417,0.0,0.0,0.0
+2026-12-19,P17,Paid Ads,Facebook Ads,1.5,2.0,10.0,1.0,6.778,0.1,0.05,7.5
 2026-12-19,P17,Paid Ads,Google Ads,4.0,2.0,4.0,1.0,3.0,0.5,0.55,82.49
 2026-12-19,P18,Affiliate,Impact,0.0,0.0,1.0,0.0,0.1,0.0,0.0,0.0
 2026-12-19,P18,Direct,Direct,7.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2657,8 +2657,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-19,地垫套装,Organic Search,Google Search,1.0,1.0,3.0,1.0,0.871,0.431,0.422,42.22
 2026-12-19,地垫套装,Organic Social,Facebook Social,0.0,0.0,3.0,0.0,1.329,0.0,0.0,0.0
 2026-12-19,地垫套装,Paid Ads,Facebook Ads,4.0,4.0,7.0,1.0,4.634,0.569,0.578,57.77
-2026-12-20,P15,Affiliate,Impact,7.0,2.0,0.0,1.0,0.0,0.912,0.0,0.0
-2026-12-20,P15,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,1.0,0.0,0.087,0.0,0.0
+2026-12-20,P15,Affiliate,Impact,7.0,2.0,0.0,1.0,0.0,0.908,0.0,0.0
+2026-12-20,P15,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,1.0,0.0,0.092,0.0,0.0
 2026-12-20,P15,Direct,Direct,8.0,7.0,0.0,1.0,0.0,1.0,0.0,0.0
 2026-12-20,P15,Email & SMS,Klaviyo,2.0,1.0,0.0,0.0,0.0,0.0,0.4,40.0
 2026-12-20,P15,Organic Social,Instagram Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2670,10 +2670,10 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-20,P16,Affiliate,Impact,19.15,10.0,1.0,1.0,0.5,0.5,0.0,0.0
 2026-12-20,P16,Affiliate,bixgrow_affiliate,13.0,11.0,1.0,1.0,1.0,1.0,0.0,0.0
 2026-12-20,P16,Direct,Direct,167.0,119.0,2.0,0.0,2.0,0.0,0.0,0.0
-2026-12-20,P16,Email & SMS,Klaviyo,9.95,10.0,2.0,1.0,0.627,0.2,0.0,0.0
+2026-12-20,P16,Email & SMS,Klaviyo,9.95,10.0,2.0,1.0,0.567,0.2,0.0,0.0
 2026-12-20,P16,Organic Search,DuckDuckGo,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-20,P16,Organic Search,Google Search,22.9,20.0,2.0,0.0,0.518,0.0,0.0,0.0
-2026-12-20,P16,Organic Social,Facebook Social,26.4,16.0,2.0,3.0,0.829,1.404,0.45,1305.0
+2026-12-20,P16,Organic Search,Google Search,22.9,20.0,2.0,0.0,0.533,0.0,0.0,0.0
+2026-12-20,P16,Organic Social,Facebook Social,26.4,16.0,3.0,4.0,0.84,1.416,0.45,1305.0
 2026-12-20,P16,Organic Social,Instagram Social,0.0,0.0,1.0,0.0,0.018,0.0,0.0,0.0
 2026-12-20,P16,Organic Social,Other Social,12.6,6.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-20,P16,Organic Social,Yotube Shopping,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2683,8 +2683,8 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-20,P16,Other Sources,gmail,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-20,P16,Other Sources,social,0.0,0.0,1.0,0.0,0.018,0.0,0.0,0.0
 2026-12-20,P16,Paid Ads,Bing Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-20,P16,Paid Ads,Facebook Ads,651.9,487.0,20.0,17.0,19.171,14.996,0.55,1594.99
-2026-12-20,P16,Paid Ads,Google Ads,223.1,144.0,7.0,4.0,6.318,3.5,0.0,0.0
+2026-12-20,P16,Paid Ads,Facebook Ads,651.9,487.0,20.0,17.0,19.186,14.984,0.55,1594.99
+2026-12-20,P16,Paid Ads,Google Ads,223.1,144.0,8.0,4.0,6.338,3.5,0.0,0.0
 2026-12-20,P17,AI Assistant,chatgpt.com,0.0,0.0,1.0,0.0,0.5,0.0,0.0,0.0
 2026-12-20,P17,Direct,Direct,10.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-20,P17,Email & SMS,Klaviyo,3.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -2713,57 +2713,122 @@ date,spu,channel_group,channel,product_views,sessions,atc_sessions,ic_sessions,a
 2026-12-20,地垫套装,Paid Ads,Google Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Affiliate,Impact,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Affiliate,bixgrow_affiliate,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P15,Direct,Direct,29.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,P15,Direct,Direct,20.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Email & SMS,Klaviyo,25.0,7.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-21,P15,Organic Search,Google Search,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Organic Social,Facebook Social,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
-2026-12-21,P15,Organic Social,Other Social,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0
+2026-12-21,P15,Organic Social,Other Social,7.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
 2026-12-21,P15,Other Sources,KOL,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Other Sources,wekobear.github.io,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P15,Paid Ads,Bing Ads,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P15,Paid Ads,Facebook Ads,13.0,5.0,6.0,1.0,5.933,1.0,0.0,0.0
-2026-12-21,P15,Paid Ads,Google Ads,11.0,7.0,1.0,0.0,0.067,0.0,0.0,0.0
+2026-12-21,P15,Paid Ads,Facebook Ads,14.0,6.0,6.0,1.0,5.933,1.0,0.0,0.0
+2026-12-21,P15,Paid Ads,Google Ads,12.0,8.0,1.0,0.0,0.067,0.0,0.0,0.0
 2026-12-21,P16,AI Assistant,chatgpt.com,8.6,3.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Affiliate,Impact,5.0,4.0,1.0,1.0,1.0,1.0,0.0,0.0
-2026-12-21,P16,Affiliate,bixgrow_affiliate,7.8,7.0,1.0,0.0,0.4,0.0,0.0,0.0
-2026-12-21,P16,Direct,Direct,243.0,176.0,2.0,4.0,2.0,4.0,0.0,0.0
-2026-12-21,P16,Email & SMS,Klaviyo,92.8,79.0,3.0,3.0,1.44,2.4,0.0,0.0
+2026-12-21,P16,Affiliate,Impact,5.0,4.0,1.0,2.0,1.0,1.053,0.0,0.0
+2026-12-21,P16,Affiliate,bixgrow_affiliate,10.8,8.0,2.0,0.0,0.436,0.0,0.0,0.0
+2026-12-21,P16,Direct,Direct,160.0,120.0,0.0,1.0,0.0,1.0,0.0,0.0
+2026-12-21,P16,Email & SMS,Klaviyo,100.8,82.0,3.0,3.0,1.44,2.427,0.0,0.0
 2026-12-21,P16,Organic Search,DuckDuckGo,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Organic Search,Google Search,25.7,18.0,4.0,2.0,1.9,1.1,0.0,0.0
-2026-12-21,P16,Organic Social,Facebook Social,11.0,9.0,2.0,0.0,0.467,0.0,0.0,0.0
-2026-12-21,P16,Organic Social,Other Social,16.9,10.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,P16,Organic Search,Google Search,36.7,23.0,5.0,3.0,2.551,1.7,0.0,0.0
+2026-12-21,P16,Organic Social,Facebook Social,12.0,10.0,2.0,1.0,0.457,0.018,0.0,0.0
+2026-12-21,P16,Organic Social,Other Social,18.9,12.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P16,Organic Social,Yotube Shopping,4.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Other Sources,KOL,5.0,3.0,1.0,1.0,0.4,0.4,0.0,0.0
+2026-12-21,P16,Other Sources,KOL,10.0,5.0,1.0,1.0,0.4,0.4,0.0,0.0
 2026-12-21,P16,Other Sources,Linktree,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P16,Other Sources,gmail,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P16,Other Sources,referral,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Other Sources,wekobear.github.io,0.0,0.0,1.0,0.0,0.6,0.0,0.0,0.0
+2026-12-21,P16,Other Sources,wekobear.github.io,0.0,0.0,1.0,0.0,0.527,0.0,0.0,0.0
 2026-12-21,P16,Other Sources,xybivlb,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P16,Paid Ads,Applovin,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Paid Ads,Bing Ads,9.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P16,Paid Ads,Facebook Ads,480.0,295.0,20.0,14.0,21.407,12.733,1.0,2899.99
-2026-12-21,P16,Paid Ads,Google Ads,205.7,134.0,8.0,6.0,4.387,3.367,1.0,2299.99
+2026-12-21,P16,Paid Ads,Bing Ads,10.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,P16,Paid Ads,Facebook Ads,523.0,328.0,23.0,18.0,23.417,15.342,1.0,2899.99
+2026-12-21,P16,Paid Ads,Google Ads,214.7,141.0,8.0,6.0,3.773,3.06,1.0,2299.99
 2026-12-21,P16,Paid Ads,Other Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P17,Affiliate,Impact,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P17,Affiliate,bixgrow_affiliate,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0
-2026-12-21,P17,Direct,Direct,21.0,20.0,1.0,0.0,1.0,0.0,0.0,0.0
-2026-12-21,P17,Email & SMS,Klaviyo,5.0,4.0,1.0,0.0,1.0,0.0,0.0,0.0
-2026-12-21,P17,Organic Social,Facebook Social,3.0,3.0,2.0,2.0,2.0,2.0,0.0,0.0
-2026-12-21,P17,Organic Social,Instagram Social,0.0,0.0,1.0,0.0,0.033,0.0,0.0,0.0
+2026-12-21,P17,Direct,Direct,21.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,P17,Email & SMS,Klaviyo,5.0,4.0,2.0,0.0,1.425,0.0,0.0,0.0
+2026-12-21,P17,Organic Social,Facebook Social,3.0,3.0,3.0,2.0,2.086,2.0,0.0,0.0
+2026-12-21,P17,Organic Social,Instagram Social,0.0,0.0,1.0,0.0,0.025,0.0,0.0,0.0
 2026-12-21,P17,Other Sources,Linktree,0.0,0.0,1.0,0.0,0.4,0.0,0.0,0.0
-2026-12-21,P17,Paid Ads,Facebook Ads,3.0,2.0,6.0,0.0,5.567,0.0,0.0,0.0
+2026-12-21,P17,Paid Ads,Facebook Ads,3.0,2.0,7.0,0.0,6.064,0.0,0.0,0.0
 2026-12-21,P17,Paid Ads,Google Ads,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0
-2026-12-21,P18,Direct,Direct,11.0,9.0,1.0,1.0,1.0,1.0,0.0,0.0
+2026-12-21,P18,Direct,Direct,10.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P18,Email & SMS,Klaviyo,5.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P18,Organic Search,Google Search,5.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,P18,Organic Search,Google Search,6.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,P18,Other Sources,KOL,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,P18,Paid Ads,Facebook Ads,14.0,14.0,1.0,1.0,1.0,1.0,0.0,0.0
+2026-12-21,P18,Paid Ads,Facebook Ads,14.0,14.0,2.0,2.0,2.0,2.0,0.0,0.0
 2026-12-21,P18,Paid Ads,Google Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-2026-12-21,地垫套装,Direct,Direct,7.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,地垫套装,Direct,Direct,6.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Email & SMS,Klaviyo,9.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-21,地垫套装,Organic Search,Brave Search,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Organic Search,Google Search,2.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Organic Social,Facebook Social,3.0,2.0,2.0,2.0,2.0,2.0,0.0,0.0
 2026-12-21,地垫套装,Organic Social,Other Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Paid Ads,Bing Ads,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Paid Ads,Facebook Ads,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
 2026-12-21,地垫套装,Paid Ads,Google Ads,6.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Affiliate,Impact,0.07,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Affiliate,bixgrow_affiliate,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Direct,Direct,33.0,20.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Email & SMS,Klaviyo,20.0,2.0,4.0,2.0,1.76,1.32,0.0,0.0
+2026-12-22,P15,Organic Search,Google Search,13.53,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Organic Social,Facebook Social,1.0,1.0,1.0,3.0,0.16,1.433,0.0,0.0
+2026-12-22,P15,Organic Social,Instagram Social,0.0,0.0,4.0,2.0,0.08,0.06,0.0,0.0
+2026-12-22,P15,Other Sources,Linktree,1.0,1.0,4.0,2.0,1.6,1.2,0.0,0.0
+2026-12-22,P15,Paid Ads,Applovin,6.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P15,Paid Ads,Facebook Ads,29.0,15.0,8.0,4.0,5.4,1.587,0.6,437.99
+2026-12-22,P15,Paid Ads,Google Ads,2.4,3.0,0.0,3.0,0.0,1.4,0.4,292.0
+2026-12-22,P16,AI Assistant,chatgpt.com,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Affiliate,Impact,8.5,7.0,1.0,3.0,0.5,1.557,0.457,1325.71
+2026-12-22,P16,Affiliate,bixgrow_affiliate,10.5,10.0,1.0,2.0,0.4,1.4,0.0,0.0
+2026-12-22,P16,Direct,Direct,420.0,278.0,11.0,5.0,11.0,5.0,0.0,0.0
+2026-12-22,P16,Email & SMS,Klaviyo,20.0,19.0,2.0,1.0,1.04,0.44,0.0,0.0
+2026-12-22,P16,Organic Search,Bing Search,2.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Organic Search,Google Search,42.6,24.0,2.0,1.0,0.914,0.4,0.0,0.0
+2026-12-22,P16,Organic Social,Facebook Social,17.25,13.0,2.0,3.0,0.468,0.952,0.0,0.0
+2026-12-22,P16,Organic Social,Instagram Social,0.0,0.0,0.0,1.0,0.0,0.02,0.0,0.0
+2026-12-22,P16,Organic Social,Other Social,28.9,19.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Organic Social,YouTube Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Other Sources,KOL,7.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Other Sources,Linktree,1.0,1.0,0.0,1.0,0.0,0.4,0.0,0.0
+2026-12-22,P16,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Other Sources,airwallex.lightning.force.com,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0
+2026-12-22,P16,Other Sources,merachfit.de,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Paid Ads,Applovin,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Paid Ads,Bing Ads,5.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P16,Paid Ads,Facebook Ads,521.35,366.0,27.0,18.0,23.478,17.988,0.6,1739.99
+2026-12-22,P16,Paid Ads,Google Ads,306.9,217.0,10.0,8.0,10.2,6.843,0.943,2734.28
+2026-12-22,P17,AI Assistant,chatgpt.com,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P17,Affiliate,bixgrow_affiliate,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P17,Direct,Direct,21.0,17.0,1.0,0.0,1.0,0.0,0.0,0.0
+2026-12-22,P17,Email & SMS,Klaviyo,0.0,0.0,2.0,1.0,0.88,0.44,0.0,0.0
+2026-12-22,P17,Organic Search,Google Search,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+2026-12-22,P17,Organic Social,Facebook Social,1.0,1.0,2.0,0.0,0.95,0.0,0.0,0.0
+2026-12-22,P17,Organic Social,Instagram Social,0.0,0.0,2.0,1.0,0.04,0.02,0.0,0.0
+2026-12-22,P17,Other Sources,Linktree,0.0,0.0,2.0,1.0,0.8,0.4,0.0,0.0
+2026-12-22,P17,Paid Ads,Bing Ads,2.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P17,Paid Ads,Facebook Ads,3.0,3.0,13.0,3.0,9.93,1.74,0.6,89.99
+2026-12-22,P17,Paid Ads,Google Ads,2.0,2.0,2.0,1.0,1.4,0.4,0.4,60.0
+2026-12-22,P18,Affiliate,bixgrow_affiliate,12.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,P18,Direct,Direct,46.0,45.0,6.0,6.0,6.0,6.0,0.0,0.0
+2026-12-22,P18,Email & SMS,Klaviyo,1.0,1.0,1.0,1.0,0.4,0.44,0.0,0.0
+2026-12-22,P18,Organic Search,Google Search,1.0,1.0,1.0,1.0,0.4,1.0,0.0,0.0
+2026-12-22,P18,Organic Social,Facebook Social,1.0,1.0,2.0,2.0,0.13,0.933,0.0,0.0
+2026-12-22,P18,Organic Social,Instagram Social,0.0,0.0,0.0,1.0,0.0,0.02,0.0,0.0
+2026-12-22,P18,Other Sources,KOL,0.0,0.0,1.0,0.0,0.6,0.0,0.0,0.0
+2026-12-22,P18,Other Sources,Linktree,0.0,0.0,0.0,1.0,0.0,0.4,0.0,0.0
+2026-12-22,P18,Paid Ads,Facebook Ads,15.0,13.0,3.0,4.0,2.47,2.307,0.6,197.99
+2026-12-22,P18,Paid Ads,Google Ads,61.0,57.0,2.0,2.0,1.0,0.9,0.4,132.0
+2026-12-22,地垫套装,AI Assistant,chatgpt.com,0.0,0.0,0.0,0.0,0.0,0.0,0.836,83.63
+2026-12-22,地垫套装,Affiliate,bixgrow_affiliate,0.0,0.0,0.0,0.0,0.0,0.0,0.073,7.27
+2026-12-22,地垫套装,Direct,Direct,11.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,地垫套装,Email & SMS,Email,0.0,0.0,1.0,1.0,0.1,0.067,0.036,3.64
+2026-12-22,地垫套装,Email & SMS,Klaviyo,7.0,5.0,0.0,1.0,0.0,0.44,0.0,0.0
+2026-12-22,地垫套装,Organic Search,Google Search,5.3,2.0,1.0,0.0,1.0,0.0,0.073,7.27
+2026-12-22,地垫套装,Organic Social,Facebook Social,0.0,0.0,1.0,2.0,0.44,0.933,0.0,0.0
+2026-12-22,地垫套装,Organic Social,Instagram Social,0.0,0.0,0.0,1.0,0.0,0.02,0.0,0.0
+2026-12-22,地垫套装,Other Sources,Linktree,0.0,0.0,0.0,1.0,0.0,0.4,0.0,0.0
+2026-12-22,地垫套装,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2026-12-22,地垫套装,Paid Ads,Facebook Ads,23.0,9.0,4.0,4.0,3.06,2.24,0.873,87.26
+2026-12-22,地垫套装,Paid Ads,Google Ads,2.7,2.0,1.0,2.0,0.4,0.9,0.109,10.91
