@@ -467,6 +467,45 @@ a.p16-celllink:focus-visible { outline: 2px solid var(--color-fg); outline-offse
     </div>
   </section>
 
+  <section class="p16-section" id="google-assets">
+    <h2>Google P16 专投素材（视频 / 图片）</h2>
+    <p class="p16-sub">只含有视频、图片素材的 DemandGen 与 Partnership Campaign；搜索、PLA、PMax 没有可拆分的素材，不列。花费、展示、点击、观看与转化均来自 Google 广告后台的素材报告。Convbox 的加购与 P16 成交只能细到 Campaign，见上表，所以这里只比点击率与单次点击成本。Google 转化包含浏览、加购等浅层动作，不等于成交，仅作参考。同一视频投在多个 Campaign 时合并为一行；部分图片在 Google 侧没有同步名称，以素材 ID 末四位标示；花费不足 $1 的素材不列入明细。</p>
+    <div class="p16-tablewrap">
+      <table class="p16-table" data-source="google_sp" data-row-key="selling_point">
+        <thead><tr>
+          <th data-field="selling_point">卖点</th>
+          <th data-field="n">素材数</th>
+          <th data-field="spend">花费</th>
+          <th data-field="impressions">展示</th>
+          <th data-field="clicks">点击</th>
+          <th data-field="ctr">点击率</th>
+          <th data-field="cpc">单次点击成本</th>
+          <th data-field="views">观看</th>
+          <th data-field="conv">Google 转化（参考）</th>
+        </tr></thead>
+        <tbody data-draw="gsp-body"></tbody>
+      </table>
+    </div>
+    <div class="p16-tablewrap">
+      <table class="p16-table" data-source="google_asset_rows" data-row-key="asset_id">
+        <thead><tr>
+          <th data-field="kind">类型</th>
+          <th data-field="asset" class="p16-text">素材</th>
+          <th data-field="selling_point" class="p16-text">卖点</th>
+          <th data-field="campaigns" class="p16-text">投放</th>
+          <th data-field="spend">花费</th>
+          <th data-field="impressions">展示</th>
+          <th data-field="clicks">点击</th>
+          <th data-field="ctr">点击率</th>
+          <th data-field="cpc">单次点击成本</th>
+          <th data-field="views">观看</th>
+          <th data-field="conv">Google 转化（参考）</th>
+        </tr></thead>
+        <tbody data-draw="gassets-body"></tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="p16-section" id="audiences">
     <h2>人群表现</h2>
     <p class="p16-sub">按 Ad Set 的定向归类。兴趣标签来自 Meta Ad Set 设置；再营销为自定义受众，兴趣标签表中不记录，需在 Meta 后台查看具体受众包。</p>
@@ -674,6 +713,33 @@ dash.calc('trend', {
       }
     }
     return out;
+  },
+});
+
+dash.calc('google_asset_rows', {
+  title: 'Google P16 专投素材明细',
+  description: 'DemandGen 与 Partnership Campaign 的视频、图片素材：花费、展示、点击、观看与 Google 转化（素材报告），附卖点标签。',
+  inputs: ['google_assets'],
+  fn: (rows) => {
+    const n = (v) => (v == null || v === '' ? 0 : Number(v));
+    return rows.map((r) => {
+      const spend = n(r.spend), imp = n(r.impressions), clk = n(r.clicks);
+      return { ...r, spend, impressions: imp, clicks: clk, views: n(r.views), conv: n(r.conv), conv_value: n(r.conv_value), ctr: imp ? clk / imp : null, cpc: clk ? spend / clk : null };
+    }).sort((a, b) => b.spend - a.spend);
+  },
+});
+
+dash.calc('google_sp', {
+  title: 'Google P16 专投素材按卖点汇总',
+  description: '把 Google 素材明细按卖点标签汇总：素材数、花费、展示、点击、点击率、单次点击成本、观看与 Google 转化。',
+  inputs: ['google_asset_rows'],
+  fn: (rows) => {
+    const by = new Map();
+    for (const r of rows) {
+      if (!by.has(r.selling_point)) by.set(r.selling_point, { selling_point: r.selling_point, n: 0, spend: 0, impressions: 0, clicks: 0, views: 0, conv: 0 });
+      const o = by.get(r.selling_point); o.n += 1; o.spend += r.spend; o.impressions += r.impressions; o.clicks += r.clicks; o.views += r.views; o.conv += r.conv;
+    }
+    return [...by.values()].map((o) => ({ ...o, ctr: o.impressions ? o.clicks / o.impressions : null, cpc: o.clicks ? o.spend / o.clicks : null })).sort((a, b) => b.spend - a.spend);
   },
 });
 
@@ -1381,6 +1447,35 @@ document.querySelectorAll('.wy-sorts').forEach((g) => {
         td(F.num2(r.orders_attr), r.orders_attr > 0 ? 'p16-good' : 'p16-muted'), td(F.usd(r.revenue_attr), r.revenue_attr > 0 ? 'p16-good' : 'p16-muted'),
         td(r.roas == null ? '—' : F.num2(r.roas), r.roas >= 1 ? 'p16-good' : 'p16-muted'),
         td(F.num2(r.other_units), r.other_units > 0 ? 'p16-good' : 'p16-muted'));
+      tbody.append(tr);
+    }
+  });
+
+  dash.draw('gsp-body', (tbody) => {
+    const d = dash.data('google_sp');
+    tbody.replaceChildren();
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 9); return; }
+    for (const r of d.data) {
+      const tr = document.createElement('tr');
+      tr.append(td(r.selling_point, 'p16-name'), td(F.int(r.n)), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.int(r.clicks)),
+        td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(F.int(r.views)), td(F.num1(r.conv), 'p16-muted'));
+      tbody.append(tr);
+    }
+  });
+
+  dash.draw('gassets-body', (tbody) => {
+    const d = dash.data('google_asset_rows');
+    tbody.replaceChildren();
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { fail(tbody, d.status, 11); return; }
+    const safe = (u) => (typeof u === 'string' && /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/.test(u) ? u : '');
+    for (const r of d.data.filter((x) => x.spend >= 1)) {
+      const tr = document.createElement('tr');
+      const name = document.createElement('td'); name.className = 'p16-name p16-text';
+      const u = safe(r.url);
+      if (u) { const a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = r.asset; a.title = '在 YouTube 打开视频'; name.append(a); }
+      else name.textContent = r.asset;
+      tr.append(td(r.kind), name, td(r.selling_point, 'p16-text'), td(r.campaigns, 'p16-text'), td(F.usd2(r.spend)), td(F.int(r.impressions)), td(F.int(r.clicks)),
+        td(F.pct(r.ctr)), td(r.cpc == null ? '—' : F.usd2(r.cpc)), td(r.kind === '视频' ? F.int(r.views) : '—'), td(F.num1(r.conv), 'p16-muted'));
       tbody.append(tr);
     }
   });
