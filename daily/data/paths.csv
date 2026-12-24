@@ -525,9 +525,26 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,landing_pag
 7605577220271,7,9,2026-12-18 17:56,Email,Email & SMS,,,/,1
 7605577220271,8,9,2026-12-18 20:50,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_V3_Broad_20261209,/products/all-in-one-angled-smith-machine-p16,1
 7605577220271,9,9,2026-12-22 10:19,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/merach-interlocking-rubber-gym-floor-tiles,2
-7605775106223,1,2,2026-12-22 11:12,Facebook Ads,Paid Ads,p16_mof_purchase_newcreatives,,/pages/p16-all-in-one-angled-smith-machine,3
-7605775106223,2,2,2026-12-22 12:13,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,/,1
 7606373318831,1,4,2026-12-22 16:22,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,/products/all-in-one-angled-smith-machine-p16,5
 7606373318831,2,4,2026-12-22 18:36,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
 7606373318831,3,4,2026-12-22 18:36,Impact,Affiliate,SelectAware.com,,/,2
 7606373318831,4,4,2026-12-22 19:08,Impact,Affiliate,PerfectlyOkay,,/,1
+7606830203055,1,9,2026-12-20 04:15,Linktree,Other Sources,,,/,1
+7606830203055,2,9,2026-12-20 04:51,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_thejamestownsend_261208_DC261006-01-07,/pages/p16-all-in-one-angled-smith-machine,5
+7606830203055,3,9,2026-12-20 18:35,Instagram Social,Organic Social,,,/,1
+7606830203055,4,9,2026-12-21 17:11,Klaviyo,Email & SMS,LR | 2026.12.21 | SMS | Christmas Sale & Clearance,,/pages/sale,1
+7606830203055,5,9,2026-12-21 17:19,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_frankmedrano_261210_GP250302-04-02,/pages/p16-all-in-one-angled-smith-machine,1
+7606830203055,6,9,2026-12-21 18:00,Klaviyo,Email & SMS,LR | 2026.12.21 | SMS | Christmas Sale & Clearance,,/pages/sale,1
+7606830203055,7,9,2026-12-22 03:20,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,/pages/p16-all-in-one-angled-smith-machine,1
+7606830203055,8,9,2026-12-22 08:34,Klaviyo,Email & SMS,"welcome 无氧 Email #6 Test #1 December 03, 2026 Variation B",,/products/all-in-one-angled-smith-machine-p16,2
+7606830203055,9,9,2026-12-23 03:00,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_UGC-001-1_GarageAssembly,/pages/p16-all-in-one-angled-smith-machine,1
+7608215240879,1,10,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,/,2
+7608215240879,2,10,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,/pages/sale,1
+7608215240879,3,10,2026-12-08 16:17,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,/,2
+7608215240879,4,10,2026-12-08 16:24,Google Ads,Paid Ads,PMax_Treadmill_MOF_US_20260920,,/pages/ultrawalk-w60-explore,1
+7608215240879,5,10,2026-12-08 16:25,Google Search,Organic Search,,,/collections/treadmills,2
+7608215240879,6,10,2026-12-16 16:50,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,/products/all-in-one-angled-smith-machine-p16,1
+7608215240879,7,10,2026-12-18 17:56,Email,Email & SMS,,,/,1
+7608215240879,8,10,2026-12-18 20:50,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_V3_Broad_20261209,/products/all-in-one-angled-smith-machine-p16,1
+7608215240879,9,10,2026-12-22 10:19,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,/products/merach-interlocking-rubber-gym-floor-tiles,3
+7608215240879,10,10,2026-12-23 17:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,/,1
