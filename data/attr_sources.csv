@@ -1,71 +1,73 @@
 spu,channel_group,channel,product_views,sessions,atc,checkout,atc_events,ic_events,orders_attr,revenue_attr
-P15,AI Assistant,chatgpt.com,14.2,8.0,2.0,4.0,1.6,1.45,0.733,437.99
-P15,Affiliate,Impact,96.7,53.0,36.0,63.0,17.01,29.46,1.414,59.67
-P15,Affiliate,bixgrow_affiliate,106.6,55.0,24.0,24.0,12.88,10.1,0.551,253.0
-P15,Direct,Direct,1473.0,795.0,110.0,74.0,113.0,76.0,1.0,59.99
-P15,Email & SMS,Email,0.0,0.0,0.0,1.0,0.0,0.01,0.0,0.0
-P15,Email & SMS,Klaviyo,188.3,120.0,43.0,57.0,15.59,23.76,3.374,223.54
+P15,AI Assistant,chatgpt.com,17.2,10.0,3.0,4.0,2.01,1.45,0.733,437.99
+P15,Affiliate,Impact,101.6,59.0,37.0,64.0,17.57,30.76,1.414,59.67
+P15,Affiliate,bixgrow_affiliate,124.3,65.0,24.0,25.0,12.88,9.42,0.551,253.0
+P15,Direct,Direct,1668.0,942.0,114.0,75.0,117.0,77.0,1.0,59.99
+P15,Email & SMS,Email,0.0,0.0,0.0,2.0,0.0,0.02,0.003,0.3
+P15,Email & SMS,Klaviyo,242.3,134.0,53.0,63.0,20.27,25.45,3.714,364.14
 P15,Organic Search,Bing Search,7.0,3.0,6.0,4.0,0.61,0.31,0.0,0.0
 P15,Organic Search,Brave Search,0.0,0.0,1.0,1.0,2.0,1.0,0.0,0.0
 P15,Organic Search,DuckDuckGo,25.0,7.0,1.0,1.0,0.02,0.02,0.0,0.0
-P15,Organic Search,Google Search,302.0,136.0,47.0,20.0,19.64,11.26,3.939,139.76
+P15,Organic Search,Google Search,349.6,151.0,50.0,21.0,22.04,11.68,4.345,180.36
 P15,Organic Search,Yahoo Search,0.0,0.0,0.0,0.0,0.0,0.0,0.067,0.0
-P15,Organic Social,Facebook Social,49.0,32.0,23.0,16.0,9.06,6.63,1.879,61.32
-P15,Organic Social,Instagram Social,0.6,2.0,2.0,0.0,0.45,0.0,0.024,1.88
+P15,Organic Social,Facebook Social,58.6,39.0,27.0,21.0,10.43,9.1,1.885,61.92
+P15,Organic Social,Instagram Social,16.1,18.0,9.0,6.0,0.57,0.14,0.107,36.88
 P15,Organic Social,LinkedIn Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P15,Organic Social,Other Social,14.2,2.0,6.0,1.0,2.61,0.4,0.0,0.0
+P15,Organic Social,Other Social,21.2,3.0,7.0,2.0,3.61,1.4,0.0,0.0
 P15,Organic Social,YouTube Social,0.0,0.0,1.0,0.0,0.56,0.0,0.0,0.0
 P15,Other Sources,DC261002-01,0.0,0.0,5.0,1.0,0.1,0.02,0.0,0.0
 P15,Other Sources,HP250602-02,0.0,0.0,5.0,1.0,0.05,0.01,0.0,0.0
-P15,Other Sources,KOL,5.0,3.0,8.0,5.0,1.08,1.3,0.0,0.0
-P15,Other Sources,Linktree,26.9,8.0,2.0,3.0,3.0,2.1,0.0,0.0
+P15,Other Sources,KOL,15.1,7.0,9.0,5.0,2.08,1.3,0.0,0.0
+P15,Other Sources,Linktree,27.9,9.0,8.0,7.0,4.83,4.58,2.0,839.98
 P15,Other Sources,PR,3.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
-P15,Other Sources,Shop APP,3.0,2.0,2.0,2.0,0.15,0.63,0.0,0.0
+P15,Other Sources,Shop APP,5.0,4.0,2.0,2.0,0.15,0.63,0.0,0.0
 P15,Other Sources,app.freegifts.io,0.0,0.0,5.0,1.0,0.05,0.01,0.0,0.0
-P15,Other Sources,app.impact.com,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0
+P15,Other Sources,app.impact.com,0.0,0.0,1.0,1.0,0.01,1.0,0.0,0.0
 P15,Other Sources,checkmate,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P15,Other Sources,copyToPasteBoard,0.0,0.0,0.0,1.0,0.0,0.42,0.0,0.0
-P15,Other Sources,flex_shop,11.0,6.0,1.0,0.0,1.0,0.0,0.0,0.0
+P15,Other Sources,flex_shop,14.0,7.0,1.0,0.0,1.0,0.0,0.0,0.0
 P15,Other Sources,gmail,15.0,4.0,1.0,1.0,0.8,0.8,0.0,0.0
 P15,Other Sources,jfknmlii90.feishu.cn,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P15,Other Sources,linkinreach.feishu.cn,7.6,7.0,0.0,0.0,0.0,0.0,0.0,0.0
 P15,Other Sources,merach.feishu.cn,8.0,7.0,0.0,1.0,0.0,0.41,0.0,0.0
 P15,Other Sources,merachfit.de,0.0,0.0,5.0,1.0,0.05,0.01,0.0,0.0
-P15,Other Sources,merachfit.eu,1.0,1.0,5.0,3.0,0.1,1.12,0.0,0.0
+P15,Other Sources,merachfit.eu,1.0,1.0,6.0,3.0,0.12,1.12,0.0,0.0
 P15,Other Sources,ntp.msn.com,8.0,2.0,2.0,3.0,2.0,2.9,0.0,0.0
-P15,Other Sources,preciso,4.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+P15,Other Sources,preciso,4.5,4.0,0.0,0.0,0.0,0.0,0.0,0.0
 P15,Other Sources,social,0.8,2.0,3.0,0.0,2.02,0.0,0.0,0.0
 P15,Other Sources,tenociglobal.feishu.cn,0.0,0.0,0.0,1.0,0.0,0.04,0.0,0.0
 P15,Other Sources,track123,6.0,5.0,4.0,3.0,1.27,1.02,0.88,23.99
-P15,Other Sources,www.merachfit.ca,0.0,0.0,0.0,2.0,0.0,0.01,0.0,0.0
-P15,Paid Ads,Applovin,33.0,22.0,0.0,4.0,0.0,0.2,0.0,0.0
-P15,Paid Ads,Bing Ads,54.0,23.0,9.0,4.0,5.31,1.47,1.533,1.33
-P15,Paid Ads,Facebook Ads,1179.3,619.0,129.0,142.0,110.51,123.84,20.553,2491.19
-P15,Paid Ads,Google Ads,509.9,212.0,86.0,81.0,53.97,44.85,13.034,1719.93
+P15,Other Sources,wekobear.github.io,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+P15,Other Sources,www.merachfit.ca,4.0,1.0,0.0,2.0,0.0,0.01,0.0,0.0
+P15,Paid Ads,Applovin,43.0,27.0,0.0,4.0,0.0,0.5,0.0,0.0
+P15,Paid Ads,Bing Ads,57.0,26.0,9.0,4.0,5.31,1.47,1.533,1.33
+P15,Paid Ads,Facebook Ads,1314.7,691.0,156.0,157.0,134.14,136.27,24.297,4070.22
+P15,Paid Ads,Google Ads,580.8,250.0,92.0,85.0,57.93,46.25,13.443,2012.84
 P15,Paid Ads,Other Ads,0.0,0.0,0.0,1.0,0.0,0.01,0.013,0.0
-P15,Paid Ads,Preciso,23.6,10.0,6.0,3.0,0.47,0.44,0.006,0.21
-P15,Review & Loyalty,Loox,6.2,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+P15,Paid Ads,Preciso,30.6,14.0,6.0,3.0,0.47,0.44,0.006,0.21
+P15,Review & Loyalty,Loox,6.2,3.0,0.0,1.0,0.0,0.03,0.009,0.91
 P16,AI Assistant,Claude,0.8,1.0,1.0,1.0,1.6,0.8,0.0,0.0
 P16,AI Assistant,Gemini,0.0,0.0,2.0,1.0,0.03,0.01,0.0,0.0
-P16,AI Assistant,chatgpt.com,92.9,64.0,26.0,12.0,12.51,2.59,0.78,2263.13
-P16,Affiliate,Impact,437.1,319.0,171.0,90.0,70.28,37.64,2.416,6252.97
-P16,Affiliate,bixgrow_affiliate,835.4,654.0,101.0,46.0,50.86,29.4,0.453,1306.66
-P16,Direct,Direct,6819.0,4564.0,177.0,109.0,186.0,122.0,1.0,2899.99
+P16,AI Assistant,chatgpt.com,117.5,76.0,27.0,12.0,13.06,2.59,0.78,2263.13
+P16,Affiliate,Impact,518.1,388.0,179.0,102.0,74.0,43.87,3.481,9342.84
+P16,Affiliate,bixgrow_affiliate,920.2,721.0,109.0,49.0,54.31,30.84,0.453,1306.66
+P16,Direct,Direct,8418.0,5733.0,190.0,123.0,199.0,136.0,1.0,2899.99
 P16,Email & SMS,Email,15.8,9.0,6.0,3.0,0.48,0.04,0.012,34.12
-P16,Email & SMS,Klaviyo,1641.1,1181.0,286.0,104.0,146.05,54.22,4.229,11963.28
-P16,Organic Search,Bing Search,44.9,30.0,12.0,12.0,2.78,0.49,0.0,0.0
-P16,Organic Search,DuckDuckGo,60.1,46.0,13.0,4.0,6.85,1.72,0.0,0.0
-P16,Organic Search,Google Search,1733.9,1135.0,246.0,85.0,115.3,39.4,3.633,9995.17
-P16,Organic Search,Yahoo Search,8.1,9.0,1.0,0.0,0.02,0.0,0.067,193.33
+P16,Email & SMS,Klaviyo,1869.4,1372.0,310.0,124.0,151.8,62.78,5.146,14621.6
+P16,Organic Search,Bing Search,51.9,33.0,12.0,11.0,2.78,0.83,0.0,0.0
+P16,Organic Search,Brave Search,6.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+P16,Organic Search,DuckDuckGo,72.1,56.0,13.0,4.0,6.85,1.72,0.0,0.0
+P16,Organic Search,Google Search,2151.6,1386.0,274.0,96.0,131.21,46.01,3.783,10430.17
+P16,Organic Search,Yahoo Search,11.1,11.0,1.0,0.0,0.02,0.0,0.067,193.33
 P16,Organic Search,Yandex,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Organic Social,Facebook Social,594.2,445.0,111.0,61.0,38.67,26.95,1.73,5016.31
-P16,Organic Social,Instagram Social,54.9,35.0,5.0,0.0,2.24,0.0,0.0,0.0
+P16,Organic Social,Facebook Social,711.0,538.0,135.0,80.0,41.44,29.6,1.763,5112.98
+P16,Organic Social,Instagram Social,57.9,37.0,6.0,3.0,3.22,0.04,0.017,48.33
 P16,Organic Social,LinkedIn Social,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Organic Social,Other Social,417.3,328.0,16.0,12.0,10.4,8.23,0.0,0.0
+P16,Organic Social,Other Social,512.1,400.0,17.0,12.0,10.8,8.23,0.0,0.0
 P16,Organic Social,Reddit Social,10.0,1.0,1.0,0.0,0.04,0.0,0.0,0.0
 P16,Organic Social,Twitter Social,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
-P16,Organic Social,Yotube Shopping,158.0,135.0,3.0,2.0,0.46,0.44,0.0,0.0
-P16,Organic Social,YouTube Social,4.0,3.0,3.0,1.0,0.6,0.03,0.0,0.0
+P16,Organic Social,Yotube Shopping,180.0,154.0,3.0,2.0,0.46,0.44,0.0,0.0
+P16,Organic Social,YouTube Social,5.0,4.0,3.0,1.0,0.6,0.03,0.0,0.0
 P16,Other Sources,127.0.0.1:8765,0.0,0.0,2.0,1.0,1.4,0.4,0.0,0.0
 P16,Other Sources,AMZN_US_ShopDirect,2.0,2.0,2.0,0.0,0.54,0.0,0.0,0.0
 P16,Other Sources,BP250101,0.0,0.0,0.0,1.0,0.0,0.01,0.0,0.0
@@ -76,143 +78,151 @@ P16,Other Sources,GG241202,0.8,1.0,0.0,1.0,0.0,0.03,0.0,0.0
 P16,Other Sources,HP250602-02,0.0,0.0,6.0,2.0,0.1,0.02,0.0,0.0
 P16,Other Sources,IP250104,0.0,0.0,1.0,0.0,0.4,0.0,0.0,0.0
 P16,Other Sources,Influncer-YouTube,0.4,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Other Sources,KOL,262.4,208.0,24.0,14.0,5.93,2.25,0.017,48.33
-P16,Other Sources,Linktree,57.5,40.0,3.0,2.0,1.2,0.9,0.0,0.0
+P16,Other Sources,KOL,367.8,299.0,27.0,16.0,8.33,3.66,0.017,48.33
+P16,Other Sources,Linktree,61.0,44.0,3.0,4.0,1.2,1.72,0.4,1160.0
 P16,Other Sources,OC260410,2.0,1.0,5.0,1.0,4.3,0.03,0.0,0.0
-P16,Other Sources,PR,84.5,42.0,6.0,3.0,1.25,0.47,0.0,0.0
-P16,Other Sources,Shop APP,21.8,17.0,1.0,0.0,0.42,0.0,0.0,0.0
+P16,Other Sources,PR,90.5,46.0,6.0,3.0,1.25,0.47,0.0,0.0
+P16,Other Sources,Shop APP,24.8,20.0,1.0,0.0,0.42,0.0,0.0,0.0
+P16,Other Sources,airwallex.lightning.force.com,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0
 P16,Other Sources,app.freegifts.io,2.0,2.0,6.0,3.0,0.48,0.42,0.0,0.0
 P16,Other Sources,app.impact.com,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
-P16,Other Sources,bit.ly,9.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+P16,Other Sources,bit.ly,12.5,5.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,ccn6xtkjsrud.feishu.cn,11.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,ces,0.0,0.0,0.0,1.0,0.0,1.5,0.0,0.0
 P16,Other Sources,checkmate,0.0,0.0,2.0,0.0,0.43,0.0,0.0,0.0
 P16,Other Sources,copyToPasteBoard,0.0,0.0,0.0,1.0,0.0,0.42,0.0,0.0
-P16,Other Sources,cristobalworkingdu-create.github.io,13.0,8.0,3.0,1.0,1.01,0.01,0.0,0.0
+P16,Other Sources,cristobalworkingdu-create.github.io,14.0,9.0,3.0,1.0,1.01,0.01,0.0,0.0
 P16,Other Sources,eir1tseugu5.feishu.cn,22.0,13.0,1.0,0.0,1.0,0.0,0.0,0.0
+P16,Other Sources,fantomfite.com,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,fb,16.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Other Sources,flex_shop,28.4,21.0,4.0,1.0,0.93,0.07,0.0,0.0
+P16,Other Sources,flex_shop,31.4,24.0,4.0,1.0,0.93,0.07,0.0,0.0
 P16,Other Sources,g0u4ecbq2egszpyo-50716115119.shopifypreview.com,0.0,0.0,2.0,1.0,0.01,0.01,0.0,0.0
 P16,Other Sources,generationiron.com,6.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Other Sources,gmail,119.1,106.0,9.0,5.0,2.82,1.89,0.0,0.0
+P16,Other Sources,gmail,121.1,107.0,9.0,5.0,2.82,1.92,0.0,0.0
 P16,Other Sources,kagi.com,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,klarna,5.0,4.0,1.0,1.0,0.05,0.4,0.0,0.0
 P16,Other Sources,linkinreach.feishu.cn,28.3,20.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Other Sources,merach.feishu.cn,35.2,26.0,15.0,12.0,4.62,5.5,0.0,0.0
-P16,Other Sources,merachfit.de,2.5,2.0,11.0,4.0,3.52,0.44,0.0,0.0
-P16,Other Sources,merachfit.eu,10.0,4.0,11.0,6.0,5.61,1.67,0.0,0.0
+P16,Other Sources,merach.feishu.cn,36.2,27.0,15.0,12.0,4.6,5.5,0.0,0.0
+P16,Other Sources,merachfit.de,3.5,3.0,11.0,4.0,3.52,0.44,0.0,0.0
+P16,Other Sources,merachfit.eu,11.0,5.0,11.0,6.0,5.61,1.67,0.0,0.0
 P16,Other Sources,newsletter,0.0,0.0,2.0,0.0,0.2,0.0,0.0,0.0
 P16,Other Sources,ntp.msn.cn,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Other Sources,ntp.msn.com,10.0,4.0,1.0,8.0,0.76,6.54,0.0,0.0
+P16,Other Sources,ntp.msn.com,11.0,5.0,1.0,8.0,0.76,5.81,0.0,0.0
 P16,Other Sources,platadmin.wickfire.com,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,rankite.com,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0
-P16,Other Sources,referral,3.7,8.0,1.0,1.0,0.5,0.5,0.0,0.0
+P16,Other Sources,referral,4.7,11.0,1.0,1.0,0.5,0.5,0.0,0.0
 P16,Other Sources,safe.menlosecurity.com,3.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,shared.outlook.inky.com,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,shopify,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,shopify_email,0.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0
-P16,Other Sources,social,13.9,15.0,10.0,3.0,4.08,3.04,0.0,0.0
+P16,Other Sources,social,14.4,16.0,10.0,3.0,3.7,3.04,0.0,0.0
 P16,Other Sources,t.yesware.com,4.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,tenociglobal.feishu.cn,7.0,5.0,0.0,1.0,0.0,0.04,0.0,0.0
 P16,Other Sources,track123,13.0,12.0,8.0,3.0,3.13,2.38,0.0,0.0
 P16,Other Sources,ui.ads.microsoft.com,0.0,0.0,0.0,1.0,0.0,0.5,0.0,0.0
 P16,Other Sources,verifypass.com,0.0,0.0,1.0,0.0,0.4,0.0,0.0,0.0
-P16,Other Sources,wekobear.github.io,0.0,0.0,0.0,1.0,0.0,0.91,0.0,0.0
+P16,Other Sources,wekobear.github.io,4.0,1.0,1.0,1.0,0.53,0.91,0.0,0.0
 P16,Other Sources,www.garagegymreviews.com,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
 P16,Other Sources,www.globaltechaward.com,0.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0
+P16,Other Sources,www.googleadservices.com,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,www.kayipro.com,0.0,0.0,0.0,1.0,0.0,0.4,0.0,0.0
 P16,Other Sources,www.klaviyo.com,0.0,0.0,0.0,1.0,0.0,0.07,0.0,0.0
-P16,Other Sources,www.merachfit.ca,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+P16,Other Sources,www.merachfit.ca,4.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,www.openpr.com,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P16,Other Sources,www.shape.com,5.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
-P16,Paid Ads,Applovin,156.5,144.0,4.0,5.0,3.05,3.1,0.0,0.0
-P16,Paid Ads,Bing Ads,350.3,226.0,41.0,10.0,25.46,6.93,1.467,4253.32
-P16,Paid Ads,Facebook Ads,13935.5,10284.0,912.0,435.0,737.45,392.84,13.366,36035.04
-P16,Paid Ads,Google Ads,8552.7,5792.0,623.0,250.0,427.6,164.38,12.818,34879.74
-P16,Paid Ads,Other Ads,23.7,20.0,6.0,1.0,1.86,0.01,0.013,36.25
-P16,Paid Ads,Preciso,19.8,20.0,11.0,1.0,3.6,0.4,0.0,0.0
-P16,Review & Loyalty,Judgeme,1.0,1.0,1.0,0.0,0.4,0.0,0.0,0.0
+P16,Other Sources,xybivlb,4.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0
+P16,Paid Ads,Applovin,168.5,154.0,4.0,5.0,3.05,3.25,0.0,0.0
+P16,Paid Ads,Bing Ads,398.0,261.0,41.0,11.0,25.46,7.93,1.467,4253.32
+P16,Paid Ads,Facebook Ads,18250.3,13276.0,1099.0,559.0,916.43,505.63,19.049,52516.65
+P16,Paid Ads,Google Ads,12276.7,8845.0,695.0,302.0,480.18,203.63,16.552,45109.82
+P16,Paid Ads,Other Ads,30.1,28.0,7.0,1.0,2.26,0.01,0.013,36.25
+P16,Paid Ads,Preciso,37.5,35.0,11.0,2.0,3.6,0.8,0.0,0.0
+P16,Review & Loyalty,Judgeme,2.0,2.0,1.0,0.0,0.4,0.0,0.0,0.0
 P16,Review & Loyalty,Loox,3.6,4.0,6.0,1.0,0.17,0.5,0.0,0.0
 P16,Review & Loyalty,Trustpilot,0.4,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P17,AI Assistant,chatgpt.com,15.0,11.0,2.0,2.0,1.5,3.0,1.6,239.98
-P17,Affiliate,Impact,10.0,7.0,9.0,5.0,1.49,2.43,0.014,2.14
-P17,Affiliate,bixgrow_affiliate,16.9,21.0,5.0,3.0,3.8,2.5,0.4,60.0
-P17,Direct,Direct,450.0,392.0,27.0,25.0,27.0,33.0,0.0,0.0
-P17,Email & SMS,Klaviyo,7.0,6.0,7.0,2.0,1.79,0.53,0.209,31.3
-P17,Organic Search,Google Search,38.9,35.0,12.0,5.0,7.04,2.65,0.443,66.42
-P17,Organic Social,Facebook Social,8.0,9.0,24.0,6.0,7.45,2.77,0.429,64.28
-P17,Organic Social,Instagram Social,2.0,3.0,2.0,0.0,0.1,0.0,0.0,0.0
+P17,AI Assistant,chatgpt.com,24.0,19.0,2.0,2.0,1.5,3.0,1.6,239.98
+P17,Affiliate,Impact,11.0,8.0,11.0,6.0,1.51,2.06,0.014,2.14
+P17,Affiliate,bixgrow_affiliate,19.9,24.0,6.0,3.0,4.8,2.5,0.4,60.0
+P17,Direct,Direct,612.0,539.0,28.0,27.0,28.0,35.0,0.0,0.0
+P17,Email & SMS,Klaviyo,15.0,12.0,12.0,6.0,4.51,1.48,0.675,101.3
+P17,Organic Search,Google Search,42.9,39.0,18.0,5.0,11.49,2.65,0.443,66.42
+P17,Organic Social,Facebook Social,13.0,14.0,34.0,12.0,12.42,6.19,0.462,69.28
+P17,Organic Social,Instagram Social,2.0,3.0,5.0,3.0,0.16,0.04,0.017,2.5
+P17,Organic Social,Other Social,0.0,0.0,3.0,0.0,2.4,0.0,0.0,0.0
 P17,Other Sources,KOL,0.0,0.0,1.0,0.0,0.4,0.0,0.0,0.0
-P17,Other Sources,Linktree,1.0,1.0,1.0,1.0,1.0,0.4,0.0,0.0
+P17,Other Sources,Linktree,1.0,1.0,4.0,3.0,2.2,1.22,0.4,60.0
 P17,Other Sources,PR,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+P17,Other Sources,bit.ly,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
 P17,Other Sources,flex_shop,5.0,3.0,3.0,1.0,2.02,1.0,0.0,0.0
 P17,Other Sources,merach.feishu.cn,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
+P17,Other Sources,preciso,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P17,Other Sources,track123,0.0,0.0,2.0,1.0,0.05,0.03,0.017,2.61
-P17,Paid Ads,Applovin,10.0,10.0,0.0,2.0,0.0,0.1,0.0,0.0
-P17,Paid Ads,Bing Ads,13.5,12.0,2.0,0.0,2.0,0.0,0.0,0.0
-P17,Paid Ads,Facebook Ads,215.0,183.0,73.0,25.0,59.87,19.52,1.481,222.14
-P17,Paid Ads,Google Ads,66.2,45.0,25.0,9.0,15.99,4.07,1.407,211.06
+P17,Paid Ads,Applovin,14.0,14.0,0.0,2.0,0.0,0.25,0.0,0.0
+P17,Paid Ads,Bing Ads,19.5,18.0,3.0,1.0,3.0,1.0,0.0,0.0
+P17,Paid Ads,Facebook Ads,241.0,204.0,126.0,39.0,105.52,32.1,4.164,624.62
+P17,Paid Ads,Google Ads,80.2,58.0,39.0,11.0,27.51,5.47,1.807,271.05
 P17,Paid Ads,Preciso,2.5,3.0,2.0,0.0,0.51,0.0,0.0,0.0
 P18,AI Assistant,chatgpt.com,0.0,0.0,0.0,0.0,0.0,0.0,0.6,197.99
-P18,Affiliate,Impact,20.1,20.0,22.0,20.0,8.59,7.09,1.007,331.61
-P18,Affiliate,bixgrow_affiliate,41.7,42.0,8.0,4.0,4.88,1.56,0.422,138.23
-P18,Direct,Direct,573.0,486.0,46.0,36.0,46.0,36.0,1.0,329.99
-P18,Email & SMS,Email,13.5,11.0,2.0,1.0,0.51,0.5,0.0,0.0
-P18,Email & SMS,Klaviyo,131.8,126.0,27.0,21.0,8.41,7.87,3.715,1168.39
-P18,Organic Search,Bing Search,2.0,2.0,2.0,3.0,0.02,0.3,0.0,0.0
-P18,Organic Search,DuckDuckGo,4.1,5.0,0.0,0.0,0.0,0.0,0.0,0.0
-P18,Organic Search,Google Search,92.1,83.0,12.0,9.0,4.62,4.56,1.328,420.7
+P18,Affiliate,Impact,21.1,21.0,24.0,23.0,9.61,8.13,1.007,331.61
+P18,Affiliate,bixgrow_affiliate,63.2,63.0,10.0,4.0,6.38,1.56,0.422,138.23
+P18,Direct,Direct,683.0,584.0,128.0,124.0,128.0,124.0,1.0,329.99
+P18,Email & SMS,Email,14.5,12.0,2.0,1.0,0.51,0.5,0.0,0.0
+P18,Email & SMS,Klaviyo,145.3,138.0,30.0,25.0,9.83,9.02,4.232,1338.89
+P18,Organic Search,Bing Search,3.0,3.0,2.0,3.0,0.02,0.3,0.0,0.0
+P18,Organic Search,DuckDuckGo,5.1,6.0,0.0,0.0,0.0,0.0,0.0,0.0
+P18,Organic Search,Google Search,120.0,112.0,16.0,11.0,6.82,6.56,1.478,470.2
 P18,Organic Search,Yahoo Search,0.2,1.0,1.0,0.0,0.1,0.0,0.067,22.0
-P18,Organic Social,Facebook Social,28.7,33.0,20.0,11.0,8.58,3.94,1.017,335.75
-P18,Organic Social,Instagram Social,16.0,17.0,1.0,0.0,0.4,0.0,0.0,0.0
+P18,Organic Social,Facebook Social,32.2,37.0,23.0,14.0,9.17,4.9,1.017,335.75
+P18,Organic Social,Instagram Social,18.0,18.0,2.0,4.0,1.0,0.64,0.017,5.5
 P18,Organic Social,Other Social,1.0,1.0,3.0,0.0,0.91,0.0,0.0,0.0
 P18,Other Sources,CP250907-05,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,DC261002-01,0.0,0.0,2.0,0.0,0.04,0.0,0.0,0.0
 P18,Other Sources,GG241202,0.0,0.0,0.0,1.0,0.0,0.44,0.444,124.67
 P18,Other Sources,HP250602-02,0.0,0.0,2.0,0.0,0.02,0.0,0.0,0.0
-P18,Other Sources,KOL,6.0,6.0,2.0,1.0,0.1,0.02,0.022,6.23
-P18,Other Sources,Linktree,2.0,2.0,0.0,1.0,0.0,0.4,0.0,0.0
-P18,Other Sources,Shop APP,1.0,1.0,0.0,1.0,0.0,0.4,0.029,9.43
+P18,Other Sources,KOL,11.0,9.0,4.0,1.0,1.7,0.02,0.022,6.23
+P18,Other Sources,Linktree,2.0,2.0,0.0,3.0,0.0,1.22,0.4,132.0
+P18,Other Sources,Shop APP,5.0,2.0,0.0,1.0,0.0,0.4,0.029,9.43
 P18,Other Sources,app.freegifts.io,0.0,0.0,2.0,0.0,0.02,0.0,0.0,0.0
 P18,Other Sources,checkmate,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,flex_shop,2.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0
 P18,Other Sources,linkinreach.feishu.cn,11.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,merach.feishu.cn,6.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,merachfit.de,0.0,0.0,2.0,0.0,0.02,0.0,0.0,0.0
-P18,Other Sources,merachfit.eu,0.0,0.0,2.0,0.0,0.04,0.0,0.0,0.0
+P18,Other Sources,merachfit.eu,1.0,1.0,2.0,0.0,0.04,0.0,0.0,0.0
 P18,Other Sources,ntp.msn.com,0.0,0.0,0.0,2.0,0.0,1.9,0.0,0.0
+P18,Other Sources,preciso,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,referral,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 P18,Other Sources,track123,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-P18,Paid Ads,Applovin,6.0,6.0,0.0,3.0,0.0,1.1,0.0,0.0
+P18,Paid Ads,Applovin,6.0,6.0,0.0,3.0,0.0,1.25,0.0,0.0
 P18,Paid Ads,Bing Ads,11.3,11.0,3.0,2.0,1.83,0.83,0.467,154.0
-P18,Paid Ads,Facebook Ads,635.2,597.0,99.0,62.0,77.15,45.82,10.545,3387.84
-P18,Paid Ads,Google Ads,127.6,122.0,41.0,33.0,22.74,16.25,5.937,1903.47
+P18,Paid Ads,Facebook Ads,762.7,719.0,125.0,82.0,99.19,64.16,12.661,4086.32
+P18,Paid Ads,Google Ads,1482.8,1397.0,73.0,55.0,50.78,37.15,7.737,2497.45
 P18,Paid Ads,Preciso,6.1,4.0,1.0,1.0,1.0,1.0,0.4,132.0
 P18,Review & Loyalty,Loox,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-地垫套装,AI Assistant,chatgpt.com,9.0,5.0,5.0,1.0,4.01,1.0,1.2,119.99
-地垫套装,Affiliate,Impact,48.4,21.0,20.0,9.0,10.05,3.69,7.112,594.85
-地垫套装,Affiliate,bixgrow_affiliate,27.3,23.0,15.0,6.0,6.82,3.93,1.089,96.8
-地垫套装,Direct,Direct,778.0,506.0,30.0,17.0,35.0,39.0,9.0,809.91
-地垫套装,Email & SMS,Email,3.0,2.0,1.0,0.0,0.8,0.0,0.0,0.0
-地垫套装,Email & SMS,Klaviyo,160.3,119.0,27.0,13.0,9.81,4.16,5.202,435.79
+地垫套装,AI Assistant,chatgpt.com,9.0,5.0,6.0,1.0,4.41,1.0,2.867,286.68
+地垫套装,Affiliate,Impact,52.4,23.0,22.0,9.0,11.22,3.69,7.112,594.85
+地垫套装,Affiliate,bixgrow_affiliate,28.8,25.0,16.0,6.0,6.82,3.93,1.223,110.23
+地垫套装,Direct,Direct,865.0,574.0,33.0,17.0,38.0,39.0,9.0,809.91
+地垫套装,Email & SMS,Email,3.0,2.0,3.0,2.0,0.55,0.11,0.067,6.71
+地垫套装,Email & SMS,Klaviyo,183.3,139.0,28.0,17.0,10.21,4.73,5.269,442.45
 地垫套装,Organic Search,Bing Search,1.0,1.0,2.0,1.0,0.02,0.01,0.0,0.0
-地垫套装,Organic Search,Brave Search,0.4,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+地垫套装,Organic Search,Brave Search,1.4,2.0,0.0,0.0,0.0,0.0,0.0,0.0
 地垫套装,Organic Search,DuckDuckGo,3.0,3.0,2.0,1.0,1.4,0.05,0.446,37.92
-地垫套装,Organic Search,Google Search,132.6,81.0,36.0,13.0,20.19,6.25,24.459,2229.25
-地垫套装,Organic Social,Facebook Social,150.4,132.0,19.0,8.0,6.11,3.77,0.468,46.47
-地垫套装,Organic Social,Instagram Social,3.6,4.0,0.0,0.0,0.0,0.0,0.0,0.0
-地垫套装,Organic Social,Other Social,15.0,9.0,3.0,2.0,0.81,0.41,0.0,0.0
+地垫套装,Organic Search,Google Search,151.5,96.0,42.0,13.0,23.99,6.25,24.793,2262.68
+地垫套装,Organic Social,Facebook Social,158.4,137.0,24.0,14.0,9.58,7.73,0.468,46.47
+地垫套装,Organic Social,Instagram Social,3.6,4.0,0.0,3.0,0.0,0.04,0.017,1.67
+地垫套装,Organic Social,Other Social,16.0,10.0,3.0,2.0,0.81,0.41,0.0,0.0
 地垫套装,Organic Social,Reddit Social,0.5,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 地垫套装,Organic Social,Yotube Shopping,0.0,0.0,1.0,0.0,0.01,0.0,0.0,0.0
 地垫套装,Other Sources,DC261002-01,0.0,0.0,2.0,1.0,0.04,0.02,0.0,0.0
 地垫套装,Other Sources,GG241202,0.0,0.0,0.0,1.0,0.0,0.44,1.778,136.0
 地垫套装,Other Sources,HP250602-02,0.0,0.0,2.0,1.0,0.02,0.01,0.0,0.0
-地垫套装,Other Sources,KOL,2.0,2.0,3.0,2.0,0.12,0.07,0.089,6.8
-地垫套装,Other Sources,Linktree,10.1,8.0,0.0,1.0,0.0,0.4,0.0,0.0
-地垫套装,Other Sources,Shop APP,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+地垫套装,Other Sources,KOL,3.0,3.0,3.0,2.0,0.12,0.07,0.089,6.8
+地垫套装,Other Sources,Linktree,10.1,8.0,0.0,3.0,0.0,1.22,0.4,40.0
+地垫套装,Other Sources,Shop APP,3.0,3.0,0.0,0.0,0.0,0.0,0.0,0.0
 地垫套装,Other Sources,app.freegifts.io,0.0,0.0,2.0,1.0,0.02,0.01,0.0,0.0
 地垫套装,Other Sources,facebook-FeaturedOfferings,0.1,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-地垫套装,Other Sources,flex_shop,2.0,1.0,5.0,2.0,2.62,1.1,0.0,0.0
+地垫套装,Other Sources,flex_shop,3.0,2.0,5.0,2.0,2.62,1.1,0.0,0.0
 地垫套装,Other Sources,gmail,1.0,1.0,2.0,1.0,0.04,0.02,0.0,0.0
 地垫套装,Other Sources,klarna,0.0,0.0,1.0,0.0,0.02,0.0,0.0,0.0
 地垫套装,Other Sources,linkinreach.feishu.cn,11.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0
@@ -223,9 +233,9 @@ P18,Review & Loyalty,Loox,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
 地垫套装,Other Sources,referral,7.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0
 地垫套装,Other Sources,social,9.0,2.0,1.0,0.0,1.0,0.0,0.0,0.0
 地垫套装,Other Sources,track123,2.0,2.0,2.0,1.0,0.07,0.05,0.0,0.0
-地垫套装,Paid Ads,Applovin,4.0,4.0,0.0,2.0,0.0,0.2,0.0,0.0
-地垫套装,Paid Ads,Bing Ads,13.0,5.0,3.0,1.0,1.9,0.4,0.015,1.31
-地垫套装,Paid Ads,Facebook Ads,1045.2,792.0,84.0,46.0,73.42,43.23,5.008,470.09
-地垫套装,Paid Ads,Google Ads,141.9,88.0,39.0,18.0,20.97,7.87,21.134,1872.82
+地垫套装,Paid Ads,Applovin,4.0,4.0,0.0,2.0,0.0,0.5,0.0,0.0
+地垫套装,Paid Ads,Bing Ads,14.0,6.0,3.0,1.0,1.9,0.4,0.015,1.31
+地垫套装,Paid Ads,Facebook Ads,1125.7,848.0,103.0,60.0,89.48,53.23,9.321,901.29
+地垫套装,Paid Ads,Google Ads,158.0,99.0,45.0,22.0,24.9,10.07,23.135,2072.94
 地垫套装,Paid Ads,Other Ads,0.0,0.0,1.0,0.0,0.4,0.0,0.0,0.0
 地垫套装,Paid Ads,Preciso,13.1,9.0,5.0,2.0,1.8,0.87,0.0,0.0

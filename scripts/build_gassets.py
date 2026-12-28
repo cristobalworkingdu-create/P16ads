@@ -1,11 +1,13 @@
 import pandas as pd
-d=pd.read_csv('raw/g_assets_1220.csv',dtype={'asset_id':str,'yt':str})
-T={'7E7emt2UHoE':'P16 TVC 主片（All-In-One Angled Smith）','_IZ0EZalFv8':'Shorts：HomeGymWithMe','vFDryBVqj1I':'Shorts：HomeGymBuild（Why did I wait…）',
+d=pd.read_csv('raw/g_assets_1227.csv',dtype={'asset_id':str,'yt':str})
+YTF={'451297741780':'1LeQupafgj0','451369312020':'7E7emt2UHoE','451369305417':'v27z3TPCGQA'}
+d['yt']=d.apply(lambda r: r.yt if isinstance(r.yt,str) else YTF.get(r.asset_id),axis=1)
+T={'v27z3TPCGQA':'ScienceBasedFitness 测评剪辑（61 秒）','7E7emt2UHoE':'P16 TVC 主片（All-In-One Angled Smith）','_IZ0EZalFv8':'Shorts：HomeGymWithMe','vFDryBVqj1I':'Shorts：HomeGymBuild（Why did I wait…）',
 '3J640R_LFuY':'Gary Walker：Ultimate Home Gym After 50','QUw8m-tpIT4':'frank_medrano：One Pull Changes Everything（测评）','MyEBZ1TfxOk':'starboy_camair：#pushday Shorts',
 '1LeQupafgj0':'TVC Safety 15s','oX8Y5mOsYaM':'Beyond Bodyweight. Keep Expanding.','CY4P-nEQbYU':'自动生成：First 300 Get Extra $150','kahtoa90nuQ':'自动生成：First 300 Get Extra $150（2）',
 'fubgFrE3iJ0':'自动生成：First 300 Get Extra $150（3）','e-DdfaSoZIA':'自动生成：Home Gym Deal Ends 11/30','dyppKRtXNs0':'自动生成：Home Gym Deal Ends 11/30（2）','Q6M30udEdug':'自动生成：Cozy Christmas Deals',
 'TvuG1TNh8dw':'自动生成：Up to $200 Off','PSUYXqS-cOM':'自动生成：All-in-One Angled Smith','ANyeGSe6Zvs':'自动生成：All-in-One Angled Smith（2）','80AcRY68kx8':'自动生成：MERACH Official P16'}
-SP={'7E7emt2UHoE':'家庭 / 亲子 / 居家','_IZ0EZalFv8':'家庭 / 亲子 / 居家','vFDryBVqj1I':'家庭 / 亲子 / 居家','3J640R_LFuY':'KOL 测评','QUw8m-tpIT4':'KOL 测评','MyEBZ1TfxOk':'动作展示（KOL）',
+SP={'v27z3TPCGQA':'KOL 测评','7E7emt2UHoE':'家庭 / 亲子 / 居家','_IZ0EZalFv8':'家庭 / 亲子 / 居家','vFDryBVqj1I':'家庭 / 亲子 / 居家','3J640R_LFuY':'KOL 测评','QUw8m-tpIT4':'KOL 测评','MyEBZ1TfxOk':'动作展示（KOL）',
 '1LeQupafgj0':'安全 / 独练','CY4P-nEQbYU':'节日 / 大促 / 价格','kahtoa90nuQ':'节日 / 大促 / 价格','fubgFrE3iJ0':'节日 / 大促 / 价格','e-DdfaSoZIA':'节日 / 大促 / 价格','dyppKRtXNs0':'节日 / 大促 / 价格',
 'Q6M30udEdug':'节日 / 大促 / 价格','TvuG1TNh8dw':'节日 / 大促 / 价格','PSUYXqS-cOM':'一机多站','ANyeGSe6Zvs':'一机多站','80AcRY68kx8':'纯产品展示'}
 STAR={'sYkGcAlsoKs','uIaXxZqGH6M','pdqjgKRM1v4','e9zi2T0Im8E','BZuBR6wrP24'}
@@ -25,12 +27,14 @@ for k,g in d.groupby('key'):
         y=r.yt; kind='视频'; url='https://www.youtube.com/watch?v='+y
         name=T.get(y) or ('starboy_camair 合作视频 '+y if y in STAR else 'YouTube '+y)
         sp=SP.get(y) or ('动作展示（KOL）' if y in STAR else '未标注')
+    elif r.field_type=='YOUTUBE_VIDEO':
+        a=r.asset_id; kind='视频'; url=''; name='视频素材 …'+a[-4:]+'（Google 侧未同步视频信息）'; sp='未标注'
     else:
         a=r.asset_id; kind='图片'; url=''
         name=(IMG.get(a) or '名称未同步 …'+a[-4:])+'（'+FT.get(r.field_type,'')+'）'
         sp='一机多站' if 'DemandGen 图片' in set(g.camp) else '未标注'
     cs=' / '.join(sorted(set(g.camp)))
-    out.append(dict(kind=kind,asset=name,asset_id=r.asset_id if kind=='图片' else r.yt,url=url,campaigns=cs,selling_point=sp,
+    out.append(dict(kind=kind,asset=name,asset_id=r.asset_id if (kind=='图片' or not isinstance(r.yt,str)) else r.yt,url=url,campaigns=cs,selling_point=sp,
       spend=round(g.cost.sum(),2),impressions=int(g.imp.sum()),clicks=int(g.clk.sum()),views=int(g.views.sum()),conv=round(g.conv.sum(),2),conv_value=round(g.val.sum(),2)))
 o=pd.DataFrame(out).sort_values('spend',ascending=False)
 o.to_csv('google_assets.csv',index=False); print(o.to_string(index=False)); print(o.spend.sum())
