@@ -1,5 +1,5 @@
 import pandas as pd
-d=pd.read_csv('raw/g_assets_1227.csv',dtype={'asset_id':str,'yt':str})
+d=pd.read_csv('raw/g_assets_1229.csv',dtype={'asset_id':str,'yt':str})
 YTF={'451297741780':'1LeQupafgj0','451369312020':'7E7emt2UHoE','451369305417':'v27z3TPCGQA'}
 d['yt']=d.apply(lambda r: r.yt if isinstance(r.yt,str) else YTF.get(r.asset_id),axis=1)
 T={'v27z3TPCGQA':'ScienceBasedFitness 测评剪辑（61 秒）','7E7emt2UHoE':'P16 TVC 主片（All-In-One Angled Smith）','_IZ0EZalFv8':'Shorts：HomeGymWithMe','vFDryBVqj1I':'Shorts：HomeGymBuild（Why did I wait…）',
