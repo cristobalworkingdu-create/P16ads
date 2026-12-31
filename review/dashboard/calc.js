@@ -169,12 +169,25 @@
   });
 
   dash.calc('kol_posts', {
-    title: '达人内容逐条表现', description: '内容日历中已发布的每条达人内容及其播放与互动：TikTok 取 TikTok 后台数据（截至 11-26），Instagram、YouTube 为 11-30 网页抓取，Facebook 播放取达人合作管理表、互动为网页抓取。图文帖无播放，互动率留空；YouTube 无公开转发数，按赞与评计。互动率 =（赞 + 评 + 转）÷ 播放。',
+    title: '达人内容逐条表现', description: '内容日历中已发布的每条达人内容及其播放与互动：TikTok 取 TikTok 后台数据（截至 11-26），Instagram、YouTube 为 11-30、12-08、12-24 或 12-31 网页抓取，Facebook 播放取达人合作管理表、互动为网页抓取，12 月新增的 Facebook 帖子无法抓取。图文帖无播放，互动率留空；YouTube 无公开转发数，按赞与评计。互动率 =（赞 + 评 + 转）÷ 播放。',
     inputs: ['content_calendar'],
     fn: (content_calendar) => content_calendar.filter((c) => c.channel === '达人' && N(c.published)).map((c) => ({
       track_id: c.track_id, date: c.date, creator: c.account, platform: c.platform, level: c.level && c.level !== '未评级' ? c.level : '', url: c.url,
       views: views(c), likes: num(c.likes), comments: num(c.comments), shares: num(c.shares), er: er(c), source: c.metric_source || '暂无数据',
     })).sort((a, b) => (a.date < b.date ? -1 : 1)),
+  });
+
+  dash.calc('kol_scores', {
+    title: '达人内容评分', description: '内容日历中市场团队给出的达人内容评分：人群、卖点、品牌场景各 1–5 分，合计为评分量级；附该条内容的播放、点赞、是否适合投放与评语。',
+    inputs: ['content_calendar', 'kol_posts'],
+    fn: (content_calendar, kol_posts) => {
+      const kp = new Map(kol_posts.map((r) => [r.track_id, r]));
+      return content_calendar.filter((c) => num(c.score_total) !== null).map((c) => {
+        const p = kp.get(c.track_id) || {};
+        const note = [c.aud_note && '人群：' + c.aud_note, c.sp_note && '卖点：' + c.sp_note, c.brand_note && '品牌场景：' + c.brand_note].filter(Boolean).join('；');
+        return { track_id: c.track_id, date: c.date, creator: c.account, platform: c.platform, url: c.url, aud: num(c.aud_score), sp: num(c.sp_score), brand: num(c.brand_score), total: num(c.score_total), ad_ok: c.ad_ok || '', views: p.views ?? null, likes: p.likes ?? null, note };
+      }).sort((a, b) => b.total - a.total || (a.date < b.date ? -1 : 1));
+    },
   });
 
   dash.calc('kol_summary', {
@@ -316,6 +329,7 @@
       const brandPaid = ordSet((t) => t.touch_type === '付费广告' && t.channel !== 'Facebook Ads' && /brand/i.test(t.campaign_name || ''));
       const gOrg = ordSet((t) => t.touch_type === '自然搜索');
       const metaTop = ct.filter((r) => r.type === '付费广告' && r.via.startsWith('Meta'))[0] || {};
+      const metaP16 = ct.filter((r) => r.type === '付费广告' && r.via.startsWith('Meta') && /P16/.test(r.name))[0] || {};
       const selfMade = ordSet(camp(/自制/)), retarget = ordSet(camp(/Retargeting/i));
       const kolAd = ordSet((t) => t.touch_type === '付费广告' && t.channel === 'Facebook Ads' && /(_TK_|TK_|_INS_|reviews|TKvideo)/i.test(t.ad_name || ''));
       const edmRow = (re) => ct.find((r) => r.type === 'EDM' && re.test(r.name)) || {};
@@ -350,7 +364,8 @@
         spread_creator: spread.cr || '', spread_ratio: spread.ratio ? Math.round(spread.ratio) : null,
         off_top_name: offV[0] ? offV[0].name : '', off_top_views: offV[0] ? offV[0].views : null, off_top_likes: offV[0] ? offV[0].likes : null, off_next_views: offV[1] ? offV[1].views : null, off_img_likes_max: offImg.length ? Math.max(...offImg.map((r) => N(r.likes))) : null,
         path_orders: withPath, orgp_any: gOrg.any, orgp_last: gOrg.last, brand_paid_last: brandPaid.last,
-        meta_top_name: metaTop.name || '', meta_top_orders: metaTop.orders ?? null, meta_top_net: metaTop.net ?? null,
+        meta_top_name: metaTop.name || '', meta_top_orders: metaTop.orders ?? null, meta_top_net: metaTop.net ?? null, meta_top_last: metaTop.last ?? null,
+        meta_p16_name: metaP16.name || '', meta_p16_orders: metaP16.orders ?? null, meta_p16_net: metaP16.net ?? null,
         self_any: selfMade.any, self_last: selfMade.last, ret_any: retarget.any, ret_last: retarget.last, kol_ad_orders: kolAd.any,
         welcome_orders: welcome.orders ?? null, story_orders: story.orders ?? null, story_net: story.net ?? null, abandon_any: abandon.any, abandon_last: abandon.last,
         aff_any: affP.any, aff_last: affP.last,

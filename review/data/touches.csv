@@ -375,3 +375,307 @@ order_id,step,steps,time,channel,channel_group,campaign_name,ad_name,touch_type
 7567126102191,3,3,2026-12-06 10:18,Klaviyo,Email & SMS,LR | Welcome Flow Email #2,,EDM
 7568918347951,1,2,2026-12-07 04:04,Facebook Ads,Paid Ads,Winnie_US_260630_2519_MOF_Pur,Video_TK_2519_totally_tasha1_260506_7636627108613147918,付费广告
 7568918347951,2,2,2026-12-07 04:11,Facebook Ads,Paid Ads,Danni_US_261023_2519_MOF_Pur,Video_2519_TK_curveswithconfidence1_260718_7663532447526587678,付费广告
+7570908905647,1,6,2026-12-07 18:25,Facebook Ads,Paid Ads,Winnie_US_250912_ASC_2448_PUR_TKvideo,2438_TKvideo_sammie.rae_fitness_0214,付费广告
+7570908905647,2,6,2026-12-07 18:59,Facebook Ads,Paid Ads,Winnie_US_260824_2448_MOF_Pur,Video_2448_TK_erinelissa91_260819_7675468636244544799,付费广告
+7570908905647,3,6,2026-12-07 19:15,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7570908905647,4,6,2026-12-07 19:15,Impact,Affiliate,Seek & Score,,联盟
+7570908905647,5,6,2026-12-07 19:18,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7570908905647,6,6,2026-12-07 19:19,Impact,Affiliate,Seek & Score,,联盟
+7573455077551,1,2,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,AI 助手
+7573455077551,2,2,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,付费广告
+7573834858671,1,1,2026-12-08 19:06,Google Search,Organic Search,,,自然搜索
+7573868150959,1,8,2026-11-20 12:22,Google Search,Organic Search,,,自然搜索
+7573868150959,2,8,2026-11-20 13:27,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7573868150959,3,8,2026-11-20 22:47,Google Search,Organic Search,,,自然搜索
+7573868150959,4,8,2026-12-04 06:28,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_thejamestownsend_DC261006-01-01,付费广告
+7573868150959,5,8,2026-12-04 20:59,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,VID_P16_YT_SBF_Reviews_IG250304-07-01,付费广告
+7573868150959,6,8,2026-12-07 09:58,Google Search,Organic Search,,,自然搜索
+7573868150959,7,8,2026-12-08 18:52,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7573868150959,8,8,2026-12-08 19:14,Google Search,Organic Search,,,自然搜索
+7575622484143,1,1,2026-12-09 13:46,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7576075600047,1,13,2026-11-28 09:06,Impact,Affiliate,Realry,,联盟
+7576075600047,2,13,2026-12-04 19:51,Google Ads,Paid Ads,DemandGen_Partnership Ads_starboy_camair_P16_TOF_US_20261203_Jiayi,DGV_Partnership_starboy_camair_MyEBZ1TfxOk,付费广告
+7576075600047,3,13,2026-12-06 06:57,Google Search,Organic Search,,,自然搜索
+7576075600047,4,13,2026-12-06 10:54,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7576075600047,5,13,2026-12-06 14:03,Google Ads,Paid Ads,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,DGV_Partnership_frank_medrano_QUw8m-tpIT4,付费广告
+7576075600047,6,13,2026-12-06 16:44,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7576075600047,7,13,2026-12-08 13:51,Google Ads,Paid Ads,PMax_P16_MOF_US_20261102_Jiayi,,付费广告
+7576075600047,8,13,2026-12-09 12:01,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7576075600047,9,13,2026-12-09 12:03,Google Ads,Paid Ads,DemandGen_Partnership Ads_frank_medrano_P16_TOF_US_20261203_Jiayi,DGV_Partnership_frank_medrano_QUw8m-tpIT4,付费广告
+7576075600047,10,13,2026-12-09 12:04,Google Search,Organic Search,,,自然搜索
+7576075600047,11,13,2026-12-09 12:05,Klaviyo,Email & SMS,SMS welcome  #1,,EDM
+7576075600047,12,13,2026-12-09 17:19,KOL,Other Sources,,,达人
+7576075600047,13,13,2026-12-09 17:23,Google Search,Organic Search,,,自然搜索
+7580168781999,1,4,2026-11-20 03:17,Google Search,Organic Search,,,自然搜索
+7580168781999,2,4,2026-11-27 20:18,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7580168781999,3,4,2026-12-08 09:47,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,付费广告
+7580168781999,4,4,2026-12-09 06:04,Facebook Ads,Paid Ads,Danni_US_260511_2398_PUR_Tkvideo_CBO,2398_sunireviews_20251108,付费广告
+7581029990575,1,4,2026-12-09 20:27,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7581029990575,2,4,2026-12-09 21:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7581029990575,3,4,2026-12-10 20:29,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7581029990575,4,4,2026-12-11 14:47,Google Search,Organic Search,,,自然搜索
+7588064657583,1,5,2026-12-13 13:23,Facebook Social,Organic Social,,,社媒自然流量
+7588064657583,2,5,2026-12-13 13:24,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,EDM
+7588064657583,3,5,2026-12-13 14:17,Facebook Ads,Paid Ads,Remi_US_20260904_T27_MOF_ASC_MenGym,Video_T27_tk_100proofflowfitness_260624_7655014334728391949,付费广告
+7588064657583,4,5,2026-12-13 14:38,Facebook Ads,Paid Ads,Danni_US_260703_R26_MOF_Pur,Video_TK_R26_100proofflowfitness_260303_7612841727627398413,付费广告
+7588064657583,5,5,2026-12-14 14:41,Klaviyo,Email & SMS,Copy of Verz Abandoned Checkout Email #1 - 8% Off,,EDM
+7591148257455,1,13,2026-11-27 09:24,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,付费广告
+7591148257455,2,13,2026-11-27 09:38,Facebook Ads,Paid Ads,Winnie_US_260804_R26_MOF_Pur_2,Video_R26_TK_whitechoc757_260617_7652261508872817934,付费广告
+7591148257455,3,13,2026-11-27 09:45,Facebook Ads,Paid Ads,Remi_US_251121_TK_ASC+ACA-CreativeTest_PUR_R26,R26_TK_251114_reviewsbycole,付费广告
+7591148257455,4,13,2026-11-27 09:46,Facebook Ads,Paid Ads,Winnie_US_260923_R26_MOF_Pur,Post_R26_INS_dr.zachcolls_260915_CC241006-20-01,付费广告
+7591148257455,5,13,2026-11-27 12:37,Facebook Ads,Paid Ads,Winnie_US_260824_2448_MOF_Pur,Video_2448_TK_erinelissa91_260819_7675468636244544799,付费广告
+7591148257455,6,13,2026-11-27 12:39,Facebook Ads,Paid Ads,Remi_US_260409_TK_2448_Pur,2448-tk-100proofflowfitness-0319,付费广告
+7591148257455,7,13,2026-11-30 16:29,Facebook Ads,Paid Ads,Remi_US_20261119_P16_CBO_TK_carlosmurray_Pur,Video_P16_tk_carlosmurray706_261119_7709238200773971230_DualAngle,付费广告
+7591148257455,8,13,2026-11-30 16:43,Facebook Ads,Paid Ads,Remi_US_260409_TK_2448_Pur,2448-tk-100proofflowfitness-0319,付费广告
+7591148257455,9,13,2026-12-14 19:10,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,付费广告
+7591148257455,10,13,2026-12-15 19:44,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7591148257455,11,13,2026-12-15 20:19,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7591148257455,12,13,2026-12-15 20:19,Impact,Affiliate,SelectAware.com,,联盟
+7591148257455,13,13,2026-12-15 20:35,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7591356203183,1,6,2026-12-06 10:29,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,,付费广告
+7591356203183,2,6,2026-12-09 13:56,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7591356203183,3,6,2026-12-12 08:24,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7591356203183,4,6,2026-12-12 11:57,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7591356203183,5,6,2026-12-12 11:59,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7591356203183,6,6,2026-12-15 23:20,Impact,Affiliate,SelectAware.com,,联盟
+7592054096047,1,2,2026-12-16 08:13,Facebook Ads,Paid Ads,Winnie_US_260626_R26_MOF_Pur_2,Video_R26_INS_arielyu.fit_260620_DP240903-02-02,付费广告
+7592054096047,2,2,2026-12-16 08:13,Facebook Social,Organic Social,,,社媒自然流量
+7592327151791,1,3,2026-12-16 04:27,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,联盟
+7592327151791,2,3,2026-12-16 09:46,Klaviyo,Email & SMS,SMS welcome  #1,,EDM
+7592327151791,3,3,2026-12-16 09:50,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_therealmaddyotto_261209_HG250408-03-03,付费广告
+7595591008431,1,7,2026-11-20 05:00,Facebook Ads,Paid Ads,Winnie_US_261104_2519_MOF_Pur_TKvideo,Video_2519_TK_curveswithconfidence1_261014_7696529871786233118,付费广告
+7595591008431,2,7,2026-11-21 00:18,Facebook Ads,Paid Ads,Lyfi_US_260710_P14_creativetest,P14_TK_cuteclassycart_260617_7652498680792042765,付费广告
+7595591008431,3,7,2026-12-12 10:47,Facebook Ads,Paid Ads,Winnie_US_260602_2440_PUR_TKvideo_CBO,2440_boomreviews0_20260519,付费广告
+7595591008431,4,7,2026-12-15 11:03,Facebook Ads,Paid Ads,Lyfi_US_261210_T27_MOF_video_creativetest,video_T27_TK_effymichell_260625_7655129318489607437,付费广告
+7595591008431,5,7,2026-12-15 19:41,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,付费广告
+7595591008431,6,7,2026-12-17 10:56,Facebook Ads,Paid Ads,Lyfi_US_260710_P14_creativetest,P14_TK_cuteclassycart_260617_7652498680792042765,付费广告
+7595591008431,7,7,2026-12-17 11:11,Facebook Ads,Paid Ads,Lyfi_US_261210_T27_MOF_video_creativetest,video_T27_TK_effymichell_260625_7655129318489607437,付费广告
+7596278251695,1,1,2026-12-17 14:37,chatgpt.com,AI Assistant,,,AI 助手
+7598317568175,1,1,2026-12-18 07:05,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7598443528367,1,14,2026-12-14 16:39,Facebook Social,Organic Social,,,社媒自然流量
+7598443528367,2,14,2026-12-16 14:26,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ASC_Static_Pur_Test,Image_P16_ggt_7Stations_Compare_261216_01,付费广告
+7598443528367,3,14,2026-12-16 15:45,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7598443528367,4,14,2026-12-16 16:14,Impact,Affiliate,SelectAware.com,,联盟
+7598443528367,5,14,2026-12-16 17:20,Google Search,Organic Search,,,自然搜索
+7598443528367,6,14,2026-12-17 14:46,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7598443528367,7,14,2026-12-17 14:47,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7598443528367,8,14,2026-12-17 15:02,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7598443528367,9,14,2026-12-17 15:53,Facebook Social,Organic Social,,,社媒自然流量
+7598443528367,10,14,2026-12-17 16:27,Google Search,Organic Search,,,自然搜索
+7598443528367,11,14,2026-12-17 16:54,Facebook Social,Organic Social,,,社媒自然流量
+7598443528367,12,14,2026-12-17 17:03,Google Search,Organic Search,,,自然搜索
+7598443528367,13,14,2026-12-18 14:53,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7598443528367,14,14,2026-12-18 14:53,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7598680670383,1,6,2026-12-06 08:59,Facebook Ads,Paid Ads,Winnie_US_260602_2440_PUR_TKvideo_CBO,2440_boomreviews0_20260519,付费广告
+7598680670383,2,6,2026-12-06 09:30,Facebook Ads,Paid Ads,Winnie_US_260325_2440_PUR_TKvideo_CBO,2440_TK_paulasshopreviews_0121,付费广告
+7598680670383,3,6,2026-12-06 09:56,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,付费广告
+7598680670383,4,6,2026-12-10 17:33,Shop APP,Other Sources,,,其他
+7598680670383,5,6,2026-12-13 10:33,Klaviyo,Email & SMS,LR | 2026.12.11 |  Advantage | P16 | Protect Yourself = Protect Your Family.,,EDM
+7598680670383,6,6,2026-12-18 17:24,Facebook Ads,Paid Ads,Winnie_US_260824_2448_MOF_Pur,Video_2448_TK_erinelissa91_260819_7675468636244544799,付费广告
+7599480275119,1,5,2026-12-17 19:48,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7599480275119,2,5,2026-12-18 04:20,Facebook Ads,Paid Ads,Winnie_US_250427_INSpost_ASC_PUR_R50 Campaign,R50_INSpost_trx_core_0425,付费广告
+7599480275119,3,5,2026-12-18 08:16,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,付费广告
+7599480275119,4,5,2026-12-18 08:34,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,付费广告
+7599480275119,5,5,2026-12-19 05:39,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7599980118191,1,5,2026-12-05 17:05,Google Ads,Paid Ads,PLA-Indoor Cycling Bikes-US-260428,,付费广告
+7599980118191,2,5,2026-12-18 22:04,Google Ads,Paid Ads,Search-Bikes-Brand-US-20250514,,付费广告
+7599980118191,3,5,2026-12-18 22:14,Facebook Ads,Paid Ads,Danni_US_20261020_S29R3_MOF_Pur_Posts,Video_INS_S29R3_dr.zachcolls_260701_CC241006-18-01,付费广告
+7599980118191,4,5,2026-12-18 22:17,Google Ads,Paid Ads,Search-Bikes-Brand-US-20250514,,付费广告
+7599980118191,5,5,2026-12-18 22:21,Google Search,Organic Search,,,自然搜索
+7600621519023,1,9,2026-11-22 07:15,Facebook Ads,Paid Ads,Winnie_US_260626_R26_MOF_Pur_2,Video_R26_INS_arielyu.fit_260620_DP240903-02-02,付费广告
+7600621519023,2,9,2026-11-27 09:37,Facebook Ads,Paid Ads,Winnie_US_260824_2448_MOF_Pur,Video_2448_TK_erinelissa91_260819_7675468636244544799,付费广告
+7600621519023,3,9,2026-12-06 18:08,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,付费广告
+7600621519023,4,9,2026-12-09 13:04,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,付费广告
+7600621519023,5,9,2026-12-11 09:37,Facebook Ads,Paid Ads,Winnie_US_251031_TKvideo_ASC_PUR_R26,R26_TKvideo_100proofflowfitness_0916,付费广告
+7600621519023,6,9,2026-12-18 04:50,Facebook Ads,Paid Ads,Winnie_US_260325_2440_PUR_TKvideo_CBO,2440_TK_paulasshopreviews_0121,付费广告
+7600621519023,7,9,2026-12-18 12:14,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,付费广告
+7600621519023,8,9,2026-12-19 07:59,Facebook Ads,Paid Ads,Danni_US_260724_2510_MOF_Pur,Video_TK_2510_crazy.good.deals_260719_7663932973900762382,付费广告
+7600621519023,9,9,2026-12-19 14:11,Google Search,Organic Search,,,自然搜索
+7600969416879,1,14,2026-12-16 20:01,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7600969416879,2,14,2026-12-17 07:05,Facebook Ads,Paid Ads,p16_catalog_anaerobic_smith,,付费广告
+7600969416879,3,14,2026-12-17 12:38,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7600969416879,4,14,2026-12-17 16:34,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,付费广告
+7600969416879,5,14,2026-12-18 05:25,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_therealmaddyotto_261209_HG250408-03-03,付费广告
+7600969416879,6,14,2026-12-18 06:10,Facebook Social,Organic Social,,,社媒自然流量
+7600969416879,7,14,2026-12-18 06:33,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7600969416879,8,14,2026-12-18 08:31,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_therealmaddyotto_261209_HG250408-03-03,付费广告
+7600969416879,9,14,2026-12-18 10:30,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7600969416879,10,14,2026-12-18 22:54,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7600969416879,11,14,2026-12-19 03:52,Facebook Ads,Paid Ads,Lyfi_US_260710_P14_creativetest,P14_TK_cuteclassycart_260617_7652498680792042765,付费广告
+7600969416879,12,14,2026-12-19 05:05,Facebook Ads,Paid Ads,Winnie_US_260902_2440_MOF_Pur,Video_2440_TK_mearchreviews1_260826_7677872010445278478,付费广告
+7600969416879,13,14,2026-12-19 20:42,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7600969416879,14,14,2026-12-19 20:44,Impact,Affiliate,"Affvia, LLC",,联盟
+7601599316143,1,5,2026-11-26 13:34,Facebook Ads,Paid Ads,Danni_US_261023_2519_MOF_Pur,Video_2519_TK_curveswithconfidence1_260718_7663532447526587678,付费广告
+7601599316143,2,5,2026-11-28 05:20,track123,Other Sources,track123-tracking-page-campaign,,其他
+7601599316143,3,5,2026-11-28 05:21,track123,Other Sources,,,其他
+7601599316143,4,5,2026-12-20 07:04,Facebook Ads,Paid Ads,,,付费广告
+7601599316143,5,5,2026-12-20 07:24,Klaviyo,Email & SMS,SMS welcome,,EDM
+7601813356719,1,3,2026-12-14 17:43,Facebook Ads,Paid Ads,p16_catalog_anaerobic_smith,,付费广告
+7601813356719,2,3,2026-12-18 16:59,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7601813356719,3,3,2026-12-19 08:24,Facebook Social,Organic Social,,,社媒自然流量
+7604798062767,1,3,2026-12-21 17:35,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7604798062767,2,3,2026-12-21 17:40,Facebook Ads,Paid Ads,,,付费广告
+7604798062767,3,3,2026-12-21 22:49,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7605577220271,1,9,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,AI 助手
+7605577220271,2,9,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,付费广告
+7605577220271,3,9,2026-12-08 16:17,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,联盟
+7605577220271,4,9,2026-12-08 16:24,Google Ads,Paid Ads,PMax_Treadmill_MOF_US_20260920,,付费广告
+7605577220271,5,9,2026-12-08 16:25,Google Search,Organic Search,,,自然搜索
+7605577220271,6,9,2026-12-16 16:50,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7605577220271,7,9,2026-12-18 17:56,Email,Email & SMS,,,EDM
+7605577220271,8,9,2026-12-18 20:50,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_V3_Broad_20261209,付费广告
+7605577220271,9,9,2026-12-22 10:19,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7606373318831,1,4,2026-12-22 16:22,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7606373318831,2,4,2026-12-22 18:36,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7606373318831,3,4,2026-12-22 18:36,Impact,Affiliate,SelectAware.com,,联盟
+7606373318831,4,4,2026-12-22 19:08,Impact,Affiliate,PerfectlyOkay,,联盟
+7606830203055,1,9,2026-12-20 04:15,Linktree,Other Sources,,,其他
+7606830203055,2,9,2026-12-20 04:51,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_thejamestownsend_261208_DC261006-01-07,付费广告
+7606830203055,3,9,2026-12-20 18:35,Instagram Social,Organic Social,,,社媒自然流量
+7606830203055,4,9,2026-12-21 17:11,Klaviyo,Email & SMS,LR | 2026.12.21 | SMS | Christmas Sale & Clearance,,EDM
+7606830203055,5,9,2026-12-21 17:19,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_frankmedrano_261210_GP250302-04-02,付费广告
+7606830203055,6,9,2026-12-21 18:00,Klaviyo,Email & SMS,LR | 2026.12.21 | SMS | Christmas Sale & Clearance,,EDM
+7606830203055,7,9,2026-12-22 03:20,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7606830203055,8,9,2026-12-22 08:34,Klaviyo,Email & SMS,"welcome 无氧 Email #6 Test #1 December 03, 2026 Variation B",,EDM
+7606830203055,9,9,2026-12-23 03:00,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_UGC-001-1_GarageAssembly,付费广告
+7608215240879,1,10,2026-12-08 15:04,chatgpt.com,AI Assistant,openai_catalog,,AI 助手
+7608215240879,2,10,2026-12-08 15:06,Google Ads,Paid Ads,Pmax-Sales页面-US-251017,,付费广告
+7608215240879,3,10,2026-12-08 16:17,bixgrow_affiliate,Affiliate,Merach Affiliate Program,,联盟
+7608215240879,4,10,2026-12-08 16:24,Google Ads,Paid Ads,PMax_Treadmill_MOF_US_20260920,,付费广告
+7608215240879,5,10,2026-12-08 16:25,Google Search,Organic Search,,,自然搜索
+7608215240879,6,10,2026-12-16 16:50,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7608215240879,7,10,2026-12-18 17:56,Email,Email & SMS,,,EDM
+7608215240879,8,10,2026-12-18 20:50,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_V3_Broad_20261209,付费广告
+7608215240879,9,10,2026-12-22 10:19,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7608215240879,10,10,2026-12-23 17:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7608889475247,1,2,2026-12-21 20:46,Google Ads,Paid Ads,Products Type Search(Brand+Product&Product)-20260203-YJ,,付费广告
+7608889475247,2,2,2026-12-22 03:47,Facebook Ads,Paid Ads,Remi_US_20260805_T27_MOF_ASC_AI,Video_T27_tk_fredmio7_260708_7660207544714956062,付费广告
+7609276399791,1,19,2026-12-06 21:20,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_Broad_20261106,付费广告
+7609276399791,2,19,2026-12-07 07:46,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7609276399791,3,19,2026-12-07 10:15,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,付费广告
+7609276399791,4,19,2026-12-07 10:21,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7609276399791,5,19,2026-12-07 11:50,Facebook Ads,Paid Ads,Lyfi_US_261207_P16_MOF_video_creativetest,P16_TK_magicmattboxing_261129_7713372662692646158,付费广告
+7609276399791,6,19,2026-12-07 21:28,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7609276399791,7,19,2026-12-07 23:01,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7609276399791,8,19,2026-12-08 04:23,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7609276399791,9,19,2026-12-08 06:14,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7609276399791,10,19,2026-12-16 04:17,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7609276399791,11,19,2026-12-16 04:35,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7609276399791,12,19,2026-12-20 12:35,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_Info-001_QuickTilt,付费广告
+7609276399791,13,19,2026-12-22 16:12,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7609276399791,14,19,2026-12-22 16:50,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261124_starboy_camair_GP250704-02-01,付费广告
+7609276399791,15,19,2026-12-23 06:16,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,video_P16_ins_261209_WalkerFitMuscle_DG260906-01-01,付费广告
+7609276399791,16,19,2026-12-24 04:56,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7609276399791,17,19,2026-12-24 04:59,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261124_starboy_camair_GP250704-02-01,付费广告
+7609276399791,18,19,2026-12-24 08:20,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7609276399791,19,19,2026-12-24 09:36,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,付费广告
+7610396573871,1,34,2026-11-26 15:35,Facebook Ads,Paid Ads,Remi_US_20261125_P16_CBO_BF_Stills_Value,IMG_P16_BF_Studio350,付费广告
+7610396573871,2,34,2026-11-29 16:10,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,lVID_P16_haydengreenefit_DC261008-01-01_Procut,付费广告
+7610396573871,3,34,2026-11-29 17:53,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7610396573871,4,34,2026-11-30 14:48,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,VID_P16_AllInOne_More 4 Life_IC250204-14-01_Procut,付费广告
+7610396573871,5,34,2026-11-30 17:07,Klaviyo,Email & SMS,LR | 2026.11.30 | Cyber Monday | Last Call | SMS,,EDM
+7610396573871,6,34,2026-12-01 07:38,Facebook Ads,Paid Ads,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,IMG_P16_Xmas_9x16_Red,付费广告
+7610396573871,7,34,2026-12-01 07:43,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,lVID_P16_haydengreenefit_DC261008-01-01_Procut,付费广告
+7610396573871,8,34,2026-12-01 16:10,Klaviyo,Email & SMS,Copy of LR | Post- Purchase Flow #Email新客3,,EDM
+7610396573871,9,34,2026-12-02 02:59,Facebook Ads,Paid Ads,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,IMG_P16_Xmas_9x16_Red,付费广告
+7610396573871,10,34,2026-12-02 03:27,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,lVID_P16_haydengreenefit_DC261008-01-01_Procut,付费广告
+7610396573871,11,34,2026-12-02 15:54,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7610396573871,12,34,2026-12-04 14:11,Facebook Ads,Paid Ads,Remi_US_20261201_P16_CBO_Xmas_Stills_Value,IMG_P16_Xmas_9x16_Red,付费广告
+7610396573871,13,34,2026-12-09 17:44,Facebook Ads,Paid Ads,p16_catalog_anaerobic_smith,,付费广告
+7610396573871,14,34,2026-12-10 00:38,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,Video_P16_ig_starboy_camair_261202_GP250704-02-03,付费广告
+7610396573871,15,34,2026-12-11 11:42,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_haydengreenefit_DC261008-01-03,付费广告
+7610396573871,16,34,2026-12-11 11:54,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,Video_P16_ig_tyrounsaville1_261203_DP261005-01-01,付费广告
+7610396573871,17,34,2026-12-12 09:19,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_haydengreenefit_DC261008-01-03,付费广告
+7610396573871,18,34,2026-12-13 15:41,Facebook Ads,Paid Ads,Remi_US_251118_TK_ASC+ACA_BF_Sale_Pur_Essential,ACA-Essential-Carousel-Add Frame,付费广告
+7610396573871,19,34,2026-12-13 16:18,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_haydengreenefit_DC261008-01-03,付费广告
+7610396573871,20,34,2026-12-14 15:20,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,Video_P16_ig_tyrounsaville1_261203_DP261005-01-01,付费广告
+7610396573871,21,34,2026-12-14 16:04,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_haydengreenefit_DC261008-01-03,付费广告
+7610396573871,22,34,2026-12-14 16:06,Facebook Social,Organic Social,,,社媒自然流量
+7610396573871,23,34,2026-12-14 17:34,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,Video_P16_yt_More4Life_261129_IC250204-14-03,付费广告
+7610396573871,24,34,2026-12-17 02:48,Email,Email & SMS,,,EDM
+7610396573871,25,34,2026-12-17 02:57,Loox,Review & Loyalty,,,其他
+7610396573871,26,34,2026-12-17 11:51,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_V3_Broad_20261209,付费广告
+7610396573871,27,34,2026-12-17 17:34,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7610396573871,28,34,2026-12-18 18:12,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7610396573871,29,34,2026-12-18 18:21,Facebook Social,Organic Social,,,社媒自然流量
+7610396573871,30,34,2026-12-18 18:21,Facebook Ads,Paid Ads,Remi_US_20261109_P16_Catalog_Pur_Strength_Retargeting,P16_Catalog_P16_SingleIMG,付费广告
+7610396573871,31,34,2026-12-22 03:24,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_ig_frankmedrano_261210_GP250302-04-02,付费广告
+7610396573871,32,34,2026-12-24 10:57,Facebook Ads,Paid Ads,Lyfi_US_261216_T27_MOF_video_creativetest,video_T27_ins_261204_deannaodfit_QP261101-01-01,付费广告
+7610396573871,33,34,2026-12-24 18:05,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7610396573871,34,34,2026-12-25 06:02,Google Search,Organic Search,,,自然搜索
+7610997407919,1,6,2026-12-23 20:32,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7610997407919,2,6,2026-12-23 21:38,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7610997407919,3,6,2026-12-24 12:02,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,付费广告
+7610997407919,4,6,2026-12-25 10:50,Facebook Ads,Paid Ads,Remi_US_20261225_P16_CBO_Pur_M12W3_营销_KOLProcut,Video_P16_frank-angle-shopify-10MB-subbed_frank_营销_KOLProcut_GP250302-04-01,付费广告
+7610997407919,5,6,2026-12-25 14:44,Facebook Ads,Paid Ads,Lyfi_US_261207_P16_MOF_video_creativetest,P16_TK_magicmattboxing_261129_7713372662692646158,付费广告
+7610997407919,6,6,2026-12-25 15:13,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,付费广告
+7611697365167,1,5,2026-12-26 03:33,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7611697365167,2,5,2026-12-26 03:41,Impact,Affiliate,Capital One,,联盟
+7611697365167,3,5,2026-12-26 03:54,Impact,Affiliate,SelectAware.com,,联盟
+7611697365167,4,5,2026-12-26 03:56,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7611697365167,5,5,2026-12-26 03:58,Impact,Affiliate,SelectAware.com,,联盟
+7612630204591,1,7,2026-12-25 13:39,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7612630204591,2,7,2026-12-26 09:38,Facebook Ads,Paid Ads,Remi_US_20261225_P16_CBO_Pur_M12W3_营销_KOLProcut,Video_P16_frank-angle-shopify-10MB-subbed_frank_营销_KOLProcut_GP250302-04-01,付费广告
+7612630204591,3,7,2026-12-26 10:46,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7612630204591,4,7,2026-12-26 10:50,Facebook Social,Organic Social,,,社媒自然流量
+7612630204591,5,7,2026-12-26 11:28,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7612630204591,6,7,2026-12-26 14:17,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7612630204591,7,7,2026-12-26 15:17,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,EDM
+7613651615919,1,4,2026-12-21 07:40,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261124_starboy_camair_GP250704-02-01,付费广告
+7613651615919,2,4,2026-12-21 08:07,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7613651615919,3,4,2026-12-21 11:34,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7613651615919,4,4,2026-12-26 08:02,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_AIO-001_SixStations,付费广告
+7613727539375,1,4,2026-12-21 12:51,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7613727539375,2,4,2026-12-26 08:53,Google Ads,Paid Ads,PMax_Exercise Bikes_OnlyFeed_MOF_US_20261223_Ying,,付费广告
+7613727539375,3,4,2026-12-27 07:38,Impact,Affiliate,CouponMoto,,联盟
+7613727539375,4,4,2026-12-27 08:58,Google Ads,Paid Ads,Search-Brand-US-24.10.10,,付费广告
+7613979132079,1,2,2026-12-27 10:41,Facebook Ads,Paid Ads,Remi_US_20261106_T27_MOF_PA-Container_Pur,Post_T27_IG_watch.nik.get.fit_5%_OC260410-03-01,付费广告
+7613979132079,2,2,2026-12-27 11:16,Facebook Ads,Paid Ads,Remi_US_20260805_T27_MOF_ASC_AI,Video_T27_tk_fredmio7_260708_7660207544714956062,付费广告
+7614058725551,1,3,2026-12-27 09:51,Google Ads,Paid Ads,PLA_P16_MOF_US_20261225_Jiayi,,付费广告
+7614058725551,2,3,2026-12-27 10:06,Google Search,Organic Search,,,自然搜索
+7614058725551,3,3,2026-12-27 11:56,Klaviyo,Email & SMS,SMS welcome  #1,,EDM
+7614866129071,1,11,2026-12-04 06:28,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261123_thejamestownsend_DC261006-01-01,付费广告
+7614866129071,2,11,2026-12-04 20:59,Facebook Ads,Paid Ads,Remi_US_20261125_P16_ABO_YT_IG_Value,VID_P16_YT_SBF_Reviews_IG250304-07-01,付费广告
+7614866129071,3,11,2026-12-07 09:58,Google Search,Organic Search,,,自然搜索
+7614866129071,4,11,2026-12-08 18:52,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7614866129071,5,11,2026-12-08 19:14,Google Search,Organic Search,,,自然搜索
+7614866129071,6,11,2026-12-11 13:04,Facebook Ads,Paid Ads,Remi_US_20261106_P16_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_Broad_20261106,付费广告
+7614866129071,7,11,2026-12-22 16:49,Facebook Ads,Paid Ads,Remi_US_20261216_P16_ABO_KOL_Pur_Test,Video_P16_tk_naturefit_cole_261209_7717383163365920031,付费广告
+7614866129071,8,11,2026-12-25 10:10,Facebook Ads,Paid Ads,Remi_US_20261225_P16_CBO_Pur_M12W3_营销_KOLProcut,Video_P16_38_Cable_WeightHorns_clean_ScienceBasedFitness_营销_KOLProcut_IG250304-07-02,付费广告
+7614866129071,9,11,2026-12-26 08:51,Google Search,Organic Search,,,自然搜索
+7614866129071,10,11,2026-12-27 09:02,Facebook Ads,Paid Ads,Lyfi_US_261117_P16_自制_MOF_video_creativetest,P16_自制_20261117-112119,付费广告
+7614866129071,11,11,2026-12-27 12:53,Facebook Ads,Paid Ads,Lyfi_US_261112_P16_MOF_video creativetest,P16_TK_unboxedtts_261110_7706197302658059551,付费广告
+7615310004399,1,2,2026-12-27 20:03,Facebook Ads,Paid Ads,Remi_US_20261106_T27_MOF_PA-Container_Pur,Post_T27_IG_watch.nik.get.fit_5%_OC260410-03-01,付费广告
+7615310004399,2,2,2026-12-28 06:32,Facebook Ads,Paid Ads,Lyfi_US_260824_T27_MOF_creativetest,video_T27_TK_yourboybigmike_260804_7669953365152943373,付费广告
+7615684509871,1,1,2026-12-28 10:20,Facebook Ads,Paid Ads,Winnie_US_261225_2519_MOF_Pur_TKvideo,Video_2519_TK_vpriscillag_261202_7714520611351055630,付费广告
+7616069075119,1,5,2026-12-28 05:32,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7616069075119,2,5,2026-12-28 13:20,Facebook Ads,Paid Ads,Lyfi_US_261204_P16_MOF_video_creativetest,video_P16_ins_261124_starboy_camair_GP250704-02-01,付费广告
+7616069075119,3,5,2026-12-28 13:36,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7616069075119,4,5,2026-12-28 13:38,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,EDM
+7616069075119,5,5,2026-12-28 14:07,Facebook Ads,Paid Ads,Remi_US_20261106_P16_MOF_ABO_自制_AudienceTest,Video_P16_自制_TwoPaths_CrossFit_20261106,付费广告
+7616174784687,1,19,2026-11-30 06:31,Facebook Ads,Paid Ads,Remi_US_20261125_P16_CBO_BF_Stills_Value,IMG_P16_BF_Studio350,付费广告
+7616174784687,2,19,2026-12-02 09:30,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7616174784687,3,19,2026-12-03 13:32,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7616174784687,4,19,2026-12-04 04:50,Impact,Affiliate,SelectAware.com,,联盟
+7616174784687,5,19,2026-12-04 05:31,Google Ads,Paid Ads,Search_P16_BOF_Brand_US_20261102_Jiayi,RSA_Brand_P16,付费广告
+7616174784687,6,19,2026-12-09 12:26,Facebook Ads,Paid Ads,Lyfi_US_261207_P16_MOF_video_creativetest,2,付费广告
+7616174784687,7,19,2026-12-20 08:16,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7616174784687,8,19,2026-12-20 08:48,Impact,Affiliate,SelectAware.com,,联盟
+7616174784687,9,19,2026-12-20 08:53,Impact,Affiliate,Seek & Score,,联盟
+7616174784687,10,19,2026-12-20 08:54,Impact,Affiliate,RetailMeNot.com,,联盟
+7616174784687,11,19,2026-12-20 09:02,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7616174784687,12,19,2026-12-21 13:00,Google Ads,Paid Ads,Search-Brand-FullSite-MultiAngle-20261012(20251118)-YJ,,付费广告
+7616174784687,13,19,2026-12-24 21:33,Google Ads,Paid Ads,PLA_P16_MOF_US_20261128_Jiayi,,付费广告
+7616174784687,14,19,2026-12-25 19:57,Google Ads,Paid Ads,PLA_P16_MOF_US_20261225_Jiayi,,付费广告
+7616174784687,15,19,2026-12-28 09:04,Impact,Affiliate,CouponsMoon.,,联盟
+7616174784687,16,19,2026-12-28 09:20,Facebook Ads,Paid Ads,Remi_US_20261102_P16_BOF_Retargeting_Pur,IMG_P16_UGC-001-1_GarageAssembly,付费广告
+7616174784687,17,19,2026-12-28 10:18,Klaviyo,Email & SMS,LR | 2026.12.25 | SMS | Flash Sale + Clearance,,EDM
+7616174784687,18,19,2026-12-28 15:16,Google Search,Organic Search,,,自然搜索
+7616174784687,19,19,2026-12-28 15:25,Impact,Affiliate,CouponsMoon.,,联盟
+7616377454767,1,6,2026-12-26 17:10,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7616377454767,2,6,2026-12-26 17:17,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7616377454767,3,6,2026-12-28 17:43,Facebook Ads,Paid Ads,Lyfi_US_261217_P16_MOF_video_creativetest,P16_TK_100proofflowfitness_261130_7713675073193905421,付费广告
+7616377454767,4,6,2026-12-28 17:45,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7616377454767,5,6,2026-12-28 17:56,Klaviyo,Email & SMS,LR | Welcome Flow Email #1,,EDM
+7616377454767,6,6,2026-12-28 17:57,Facebook Ads,Paid Ads,Remi_US_20261216_P16_MOF_ABO_KOL_Pur_Test,Video_P16_tk_magicmattboxing_261212_7718096269918391565,付费广告
+7618395177135,1,1,2026-12-29 20:17,Impact,Affiliate,Capital One,,联盟

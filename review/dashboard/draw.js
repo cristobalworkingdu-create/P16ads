@@ -19,7 +19,7 @@
     kol_sessions: fInt, pr_sessions: fInt, reddit_sessions: fInt, kol_cpa_best: usd1, kol_cpa_worst: usd1, aff_peak: fInt, aff_peak_date: (d) => md(d),
     pr_views: fInt, reddit_views: fInt, sb_min: f1, sb_max: f1, brand_first: fInt, brand_last: fInt, org_first: f1, org_last: f1,
     kol_views: fInt, kol_er: (v) => d3.format('.1%')(v), kol_top2: String, kol_top2_share: pct, social_n: fInt, official_n: fInt, official_views: fInt, pr_n: fInt, pr_views_n: fInt, touch_ads: fInt, touch_social: fInt, touch_kol: fInt, touch_pr: fInt,
-    path_orders: fInt, orgp_any: fInt, orgp_last: fInt, brand_paid_last: fInt, meta_top_name: String, meta_top_orders: fInt, meta_top_net: usd, self_any: fInt, self_last: fInt, ret_any: fInt, ret_last: fInt, kol_ad_orders: fInt, welcome_orders: fInt, story_orders: fInt, story_net: usd, abandon_any: fInt, abandon_last: fInt, aff_any: fInt, aff_last: fInt,
+    path_orders: fInt, orgp_any: fInt, orgp_last: fInt, brand_paid_last: fInt, meta_top_name: String, meta_top_orders: fInt, meta_top_net: usd, meta_top_last: fInt, meta_p16_name: String, meta_p16_orders: fInt, meta_p16_net: usd, self_any: fInt, self_last: fInt, ret_any: fInt, ret_last: fInt, kol_ad_orders: fInt, welcome_orders: fInt, story_orders: fInt, story_net: usd, abandon_any: fInt, abandon_last: fInt, aff_any: fInt, aff_last: fInt,
     exposure_total: fInt, kol_per10k: f1, top_post_creator: String, top_post_views: fInt, top_post_er: (v) => d3.format('.1%')(v), top_post_cpa: usd1, cheap_creator: String, cheap_cpa: usd1, cheap_max_views: fInt, tiktok_max: fInt, igyt_max: fInt, tiktok_n: fInt, s_min: fInt, b_max: fInt, spread_creator: String, spread_ratio: fInt, off_top_name: String, off_top_views: fInt, off_top_likes: fInt, off_next_views: fInt, off_img_likes_max: fInt, rd1_views: fInt, rd1_comments: fInt, rd1_likes: fInt, rd2_views: fInt, rd2_comments: fInt,
   };
   dash.draw('fact', (el) => {
@@ -105,6 +105,12 @@
     tr.dataset.key = encodeURIComponent(r.track_id);
     cell(tr, md(r.date), 'l'); linkCell(tr, { url: r.url, name: r.creator }); cell(tr, r.platform, 'l'); cell(tr, r.level || '—', 'l');
     cell(tr, nz(r.views, fInt)); cell(tr, nz(r.likes, fInt)); cell(tr, nz(r.comments, fInt)); cell(tr, nz(r.shares, fInt)); cell(tr, nz(r.er, pct1)); cell(tr, r.source, 'l');
+  });
+  tableDraw('kol-scores-body', 'kol_scores', 11, (tr, r) => {
+    tr.dataset.key = encodeURIComponent(r.track_id);
+    cell(tr, md(r.date), 'l'); linkCell(tr, { url: r.url, name: r.creator }); cell(tr, r.platform, 'l');
+    cell(tr, nz(r.aud, fInt)); cell(tr, nz(r.sp, fInt)); cell(tr, nz(r.brand, fInt)); cell(tr, nz(r.total, fInt)); cell(tr, r.ad_ok || '—', 'l');
+    cell(tr, nz(r.views, fInt)); cell(tr, nz(r.likes, fInt)); cell(tr, r.note || '—', 'l wrap');
   });
   tableDraw('kol-body', 'kol_summary', 9, (tr, r) => {
     tr.dataset.key = encodeURIComponent(r.creator);
